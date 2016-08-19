@@ -1,4 +1,6 @@
 
+***
+
 # Indice
 * Cap.1 : Que es ACS [patricio]
 * Cap.2 : Instalación de CentOS 6 y Red [alberto]
