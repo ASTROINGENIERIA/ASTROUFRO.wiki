@@ -6,9 +6,5 @@
 
 # Capítulo 3 : Instalación de ACS
 
-## Configurar cuenta GitHub
-
-## Obtener Código Fuente
-
 
 # Capítulo 4 : Implementación de un Modelo de Juguete
