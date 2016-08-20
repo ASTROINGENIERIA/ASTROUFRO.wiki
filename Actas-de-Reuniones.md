@@ -5,8 +5,8 @@
 * Se creará en conjunto un mapa conceptual de los conceptos asociados a ACS, utilizando la herramienta [XMind](http://www.xmind.net/).
 * Se agregarán lo horarios del laboratorio a la Wiki [@pgaleas]
 * Generar una instalación CentOS 6 [Alberto, Sebastian]
-    *Instalar en un equipo
-    *Clonar usando hirens boot cd
+  * Instalar en un equipo
+  * Clonar usando hirens boot cd
 * Armar la red de PCs [Cristian Gonzalez]
 * Generar mapa conceptual usando XMind [todos los integrantes]
 * Instalar ACS
