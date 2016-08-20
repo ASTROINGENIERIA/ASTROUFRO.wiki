@@ -3,6 +3,7 @@
 # Integrantes
 * **Iván Aburto Díaz** - Ing.Civil Industrial M.Inf. - i.aburto01@ufromail.cl
 * **Sebastian Carrasco Seguel** - Ing.Civil Industrial M.Inf. - s.carrasco03@ufromail.cl
+* **Sebastian Cornejo Baeza** - sebastian.cornejo@alma.cl 
 * **Patricio Galeas Echeverría** - patricio.galeas@ufrontera.cl
 * **Alberto Herrera Poza** - Ingenieria Civil Informatica - a.herrera07@ufromail.cl
 * **Camila Martinez Riquelme** - Ingenieria Civil Telematica - c.martinez09@ufromail.cl
