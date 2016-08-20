@@ -1,2 +1,2 @@
-Welcome to the ASTROUFRO wiki!
+![logo astroufro](https://github.com/pgaleas/ASTROUFRO/blob/master/images/LogoAstroUfro.png)
 
