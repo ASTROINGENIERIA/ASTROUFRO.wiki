@@ -1,1 +1,1 @@
-hola
+![gantt](images/Gantt_AstroUfro.png)
