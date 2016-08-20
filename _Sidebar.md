@@ -2,6 +2,6 @@
 
 #### [Motivación](https://github.com/pgaleas/ASTROUFRO/wiki/Motivaci%C3%B3n)
 
-Integrantes
+#### [Equipo ASTROUFRO](https://github.com/pgaleas/ASTROUFRO/wiki/Equipo-ASTROUFRO)
 
 ACS for Dummies
