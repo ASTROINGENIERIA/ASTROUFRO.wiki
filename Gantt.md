@@ -1,1 +1,1 @@
-![gantt](images/Gantt_AstroUfro.png)
+![gantt](https://github.com/pgaleas/ASTROUFRO/images/Gantt_AstroUfro.png)
