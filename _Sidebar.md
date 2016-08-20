@@ -6,7 +6,7 @@
 
 #### [ACS for Dummies](https://github.com/pgaleas/ASTROUFRO/wiki/ACS-for-Dummies)
 
-Laboratorio
+#### [Laboratorio](https://github.com/pgaleas/ASTROUFRO/wiki/Laboratorio)
 
 Actividades
 
