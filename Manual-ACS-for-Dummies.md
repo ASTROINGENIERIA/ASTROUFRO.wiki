@@ -2,7 +2,7 @@
 ***
 # [Capítulo 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap1) : ¿Que es ACS?
 
-# Capítulo 2 : Configuración básica del Hardware
+# Capítulo 2 : Configuración Básica
 
 ## Instalación de CentOS 6
 
