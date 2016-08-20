@@ -4,10 +4,6 @@
 
 # Capítulo 2 : Configuración Básica
 
-## Instalación de CentOS 6
-
-## Instalación de la Red
-
 # Capítulo 3 : Instalación de ACS
 
 ## Configurar cuenta GitHub
