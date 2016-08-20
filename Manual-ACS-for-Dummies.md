@@ -1,6 +1,6 @@
 
 ***
-# [Capítulo 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap1) : ¿Que es ACS?
+# [Capítulo 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-1-:-%C2%BFQue-es-ACS%3F) : ¿Que es ACS?
 
 # Capítulo 2 : Configuración Básica
 
