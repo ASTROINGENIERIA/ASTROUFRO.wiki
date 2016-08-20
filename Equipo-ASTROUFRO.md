@@ -1,5 +1,3 @@
-# Motivación
-
 # Integrantes
 * **Iván Aburto Díaz** - Ing.Civil Industrial M.Inf. - i.aburto01@ufromail.cl
 * **Sebastian Carrasco Seguel** - Ing.Civil Industrial M.Inf. - s.carrasco03@ufromail.cl
@@ -9,8 +7,4 @@
 * **Camila Martinez Riquelme** - Ingenieria Civil Telematica - c.martinez09@ufromail.cl
 * **Rosario Sepulveda Bravo** - Ingenieria Civil Telematica - r.sepulveda04@ufromail.cl
 * **Pablo Valenzuela Toledo** - Ingenieria Civil Informatica - p.valenzuela01@ufromail.cl
-
-# Actividades
-
-# Laboratorio
 
