@@ -1,4 +1,4 @@
-[Inicio](https://github.com/pgaleas/ASTROUFRO/wiki)
+[## Inicio](https://github.com/pgaleas/ASTROUFRO/wiki)
 
 Motivación
 
