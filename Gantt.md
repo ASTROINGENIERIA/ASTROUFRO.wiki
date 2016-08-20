@@ -1,1 +1,1 @@
-[[https://github.com/pgaleas/ASTROUFRO/images/Gantt_AstroUfro.png]]
+[[https://github.com/pgaleas/ASTROUFRO/blob/master/images/Gantt_AstroUfro.png]]
