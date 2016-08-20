@@ -7,5 +7,5 @@
   * Instalar en un equipo
   * Clonar usando hirens boot cd
 * Armar la red de PCs [con la ayuda de @Cristian Gonzalez]
-* Generar mapa conceptual usando [XMind](http://www.xmind.net/). [@Todos los integrantes]
+* Generar mapa conceptual usando [XMind](http://www.xmind.net/). [@Todos]
 
