@@ -8,6 +8,6 @@
 
 #### [Laboratorio](https://github.com/pgaleas/ASTROUFRO/wiki/Laboratorio)
 
-Actividades
+#### [Actividades](https://github.com/pgaleas/ASTROUFRO/wiki/Actividades)
 
 Actas
