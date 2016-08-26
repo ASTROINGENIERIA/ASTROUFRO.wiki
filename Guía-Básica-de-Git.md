@@ -2,6 +2,9 @@ This is a reference guide on relevant git commands to use and maintain this repo
 - [Git-SCM documentation](http://git-scm.com)
 - [Code School](https://www.codeschool.com/courses/try-git)
 
+### Generate the ssh-key
+See : https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+
 ### Setup your github account:
 Sign up in github -> Edit your profile -> SSH Keys -> Add SSH Key (Upload your public SSH key).
 
