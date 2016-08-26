@@ -40,16 +40,16 @@ To build ACS, it is required the installation of the development tools package s
 * openssh
 * git
 * libX11-devel
-* libncurses-devel
+* libncurses-devel (o ncurses-devel.x86_64)
 * libncursesw-devel
 * readline
 * libgdbm-devel
-* libbz2-devel
-* zlib-devel
-* libsqllite3-devel
+* libbz2-devel (o bzip2-devel)
+* zlib-devel 
+* libsqllite3-devel (o sqlite-devel.x86_64)
 * openssl-devel
 * gdbm
-* libdb4.5-devel
+* libdb4.5-devel (o db4-devel.x86_64)
 * openldap-devel
 * libfreetype-devel
 * libpng12-devel
