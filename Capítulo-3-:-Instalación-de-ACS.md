@@ -8,18 +8,18 @@
 
 Adicionalmente estos dos archivos son relevantes para indentificar la versión de ACS:
 - **ACS_VERSION:** La versión de ACS actual
-- **ACS_PATH_LEVEL:** El actual "patch level" de ACS.
+- **ACS_PATH_LEVEL:** El actual "path level" de ACS.
 
-## Instalando el Código Fuente de ACS (checking out)
+## Obteniendo el Código Fuente de ACS (checking out)
 
     ~ $  git clone git@github.com:ACS-Community/ACS.git
 
 Referencia adicionales del uso de *git* están disponibles [aquí](https://github.com/pgaleas/ASTROUFRO/wiki/Gu%C3%ADa-B%C3%A1sica-de-Git).
 
 ## Branches
-New development and patches are always applied to the master, while every ACS release is split off into a separate branch.
+Nuevos _desarrollos_ y _parches_ son constantemente aplicados al _master_, mientras que cada versión de ACS está almacenada en _branches_ separados.
 
-## Building ACS
+## Compilando ACS (Building)
 
 ACS can be built in Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit (also works on CentOS and Scientific Linux). In RHEL 6.X mico ORB, which is part of the external products, will fail, this is expected and should not affect the rest of the installation.
 
