@@ -1,4 +1,4 @@
-## Top-level modules
+## Módulos Principales (Top-level)
 <https://github.com/ACS-Community/ACS>
 - **Benchmark:** ACS Benchmarking suite and tests
 - **Documents:** Documentation tree
@@ -6,15 +6,15 @@
 - **LGPL:** Core ACS packages released under LGPL license
 - **RPM:** packaging tools and scripts to generate an ACS distribution based on RPM
 
-Additionally these two files are relevant to identify an ACS release:
-- **ACS_VERSION:** The current ACS version
-- **ACS_PATH_LEVEL:** The current ACS patch level
+Adicionalmente estos dos archivos son relevantes para indentificar la versión de ACS:
+- **ACS_VERSION:** La versión de ACS actual
+- **ACS_PATH_LEVEL:** El actual "patch level" de ACS.
 
-## Checking out ACS
+## Instalando el Código Fuente de ACS (checking out)
 
     ~ $  git clone git@github.com:ACS-Community/ACS.git
 
-Further git references and conversion from/to other SCMs are available [here](Git User Guide).
+Referencia adicionales del uso de *git* están disponibles [aquí](Git User Guide).
 
 ## Branches
 New development and patches are always applied to the master, while every ACS release is split off into a separate branch.
