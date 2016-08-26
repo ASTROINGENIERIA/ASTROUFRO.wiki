@@ -29,7 +29,7 @@ To build ACS, it is required the installation of the development tools package s
 * expat-devel
 * jdk-1.7.0 rpm downloaded from oracle
 * gcc
-* gcc-g++
+* gcc-g++ o gcc-c++.x86_64
 * make
 * byacc
 * gcc-fortran
