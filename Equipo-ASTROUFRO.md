@@ -1,8 +1,8 @@
 # Integrantes UFRO
 * **Iván Aburto Díaz** - Ing.Civil Industrial M.Inf. - i.aburto01@ufromail.cl
-* **Oscar Ancan** - oscar.ancan@ufrontera.cl
+* **Oscar Ancan** - Docente - oscar.ancan@ufrontera.cl
 * **Sebastian Carrasco Seguel** - Ing.Civil Industrial M.Inf. - s.carrasco03@ufromail.cl
-* **Patricio Galeas Echeverría** - patricio.galeas@ufrontera.cl
+* **Patricio Galeas Echeverría** - Docente - patricio.galeas@ufrontera.cl
 * **Alberto Herrera Poza** - Ingenieria Civil Informatica - a.herrera07@ufromail.cl
 * **Camila Martinez Riquelme** - Ingenieria Civil Telematica - c.martinez09@ufromail.cl
 * **Rosario Sepulveda Bravo** - Ingenieria Civil Telematica - r.sepulveda04@ufromail.cl
