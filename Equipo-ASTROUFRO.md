@@ -8,9 +8,5 @@
 * **Rosario Sepulveda Bravo** - Ingenieria Civil Telematica - r.sepulveda04@ufromail.cl
 * **Pablo Valenzuela Toledo** - Ingenieria Civil Informatica - p.valenzuela01@ufromail.cl
 
-# Integrantes ALMA
-* **Sebastian Cornejo Baeza** - sebastian.cornejo@alma.cl 
-* **Juan Pablo Gil** - jgil@alma.cl
-
 
 
