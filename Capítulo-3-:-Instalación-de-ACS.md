@@ -39,7 +39,7 @@ To build ACS, it is required the installation of the development tools package s
 * gcc-fortran (o gcc-gfortran)
 * patch
 * vim
-* vs [NO SABEMOS A QUE PAQUETE CORRESPONDE]
+* cvs
 * subversion
 * openssh
 * git
