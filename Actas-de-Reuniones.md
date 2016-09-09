@@ -11,7 +11,7 @@
 
 # 9-Septiembre-2016
 * Terminamos de bajar los paquetes básicos para instalar ACS.
-* *S.Cornejo* nos dijo que los paquetes sun-rpc y mintty no eran relevantes para la compilación de ACS
+* *S.Cornejo* nos dijo que los paquetes *sun-rpc* y *mintty* no eran relevantes para la compilación de ACS
 * No encontramos *xemacs-sumo*, asi que instalamos su equivalente: *xemacs-packages-extras*
 * Descargaremos los buildtools en casa y cada uno compilará en su máquina.
 * Los Errores de compilación serán enviados a *P.Galeas* para consulta a *S.Cornejo*.
