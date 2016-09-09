@@ -9,3 +9,8 @@
 * Armar la red de PCs [con la ayuda de @Cristian Gonzalez]
 * Generar mapa conceptual usando [XMind](http://www.xmind.net/). [@Todos]
 
+# 9-Septiembre-2016
+* Terminamos de bajar los paquetes básico para instalar ACS.
+* Descargaremos los buildtools en casa y cada uno compilará en su máquina.
+* Los Errores de compilación serán enviados a PGaleas para consulta a Sebastian Cornejo.
+
