@@ -25,9 +25,9 @@ Nuevos _desarrollos_ y _parches_ son constantemente aplicados al _master_, mient
 
 ## Compilando ACS (Building)
 
-ACS can be built in Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit (also works on CentOS and Scientific Linux). In RHEL 6.X mico ORB, which is part of the external products, will fail, this is expected and should not affect the rest of the installation.
+ACS puede ser compilado en Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit  (tambien funciona en CentOS y Scientific Linux). En RHEL 6.X, falla mico ORB que es parte de productos externos, pero no afecta el resto de la instalación. 
 
-To build ACS, it is required the installation of the development tools package set, plus the following packages:
+La compilación de ACS, requiere la instalación del set de paquetes de herramientas de desarrollo (development tools package set), además de los siguientes paquetes:
 * ksh
 * blas-devel
 * expat-devel
@@ -73,10 +73,12 @@ To build ACS, it is required the installation of the development tools package s
 * unzip
 * time
 
-Please consider that the names may vary depending on the OS used. The following packages are needed once ACS has been installed:
+Por favor considere que los nombres de paquetes podrían variar dependiendo del sistema operativo.
+Los siguientes paquetes son necesarios una vez que ACS esté instalado.
+
 * procmail
 
-The following are the steps to build ACS:
+Los siguientes pasos son necesarios para la compilación de ACS:
 
 1. Create the **alma** directory `mkdir /alma/` and change the ownership to the user who will build ACS `chown -R <user> /alma`
 1. Source the ACS bash profile `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs`
