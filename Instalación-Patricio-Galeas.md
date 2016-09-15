@@ -1,1 +1,46 @@
 # Detalle del Proceso de Instalación
+
+* ksh
+* blas-devel
+* expat-devel
+* jdk-1.7.0 rpm downloaded from oracle
+* gcc
+* gcc-g++ (o gcc-c++.x86_64)
+* make
+* byacc
+* gcc-fortran (o gcc-gfortran)
+* patch
+* vim
+* cvs
+* subversion
+* openssh
+* git
+* libX11-devel
+* libncurses-devel (o ncurses-devel.x86_64)
+* libncursesw-devel
+* readline
+* libgdbm-devel
+* libbz2-devel (o bzip2-devel)
+* zlib-devel 
+* libsqllite3-devel (o sqlite-devel.x86_64)
+* openssl-devel
+* gdbm
+* libdb4.5-devel (o db4-devel.x86_64)
+* openldap-devel
+* libfreetype-devel
+* libpng12-devel
+* libxml2-devel
+* libxslt-devel
+* sunrpc
+* gsl-devel
+* flex
+* xemacs
+* xemacs-sumo
+* doxygen
+* autoconf2.1
+* autoconf
+* mintty
+* bc
+* util-linux
+* unzip
+* time
