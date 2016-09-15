@@ -1,9 +1,14 @@
 # Detalle del Proceso de Instalación
 
-* ksh
-* blas-devel
-* expat-devel
-* jdk-1.7.0 rpm downloaded from oracle
+## ksh
+* Estaba instalado por defecto
+* Se instaló el paquete hsshshshshs
+
+
+
+## blas-devel
+## expat-devel
+## jdk-1.7.0 rpm downloaded from oracle
 * gcc
 * gcc-g++ (o gcc-c++.x86_64)
 * make
