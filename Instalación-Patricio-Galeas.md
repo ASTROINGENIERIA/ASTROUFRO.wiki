@@ -9,15 +9,17 @@
 * Se instaló: blas-devel.x86_64 : BLAS development libraries
 
 ## expat-devel
+
 ## jdk-1.7.0 rpm downloaded from oracle
-* gcc
-* gcc-g++ (o gcc-c++.x86_64)
-* make
-* byacc
-* gcc-fortran (o gcc-gfortran)
-* patch
-* vim
-* cvs
+
+## gcc
+## gcc-g++ (o gcc-c++.x86_64)
+## make
+## byacc
+## gcc-fortran (o gcc-gfortran)
+## patch
+## vim
+## cvs
 * subversion
 * openssh
 * git
