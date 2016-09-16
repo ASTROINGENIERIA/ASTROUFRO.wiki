@@ -1,12 +1,13 @@
 # Detalle del Proceso de Instalación
 
 ## ksh
-* Estaba instalado por defecto
-* Se instaló el paquete hsshshshshs
-
-
+* No estaba instalado.
+* Se instaló: ksh.x86_64 : The Original ATT Korn Shell
 
 ## blas-devel
+* No estaba instalado.
+* Se instaló: blas-devel.x86_64 : BLAS development libraries
+
 ## expat-devel
 ## jdk-1.7.0 rpm downloaded from oracle
 * gcc
