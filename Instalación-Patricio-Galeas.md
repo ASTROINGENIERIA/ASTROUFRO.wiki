@@ -18,13 +18,24 @@
 * Se instaló : jdk.x86_64 2000:1.7.0_80-fcs
 
 ## gcc
-## gcc-g++ (o gcc-c++.x86_64)
+* Presente: gcc.x86_64  4.4.7-17.el6
+
+## gcc-g++
+* No instalado
+* Se instaló : gcc-c++.x86_64 y dependencia libstdc++-devel x86_64
+
 ## make
+
 ## byacc
+
 ## gcc-fortran (o gcc-gfortran)
+
 ## patch
+
 ## vim
+
 ## cvs
+
 * subversion
 * openssh
 * git
