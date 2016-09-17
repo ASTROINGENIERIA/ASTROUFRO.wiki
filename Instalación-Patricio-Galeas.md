@@ -25,6 +25,7 @@
 * Se instaló : gcc-c++.x86_64 y dependencia libstdc++-devel x86_64
 
 ## make
+* Presente : make.x86_64 1:3.81-23.el6 
 
 ## byacc
 
