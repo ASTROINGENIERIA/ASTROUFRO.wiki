@@ -12,7 +12,10 @@
 * No instalado
 * Se instaló : expat-devel.x86_64 : Libraries and header files to develop applications using expat
 
-## jdk-1.7.0 rpm downloaded from oracle
+## jdk-1.7.0 
+* No instalado
+* Descargado desde oracle
+* Se instaló : jdk.x86_64 2000:1.7.0_80-fcs
 
 ## gcc
 ## gcc-g++ (o gcc-c++.x86_64)
