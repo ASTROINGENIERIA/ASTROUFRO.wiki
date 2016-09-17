@@ -1,14 +1,16 @@
 # Detalle del Proceso de Instalación
 
 ## ksh
-* No estaba instalado.
+* No instalado.
 * Se instaló: ksh.x86_64 : The Original ATT Korn Shell
 
 ## blas-devel
-* No estaba instalado.
+* No instalado.
 * Se instaló: blas-devel.x86_64 : BLAS development libraries
 
 ## expat-devel
+* No instalado
+* Se instaló : expat-devel.x86_64 : Libraries and header files to develop applications using expat
 
 ## jdk-1.7.0 rpm downloaded from oracle
 
