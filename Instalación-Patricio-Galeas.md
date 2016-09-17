@@ -28,12 +28,18 @@
 * Presente : make.x86_64 1:3.81-23.el6 
 
 ## byacc
+* No instalado
+* Se instaló: byacc.x86_64 0:1.9.20070509-7.el6
 
 ## gcc-fortran (o gcc-gfortran)
+* Presente : gcc-gfortran.x86_64 4.4.7-17.el6
 
 ## patch
+* No instalado
+* Se instaló : patch.x86_64 2.6-6.el6 
 
 ## vim
+* Presente : vim-common.x86_64
 
 ## cvs
 
