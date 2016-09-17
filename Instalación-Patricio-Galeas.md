@@ -48,65 +48,65 @@
 ## subversion
 * No instalado
 * Se instaló : subversion.x86_64 0:1.6.11-15.el6_7 
- 
+
 ## openssh
 
-* git
+## git
 
-* libX11-devel
+## libX11-devel
 
-* libncurses-devel (o ncurses-devel.x86_64)
+## libncurses-devel (o ncurses-devel.x86_64)
 
-* libncursesw-devel
+## libncursesw-devel
 
-* readline
+## readline
 
-* libgdbm-devel
+## libgdbm-devel
 
-* libbz2-devel (o bzip2-devel)
+## libbz2-devel (o bzip2-devel)
 
-* zlib-devel 
+## zlib-devel 
 
-* libsqllite3-devel (o sqlite-devel.x86_64)
+## libsqllite3-devel (o sqlite-devel.x86_64)
 
-* openssl-devel
+## openssl-devel
 
-* gdbm
+## gdbm
 
-* libdb4.5-devel (o db4-devel.x86_64)
+## libdb4.5-devel (o db4-devel.x86_64)
 
-* openldap-devel
+## openldap-devel
 
-* libfreetype-devel
+## libfreetype-devel
 
-* libpng12-devel
+## libpng12-devel
 
-* libxml2-devel
+## libxml2-devel
 
-* libxslt-devel
+## libxslt-devel
 
-* sunrpc
+## sunrpc
 
-* gsl-devel
+## gsl-devel
 
-* flex
+## flex
 
-* xemacs
+## xemacs
 
-* xemacs-sumo
+## xemacs-sumo
 
-* doxygen
+## doxygen
 
-* autoconf2.1
+## autoconf2.1
 
-* autoconf
+## autoconf
 
-* mintty
+## mintty
 
-* bc
+## bc
 
-* util-linux
+## util-linux
 
-* unzip
+## unzip
 
-* time
+## time
