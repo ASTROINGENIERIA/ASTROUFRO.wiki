@@ -60,9 +60,12 @@
 * No instalado
 * Se instaló : libX11-devel.x86_64 0:1.6.3-2.el6
 
-## libncurses-devel (o ncurses-devel.x86_64)
+## libncurses-devel
+* No instalado
+* Se instaló : ncurses-devel x86_64
 
 ## libncursesw-devel
+* NO ENCONTRADO
 
 ## readline
 
