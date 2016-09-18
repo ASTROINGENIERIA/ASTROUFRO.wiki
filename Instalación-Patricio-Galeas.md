@@ -50,10 +50,15 @@
 * Se instaló : subversion.x86_64 0:1.6.11-15.el6_7 
 
 ## openssh
+* Presente : openssh.x86_64 5.3p1-118.1.el6_8
 
 ## git
+* No instalado
+* Se instaló : git.x86_64 1.7.1-4.el6_7.1
 
 ## libX11-devel
+* No instalado
+* Se instaló : libX11-devel.x86_64 0:1.6.3-2.el6
 
 ## libncurses-devel (o ncurses-devel.x86_64)
 
