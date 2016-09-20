@@ -43,7 +43,7 @@
 
 ## cvs
 * No instalado
-: Se instaló: cvs.x86_64
+* Se instaló: cvs.x86_64
 
 ## subversion
 * No instalado
@@ -68,20 +68,34 @@
 * NO ENCONTRADO
 
 ## readline
+* Presente: readline.x86_64 6.0-4.el6
 
 ## libgdbm-devel
+* No instalado.
+* Se instaló : gdbm-devel.x86_64
 
-## libbz2-devel (o bzip2-devel)
+## libbz2-devel
+* No instalado
+* Se instaló : bzip2-devel   x86_64
 
 ## zlib-devel 
+* No instalado
+* Se instaló : zlib-devel    x86_64
 
 ## libsqllite3-devel (o sqlite-devel.x86_64)
+* NO instalado
+* Se instaló : sqlite-devel  x86_64
 
 ## openssl-devel
+* No instalado
+* Se instaló : openssl-devel  x86_64
 
 ## gdbm
+* Presente : gdbm.x86_64
 
-## libdb4.5-devel (o db4-devel.x86_64)
+## libdb4.5-devel
+* No instalado
+* Se instaló : db4-devel   x86_64
 
 ## openldap-devel
 
