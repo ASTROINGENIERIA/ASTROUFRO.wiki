@@ -1,5 +1,8 @@
 # Detalle del Proceso de Instalación
 
+## Sistema Operativo
+Se instaló CentOS 6.8 de 32bits (CentOS-6.8-i386-LiveCD.iso)
+
 ## ksh
 * No instalado.
 * Se instaló: ksh.i686 0:20120801-33.el6
