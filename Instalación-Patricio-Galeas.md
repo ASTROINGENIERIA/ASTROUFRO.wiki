@@ -1,7 +1,7 @@
-# Detalle del Proceso de Instalación
+# Instalación del Sistema Operativo
+* Se instaló una máquina virtual con CentOS 6.8 de 32bits (CentOS-6.8-i386-LiveCD.iso)
 
-## Sistema Operativo
-* Se instaló CentOS 6.8 de 32bits (CentOS-6.8-i386-LiveCD.iso)
+# Detalle del Proceso de Instalación de Paquetes
 
 ## ksh
 * No instalado.
