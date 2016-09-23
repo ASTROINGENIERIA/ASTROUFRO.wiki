@@ -217,3 +217,6 @@
 * Presente : time.i686  1.7-38.el6 
 
 # Obtención Código ACS desde Git
+    ~ $  git clone git@github.com:ACS-Community/ACS.git
+                          o usando
+    ~ $  git clone https://github.com/ACS-Community/ACS
