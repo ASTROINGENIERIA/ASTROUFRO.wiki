@@ -65,45 +65,58 @@
  * perl-URI.noarch 0:1.40-2.el6
 
 ## openssh
-* Presente : openssh.x86_64 5.3p1-118.1.el6_8
+* Presente : openssh.i686 5.3p1-118.1.el6_8
 
 ## git
 * No instalado
-* Se instaló : git.x86_64 1.7.1-4.el6_7.1
+* Se instaló : git.i686 0:1.7.1-4.el6_7.1                                                    
+* Dependencias : 
+ * perl-Error.noarch 1:0.17015-4.el6
+ * perl-Git.noarch 0:1.7.1-4.el6_7.1 
 
 ## libX11-devel
 * No instalado
-* Se instaló : libX11-devel.x86_64 0:1.6.3-2.el6
+* Se instaló : libX11-devel.i686 0:1.6.3-2.el6
+* Dependencias : 
+ * libXau-devel.i686 0:1.0.6-4.el6
+ * libxcb-devel.i686 0:1.11-2.el6
+ * xorg-x11-proto-devel.noarch 0:7.7-13.el6 
 
 ## libncurses-devel
 * No instalado
-* Se instaló : ncurses-devel x86_64
+* Se instaló : ncurses-devel.i686 0:5.7-4.20090207.el6 
 
 ## libncursesw-devel
-* NO ENCONTRADO
+* Segun **pkgs.org** este paquete estaría incluido en `libncurses-devel`
 
 ## readline
-* Presente: readline.x86_64 6.0-4.el6
+* Presente: readline.i686  6.0-4.el6
 
 ## libgdbm-devel
 * No instalado.
-* Se instaló : gdbm-devel.x86_64
+* Se instaló : gdbm-devel.i686 0:1.8.0-39.el6 
 
 ## libbz2-devel
 * No instalado
-* Se instaló : bzip2-devel   x86_64
+* Se instaló : bzip2-devel.i686 0:1.0.5-7.el6_0
 
 ## zlib-devel 
 * No instalado
-* Se instaló : zlib-devel    x86_64
+* Se instaló : zlib-devel.i686 0:1.2.3-29.el6  
 
-## libsqllite3-devel (o sqlite-devel.x86_64)
-* NO instalado
-* Se instaló : sqlite-devel  x86_64
+## libsqllite3-devel
+* No instalado
+* Se instaló : sqlite-devel.i686 0:3.6.20-1.el6_7.2  
 
 ## openssl-devel
 * No instalado
-* Se instaló : openssl-devel  x86_64
+* Se instaló : openssl-devel.i686 0:1.0.1e-48.el6_8.1
+* Dependencias : 
+ * keyutils-libs-devel.i686 0:1.4-5.el6    
+ * krb5-devel.i686 0:1.10.3-57.el6      
+ * libcom_err-devel.i686 0:1.41.12-22.el6  
+ * libselinux-devel.i686 0:2.0.94-7.el6 
+ * libsepol-devel.i686 0:2.0.41-4.el6 
 
 ## gdbm
 * Presente : gdbm.x86_64
