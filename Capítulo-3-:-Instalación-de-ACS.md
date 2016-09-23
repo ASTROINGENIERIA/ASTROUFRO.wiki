@@ -87,9 +87,9 @@ Los siguientes pasos son necesarios para la compilación de ACS:
 1. Source the ACS bash profile `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs`
 1. Download the external products `cd ACS/ExtProd/PRODUCTS; ./download-products.sh`
 1. Build the external products `cd ACS/ExtProd/INSTALL; ./buildTools`
- 1. En buildOpenSpliceDDS : no es compatible con arquitectura de 64 bits.
- 1. En buildJacORB : Antes de hacer el ./buildTools, se necesita conexión a Internet.
- 1. En buildPython : Antes de hacer el ./buildTools, es necesario instalar el paquete python-virtualenv.
+ 1. En `buildOpenSpliceDDS` : no es compatible con arquitectura de 64 bits.
+ 1. En `buildJacORB` : Antes de hacer el ./buildTools, se necesita conexión a Internet.
+ 1. En `buildPython` : Antes de hacer el ./buildTools, es necesario instalar el paquete python-virtualenv.
 
 
 1. Export the following environment variables: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
