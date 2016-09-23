@@ -199,12 +199,16 @@
 
 ## mintty
 * No instalado
-* 
+* Segun ALMA, no es necesario
 
 ## bc
+* Presente : bc.i686  1.06.95-1.el6
 
 ## util-linux
+* Presente : util-linux-ng-2.17.2-12.24.el6.i686
 
 ## unzip
+* Presente : unzip.i686  6.0-4.el6
 
 ## time
+* Presente : time.i686  1.7-38.el6 
