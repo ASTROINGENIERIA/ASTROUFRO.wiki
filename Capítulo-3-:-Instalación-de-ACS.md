@@ -27,6 +27,8 @@ Nuevos _desarrollos_ y _parches_ son constantemente aplicados al _master_, mient
 
 ACS puede ser compilado en Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit  (tambien funciona en CentOS y Scientific Linux). En RHEL 6.X, falla mico ORB que es parte de productos externos, pero no afecta el resto de la instalación. 
 
+Antes de instalar los paquetes requeridos por ACS, se recomienda hacer una actualización inicial del sistema:
+* yum update
 La compilación de ACS, requiere la instalación del set de paquetes de herramientas de desarrollo (development tools package set), además de los siguientes paquetes:
 * ksh
 * blas-devel
