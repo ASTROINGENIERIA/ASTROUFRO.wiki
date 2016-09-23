@@ -2,52 +2,67 @@
 
 ## ksh
 * No instalado.
-* Se instaló: ksh.x86_64 : The Original ATT Korn Shell
+* Se instaló: ksh.i686 0:20120801-33.el6
 
 ## blas-devel
 * No instalado.
-* Se instaló: blas-devel.x86_64 : BLAS development libraries
+* Se instaló: blas-devel.i686 0:3.2.1-4.el6
+* Dependencias :
+ * blas.i686 0:3.2.1-4.el6              cloog-ppl.i686 0:0.15.7-1.2.el6          
+ * cpp.i686 0:4.4.7-17.el6              gcc.i686 0:4.4.7-17.el6                  
+ * gcc-gfortran.i686 0:4.4.7-17.el6     glibc-devel.i686 0:2.12-1.192.el6        
+ * glibc-headers.i686 0:2.12-1.192.el6  kernel-headers.i686 0:2.6.32-642.4.2.el6 
+ * libgfortran.i686 0:4.4.7-17.el6      libgomp.i686 0:4.4.7-17.el6              
+ * mpfr.i686 0:2.4.1-6.el6              ppl.i686 0:0.10.2-11.el6  
 
 ## expat-devel
 * No instalado
-* Se instaló : expat-devel.x86_64 : Libraries and header files to develop applications using expat
+* Se instaló : expat-devel.i686 0:2.0.1-11.el6_2 
 
 ## jdk-1.7.0 
 * No instalado
 * Descargado desde oracle
-* Se instaló : jdk.x86_64 2000:1.7.0_80-fcs
+* Se instaló : ????????
 
 ## gcc
-* Presente: gcc.x86_64  4.4.7-17.el6
+* Presente: gcc.i686 4.4.7-17.el6
 
 ## gcc-g++
 * No instalado
-* Se instaló : gcc-c++.x86_64 y dependencia libstdc++-devel x86_64
+* Se instaló : gcc-c++.i686 0:4.4.7-17.el6  
+* Dependencias : 
+ * libstdc++-devel.i686 0:4.4.7-17.el6 
 
 ## make
-* Presente : make.x86_64 1:3.81-23.el6 
+* Presente : make.i686 1:3.81-23.el6 
 
 ## byacc
 * No instalado
-* Se instaló: byacc.x86_64 0:1.9.20070509-7.el6
+* Se instaló: byacc.i686 0:1.9.20070509-7.el6 
 
-## gcc-fortran (o gcc-gfortran)
-* Presente : gcc-gfortran.x86_64 4.4.7-17.el6
+## gcc-fortran
+* Presente : gcc-gfortran.i686  4.4.7-17.el6  
 
 ## patch
 * No instalado
-* Se instaló : patch.x86_64 2.6-6.el6 
+* Se instaló : patch.i686 0:2.6-6.el6  
 
 ## vim
-* Presente : vim-common.x86_64
+* Presente : vim-common.i686 2:7.4.629-5.el6
 
 ## cvs
 * No instalado
-* Se instaló: cvs.x86_64
+* Se instaló: cvs.i686 0:1.11.23-16.el6
 
 ## subversion
 * No instalado
-* Se instaló : subversion.x86_64 0:1.6.11-15.el6_7 
+* Se instaló : subversion.i686 0:1.6.11-15.el6_7
+* Dependencias : 
+ * apr.i686 0:1.3.9-5.el6_2
+ * apr-util.i686 0:1.3.9-3.el6_0.1
+ * neon.i686 0:0.29.3-3.el6_4
+ * pakchois.i686 0:0.4-3.2.el6
+ * perl-URI.noarch 0:1.40-2.el6
 
 ## openssh
 * Presente : openssh.x86_64 5.3p1-118.1.el6_8
