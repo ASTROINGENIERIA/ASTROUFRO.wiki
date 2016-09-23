@@ -28,7 +28,8 @@ Nuevos _desarrollos_ y _parches_ son constantemente aplicados al _master_, mient
 ACS puede ser compilado en Red Hat Enterpise Linux 5.X or 6.X, 32-bit or 64-bit  (tambien funciona en CentOS y Scientific Linux). En RHEL 6.X, falla mico ORB que es parte de productos externos, pero no afecta el resto de la instalación. 
 
 Antes de instalar los paquetes requeridos por ACS, se recomienda hacer una actualización inicial del sistema:
-* yum update
+`yum update`
+
 La compilación de ACS, requiere la instalación del set de paquetes de herramientas de desarrollo (development tools package set), además de los siguientes paquetes:
 * ksh
 * blas-devel
@@ -86,9 +87,9 @@ Los siguientes pasos son necesarios para la compilación de ACS:
 1. Source the ACS bash profile `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs`
 1. Download the external products `cd ACS/ExtProd/PRODUCTS; ./download-products.sh`
 1. Build the external products `cd ACS/ExtProd/INSTALL; ./buildTools`
- 1. En ./buildOpenSpliceDDS : no es compatible con arquitectura de 64 bits.
- 1. En ./buildJacORB : necesita conexión a Internet.
- 1. En ./buildPython : necesita el paquete python-virtualenv.
+ 1. En buildOpenSpliceDDS : no es compatible con arquitectura de 64 bits.
+ 1. En buildJacORB : Antes de hacer el ./buildTools, se necesita conexión a Internet.
+ 1. En buildPython : Antes de hacer el ./buildTools, es necesario instalar el paquete python-virtualenv.
 
 
 1. Export the following environment variables: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
