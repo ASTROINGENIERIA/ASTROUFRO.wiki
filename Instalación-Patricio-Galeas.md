@@ -119,39 +119,87 @@
  * libsepol-devel.i686 0:2.0.41-4.el6 
 
 ## gdbm
-* Presente : gdbm.x86_64
+* Presente : gdbm.i686 1.8.0-39.el6
 
 ## libdb4.5-devel
 * No instalado
-* Se instaló : db4-devel   x86_64
+* Se instaló : db4-devel.i686 0:4.7.25-20.el6_7                                              
+* Dependencias : 
+ * db4-cxx.i686 0:4.7.25-20.el6_7 
 
 ## openldap-devel
+* No instalado
+* Se instaló : openldap-devel.i686 0:2.4.40-12.el6
+* Dependencias : 
+ * cyrus-sasl-devel.i686 0:2.1.23-15.el6_6.2 
 
 ## libfreetype-devel
+* No instalado
+* Se instaló : freetype-devel.i686 0:2.3.11-17.el6
 
 ## libpng12-devel
+* No instalado
+* Se instaló : libpng-devel.i686 2:1.2.49-2.el6_7   
 
 ## libxml2-devel
+* No instalado
+* Se instaló : libxml2-devel.i686 0:2.7.6-21.el6_8.1 
 
 ## libxslt-devel
+* No instalado
+* Se instaló : libxslt-devel.i686 0:1.1.26-2.el6_3.1  
+* Dependencias : 
+ * libgcrypt-devel.i686 0:1.4.5-11.el6_4   
+ * libgpg-error-devel.i686 0:1.7-4.el6 
 
 ## sunrpc
+* Este paquete no pudo ser encontrado y segun ALMA puede descartarse.
 
 ## gsl-devel
+* No instalado
+* Se instaló : gsl-devel.i686 0:1.13-1.el6                                                   
+* Dependencias : 
+ * autoconf.noarch 0:2.63-5.1.el6         
+ * automake.noarch 0:1.11.1-4.el6        
+ * gsl.i686 0:1.13-1.el6  
 
 ## flex
+* No instalado
+* Se instaló : flex.i686 0:2.5.35-9.el6 
 
 ## xemacs
+* No instalado
+* Para instalar se necesita el repositorio **epel** : ´yum install epel-release´
+* Se instaló : xemacs.i686 0:21.5.31-5.el6
+* Dependencias : 
+ * Canna-libs.i686 0:3.7p3-28.el6                                                
+ * compface.i686 0:1.5.2-11.el6                                                  
+ * giflib.i686 0:4.1.6-3.1.el6                                                   
+ * libXpm.i686 0:3.5.10-2.el6                                                    
+ * neXtaw.i686 0:0.15.1-14.el6                                                   
+ * xemacs-common.i686 0:21.5.31-5.el6                                            
+ * xemacs-filesystem.i686 0:21.5.31-5.el6                                        
+ * xemacs-packages-base.noarch 0:20100727-1.el6                                  
+ * xorg-x11-fonts-ISO8859-1-75dpi.noarch 0:7.2-11.el6 
 
 ## xemacs-sumo
+* No instalado
+* No se encuentra disponible para la versión de CentOS 6. Estaba sólo para CentOS 5.
 
 ## doxygen
-
-## autoconf2.1
+* No instalado
+* Se instaló : doxygen.i686 1:1.6.1-6.el6 
 
 ## autoconf
+* Presente : autoconf.noarch 2.63-5.1.el6  
+
+## autoconf2.1
+* No Instalado
+* Se instaló : autoconf213.noarch 0:2.13-20.1.el6 
 
 ## mintty
+* No instalado
+* 
 
 ## bc
 
