@@ -69,5 +69,5 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 ### Compilacion del codigo fuente
  1. Es necesario crear el directorio de alma mediante el comando `sudo mkdir /alma/` y cambiar el propietario de esta al usuario que realizara la compilacion mediante el comando `sudo chown -R <user> /alma` en este caso el usuario es alberto por lo que el comando quedaria como `sudo chown -R Alberto /alma`.
  1. Es necesario guardar los cambios realizados a las variables de entorno mediante el comando `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs` .
- 1. Es necesario descargar los productos externos mediante el comando `cd ACS/ExtProd/PRODUCTS` y luego  `sudo ./download-products.sh` .
+ 1. Es necesario descargar los productos externos utilizados por la compilacion de ACS, mediante el comando `cd ACS/ExtProd/PRODUCTS` y luego  `sudo ./download-products.sh` .
  1.
