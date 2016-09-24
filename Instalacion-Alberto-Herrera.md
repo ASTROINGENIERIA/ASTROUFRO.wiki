@@ -72,3 +72,15 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  1. Es necesario guardar los cambios realizados a las variables de entorno mediante el comando `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs` .
  1. Es necesario descargar los productos externos utilizados por la compilacion de ACS, mediante el comando `cd ACS/ExtProd/PRODUCTS` y luego  `sudo ./download-products.sh` .
  1. Para compilar los productos descargados anteriormente, es necesario utilizar el comando `cd /ACS/ExtProd/INSTALL` y luego `sudo ./buildTools` . Cabe destacar que dicho proceso puede tardar varios minutos incluso horas dependiendo del procesador del equipo, ademas que es necesaria la conexion a internet para una correcta compilacion.
+
+
+#***PROBLEMAS***
+
+1- Para poder hacer un usuario superusuario (todos los privilegios) es necesario modificar el archivo /etc/sudoers y agregar el debajo de root el usuario en cuestion con ALL=(ALL)	ALL.
+2-Para poder hacer la compilacion del modulo PyModule fue necesario instalar pip (yum install python-pip) y ademas obtener el easy_setup (wget https://bootstrap.pypa.io/ez_setup.py -O - | python)
+
+3-Para poder hacer la compilacion del modulo Python fue necesario modificar el batch de compilacion buildPython que tenia un error al momento de asignar la variable de entorno PYTHON_ROOT (Queda pendiente el ver si modificar en el batch encargado de definir las variables de entornos, afecta en algo para el posterior funcionamiento de ACS, a modo de ejemplo en el equipo la ruta de python no se encuentra dentro de la carpeta /alma como lo propone el batch de variables de entorno si no mas bien se encuentra dentro de /usr/python) por lo que se seteo manualmente (cp /ACS/ExtProd/PRODUCTS/compileall.py "/usr/lib/python$PYTHONVER/") la copia de una libreria que anteriormente estaba de manera dinamica. Lamentablemente por alguna razon el batch de ACS no setea correctamente la variable de entorno de PYTHON_ROOT.
+
+4-El batch de variables de entorno de ACS esta seteando de manera erronea las direcciones a las que estas apuntan.
+
+5-Como conclusion general, por alguna razon al momento de seleccionar como fuente de definicion de variables de entorno la batch de ACS no apunta las variables o no las registra como deberia ser. Cuando se realiza el source desde una consola se pueden comprobar sus valores mediante un echo $nombre_variable pero revisando los batch que realizan las compilaciones he podido notar que estos no reciben estos punteros, a modo de ejemplo en el buildTAO, de tantas que se ocupan hay 3 en particular con las que saque esta conclusion ACE_ROOT_DIR la cual apunta a nulo ACE_ROOT la cual tambien apunta a nulo y que se define a partir de la anterior en el archibo batchrc de ACS.
