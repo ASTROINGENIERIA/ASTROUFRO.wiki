@@ -58,9 +58,6 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: sunrpc (Se ha optado por ignorar este paquete)
  * Nombre del paquete: mintty  (Se ha optado por ignorar este paquete)
 
-
-
-
 ### Copia del codigo fuente
-En una primera instancia, necesitamos 
+ Para esta etapa de la instalacion, es necesario importar el codigo fuente desde el repositorio de ALMA mediante el siguiente comando `git clone https://github.com/ACS-Community/ACS`, este proceso puede tomar mucho tiempo dependiendo de la conexion de red (Con una descarga de 2 Mb/s el proceso tarda al rededor de 30 minutos).
 
