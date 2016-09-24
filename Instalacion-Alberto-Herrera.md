@@ -14,6 +14,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * En caso de no utilizar el usuario root, es necesario que el usuario que se este utilizando tenga permisos de super usuario, por lo que es necesario modificar el archivo ubicado en `/etc/sudoers` con cualquier editor de texto plano (vim, nano, gedit, etc) y añadir debajo de la definicion del usuario root el usuario en cuestion añadiendo exactamente los mismos atributos que el usuario root posee, con esto, el usuario utilizado en cuestion podra realizar cualquier tarea que necesite de un super usuario (dentro de ellas la instalacion de paquetes, necesaria para el siguiente paso).
  * Antes de realizar el proceso de instalacion, es recomendable realizar una actualizacion al sistema de gestor de paquetes utilizado por CentOS, para esto es necesario seguir la siguiente cadena de comandos en su orden respectivo. `sudo yum clean all` -> `sudo yum update` -> `sudo yum upgrade` -> `reboot` .
 
+ * Cuando se ejecuta un script o comando dentro de una consola, este crea un sub proceso (proceso hijo) el cual es ejecutado por la shell (proceso padre), si el comando o script ejecutado realiza modificaciones en las variables de entornos del sistema, estos no seran permanentes sino temporales hasta que la ejecucion del comando o script finalice. Para efectos del proceso de compilacion en la instalacion de ACS, se utiliza el comando `source` de Bash, el cual permite dejar de manera permanente los cambios realizados a la hora de ejecutar un comando o script.
+
 ## Instalacion de ACS
 ### Instalacion de las dependencias
  * Nombre del paquete: ksh  (`sudo yum install ksh`)
@@ -66,6 +68,6 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
 ### Compilacion del codigo fuente
  1. Es necesario crear el directorio de alma mediante el comando `sudo mkdir /alma/` y cambiar el propietario de esta al usuario que realizara la compilacion mediante el comando `sudo chown -R <user> /alma` en este caso el usuario es alberto por lo que el comando quedaria como `sudo chown -R Alberto /alma`.
- 1. Es necesario crear el bash profile de alma mediante el comando `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs` .
+ 1. Es necesario guardar los cambios realizados a las variables de entorno mediante el comando `source ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs` .
  1. Es necesario descargar los productos externos mediante el comando `cd ACS/ExtProd/PRODUCTS` y luego  `sudo ./download-products.sh` .
  1.
