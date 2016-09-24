@@ -22,6 +22,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: blas-devel (`sudo yum install blas-devel`)
  * Nombre del paquete: expat-devel (`sudo yum install expat-devel`)
  * Nombre del paquete: jdk-1.7.0 (Descargado desde http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html)
+ * Nombre del paquete: pip (`sudo yum install python-pip`)
+ * Nombre del paquete  ez_setup (`wget https://bootstrap.pypa.io/ez_setup.py -O - | python`)
  * Nombre del paquete: gcc-g++ (`sudo yum install gcc-c++`) 
  * Nombre del paquete: byacc (`sudo yum install byacc `)
  * Nombre del paquete: patch (`sudo yum install patch `)
