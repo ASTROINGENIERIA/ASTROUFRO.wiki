@@ -2,13 +2,13 @@
 
 En el presente documento se describen los pasos necesarios para poder llevar a cabo la instalacion de Alma Common Software (ACS) en un equipo portatil. En una primera instancia se detallaran las caracteristicas del equipo utilizado para la instalacion, y posteriormente se describira el paso a paso de la misma.
 
-## Caracteristicas del equipo
+## **Caracteristicas del equipo**
  * Procesador: Intel i3 de tercera generacion con dos nucleos y cuatro hilos (2,4 GHz por nucleo).
  * Ram: 4 GB DDR3.
  * Disco Duro: 500 GB normal.
  * Sistema Operativo: CentOS 6.8 con arquitectura de 32 bits (i386) descargable desde > ftp://ftp.inf.utfsm.cl/pub/Linux/CentOS/6.8/isos/i386/CentOS-6.8-i386-LiveCD.iso .
 
-## Conocimientos previos a la instalacion
+## **Conocimientos previos a la instalacion**
  * **¿Que arquitectura debo elegir?** A la hora de elegir la arquitectura del sistema CentOS a utilizar, es necesario tener en cuenta que si se posee un equipo con un procesador de la familia Intel la arquitectura correspondiente es la `i386` (en referencia a la familia de procesadores Intel x86 en especifico a la version Intel i80386) arquitectura que define el sistema operativo a 32 bits, o bien `x86_64` (en referencia a la familia de procesadores intel compatibles con arquitecturas de 32 bits y 64 bits), .Si se posee un equipo con un procesador de la familia AMD la arquitectura correspondiente es la `x86_64` o en algunas ocaciones denominado `amd64`. Cabe destacar que la mayoria de los sistemas operativos vienen en ambas versiones (Procesadores basados en el intel 80386 y reconocida como i386, y procesadores basados en arquitectura dual x86_64).
 
  * **¿Que hacer si no se utiliza el usuario root?** En caso de no utilizar el usuario root, es necesario que el usuario que se este utilizando tenga permisos de super usuario, por lo que es necesario modificar el archivo ubicado en `/etc/sudoers` con cualquier editor de texto plano (vim, nano, gedit, etc) y añadir debajo de la definicion del usuario root el usuario en cuestion añadiendo exactamente los mismos atributos que el usuario root posee, con esto, el usuario utilizado en cuestion podra realizar cualquier tarea que necesite de un super usuario (dentro de ellas la instalacion de paquetes, necesaria para el siguiente paso).
@@ -16,7 +16,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
  * **¿Que hace el comando source?** Cuando se ejecuta un script o comando dentro de una consola, este crea un sub proceso (proceso hijo) el cual es ejecutado por la shell (proceso padre), si el comando o script ejecutado realiza modificaciones en las variables de entornos del sistema, estos no seran permanentes sino temporales hasta que la ejecucion del comando o script finalice. Para efectos del proceso de compilacion en la instalacion de ACS, se utiliza el comando `source` de Bash, el cual permite dejar de manera permanente los cambios realizados a la hora de ejecutar un comando o script.
 
-## Instalacion de ACS
+## **Instalacion de ACS**
 ### Instalacion de las dependencias
  * Nombre del paquete: ksh  (`sudo yum install ksh`)
  * Nombre del paquete: blas-devel (`sudo yum install blas-devel`)
