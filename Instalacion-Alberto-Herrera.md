@@ -39,7 +39,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: libxslt-devel (`sudo yum install libxslt-devel `)
  * Nombre del paquete: gsl-devel (`sudo yum install gsl-devel `)
  * Nombre del paquete: flex (`sudo yum install flex `)
- * Nombre del paquete: xemacs (`yum install epel-release` y luego `yum install xemacs `)
+ * Nombre del paquete: xemacs (`sudo yum install epel-release` y luego `sudo yum install xemacs `)
  * Nombre del paquete: doxygen (`sudo yum install doxygen `)
  * Nombre del paquete: autoconf2.1 (`sudo yum install autoconf213 `)
  * Nombre del paquete: bc (Este paquete ya se encuentra instalado)
