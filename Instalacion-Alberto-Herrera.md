@@ -88,6 +88,13 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
 
 
+# REFERENCIAS
+ *Instalacion de paquetes rpm en CentOS: http://www.linux-es.org/node/672
+ *Configuracion de variables de entorno basicas: http://www.webtutoriales.com/articulos/configurar-variables-de-entorno-en-linux
+ *Como fucniona el comando source: http://www.aradaen.com/tips-y-trucos/comando-source-evitando-la-creacion-de-subprocesos-en-bash/
+ *Como funciona el comando yum: http://soyadmin.com/2015/04/guia-y-uso-del-comando-yum-en-linux-centos-red-hat-y-fedora/
+
+
 
 
 
