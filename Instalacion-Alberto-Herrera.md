@@ -10,6 +10,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
 ## Conocimientos previos a la instalacion
  * En caso de no utilizar el usuario root, es necesario que el usuario que se este utilizando tenga permisos de super usuario, por lo que es necesario modificar el archivo ubicado en `/etc/sudoers` con cualquier editor de texto plano (vim, nano, gedit, etc) y añadir debajo de la definicion del usuario root el usuario en cuestion añadiendo exactamente los mismos atributos que el usuario root posee, con esto, el usuario utilizado en cuestion podra realizar cualquier tarea que necesite de un super usuario (dentro de ellas la instalacion de paquetes, necesaria para el siguiente paso).
+ * Antes de realizar el proceso de instalacion, es recomendable realizar una actualizacion al sistema mediante el comando `sudo yum update`
 
 ## Instalacion de ACS
 ### Instalacion de las dependencias
