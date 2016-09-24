@@ -77,6 +77,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 #***PROBLEMAS***
 
 1- Para poder hacer un usuario superusuario (todos los privilegios) es necesario modificar el archivo /etc/sudoers y agregar el debajo de root el usuario en cuestion con ALL=(ALL)	ALL.
+
+
 2-Para poder hacer la compilacion del modulo PyModule fue necesario instalar pip (yum install python-pip) y ademas obtener el easy_setup (wget https://bootstrap.pypa.io/ez_setup.py -O - | python)
 
 3-Para poder hacer la compilacion del modulo Python fue necesario modificar el batch de compilacion buildPython que tenia un error al momento de asignar la variable de entorno PYTHON_ROOT (Queda pendiente el ver si modificar en el batch encargado de definir las variables de entornos, afecta en algo para el posterior funcionamiento de ACS, a modo de ejemplo en el equipo la ruta de python no se encuentra dentro de la carpeta /alma como lo propone el batch de variables de entorno si no mas bien se encuentra dentro de /usr/python) por lo que se seteo manualmente (cp /ACS/ExtProd/PRODUCTS/compileall.py "/usr/lib/python$PYTHONVER/") la copia de una libreria que anteriormente estaba de manera dinamica. Lamentablemente por alguna razon el batch de ACS no setea correctamente la variable de entorno de PYTHON_ROOT.
