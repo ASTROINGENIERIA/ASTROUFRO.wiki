@@ -42,6 +42,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: libpng12-devel (`sudo yum install libpng-devel `)
  * Nombre del paquete: libxml2-devel (`sudo yum install libxml2-devel `)
  * Nombre del paquete: libxslt-devel (`sudo yum install libxslt-devel `)
+ * Nombre del paquete: python-virtualenv (`sudo yum install python-virtualenv`)
  * Nombre del paquete: gsl-devel (`sudo yum install gsl-devel `)
  * Nombre del paquete: flex (`sudo yum install flex `)
  * Nombre del paquete: xemacs (`sudo yum install epel-release` y luego `sudo yum install xemacs `)
