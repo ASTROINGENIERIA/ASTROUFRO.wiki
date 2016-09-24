@@ -81,7 +81,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
  1. Una vez descargados los ficheros necesarios para la compilacion de los productos externos que ACS utiliza, es necesario compilarlos mediante comando `cd /ACS/ExtProd/INSTALL` y luego `sudo ./buildTools` . Cabe destacar que dicho proceso puede tardar varios minutos incluso horas dependiendo del procesador del equipo, ademas que es necesaria la conexion a internet para una correcta compilacion.
 
- 1. Una vez compiladas todos los productos externos de ACS, entonces es necesario como paso previo a la compilacion de ACS definir dos nuevas variables de entorno mediante los comandos export `MAKE_NOSTATIC=yes` y `export MAKE_NOIFR_CHECK=on`
+ 1. Una vez compiladas todos los productos externos de ACS, entonces es necesario como paso previo a la compilacion de ACS definir dos nuevas variables de entorno mediante los comandos `export MAKE_NOSTATIC=yes` y `export MAKE_NOIFR_CHECK=on`
 
  1. Por ultimo, ya es posible realizar la compilacion de ACS. Si el proceso es ejecutado en un equipo con procesador multinucleo entonces la compilacion se realizara mediante el siguiente comando `cd /ACS` seguido por `MAKE_PARS=" -j nNucleos " make` donde nNucleos es el numero de nucleos que posea el equipo en el que se trabaja. En este caso el equipo posee 2 nucleos por lo que el comando se ejecutario asi `MAKE_PARS=" -j 2 " make` . En caso de que el procesador no sea multinucleo entonces la compilacion se realizara mediante el siguiente comando `cd /ACS` seguido por `make`.
 
