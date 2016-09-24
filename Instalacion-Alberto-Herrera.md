@@ -64,3 +64,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 ### Copia del codigo fuente
  Para esta etapa de la instalacion, es necesario importar el codigo fuente desde el repositorio de ALMA mediante el siguiente comando `sudo git clone https://github.com/ACS-Community/ACS`, este proceso puede tomar mucho tiempo dependiendo de la conexion de red (Con una descarga de 2 Mb/s el proceso tarda al rededor de 30 minutos).
 
+### Compilacion del codigo fuente
+ 1. Es necesario crear el directorio de alma mediante el comando `sudo mkdir /alma/` y cambiar el propietario de esta al usuario que realizara la compilacion mediante el comando `sudo chown -R <user> /alma` en este caso el usuario es alberto por lo que el comando quedaria como `sudo chown -R Alberto /alma`.
+ 1. 
+
