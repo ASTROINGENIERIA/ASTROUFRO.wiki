@@ -101,6 +101,8 @@ Para la instalacion de los siguientes paquetes utilizaremos el comando `sudo -s`
 
  * Como funciona el comando yum: http://www.linuxcommand.org/man_pages/yum8.html
 
+ * Como utilizar git: http://rogerdudler.github.io/git-guide/index.es.html
+
 
 
 
