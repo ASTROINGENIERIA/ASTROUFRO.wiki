@@ -114,4 +114,48 @@ Para la instalacion de los siguientes paquetes utilizaremos el comando `sudo -s`
 
 #***PROBLEMAS***
 
-7. A la hora de realizar la compilacion de ACS, no se encuentra el package de java `alma.ACSErr.ErrorTrace`
+ * A la hora de realizar la compilacion de ACS, no se encuentra el package de java `alma.ACSErr.ErrorTrace`
+buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
+
+ * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no)
+Error	jarsigner returned: 1
+
+/alma/ACS-2015.4/apache-ant-1.9.3/src/etc/testcases/taskdefs/signjar.xml:97: jarsigner returned: 1
+at org.apache.tools.ant.taskdefs.ExecTask.runExecute(ExecTask.java:643)
+at org.apache.tools.ant.taskdefs.ExecTask.runExec(ExecTask.java:669)
+at org.apache.tools.ant.taskdefs.ExecTask.execute(ExecTask.java:495)
+at org.apache.tools.ant.taskdefs.SignJar.signOneJar(SignJar.java:488)
+at org.apache.tools.ant.taskdefs.SignJar.execute(SignJar.java:403)
+at org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:292)
+at sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)
+at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.lang.reflect.Method.invoke(Method.java:606)
+at org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)
+at org.apache.tools.ant.Task.perform(Task.java:348)
+at org.apache.tools.ant.Target.execute(Target.java:435)
+at org.apache.tools.ant.Target.performTasks(Target.java:456)
+at org.apache.tools.ant.Project.executeSortedTargets(Project.java:1393)
+at org.apache.tools.ant.Project.executeTarget(Project.java:1364)
+at org.apache.tools.ant.BuildFileTest.executeTarget(BuildFileTest.java:324)
+at org.apache.tools.ant.taskdefs.SignJarTest.testURLKeystoreHTTP(SignJarTest.java:97)
+at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:57)
+at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.lang.reflect.Method.invoke(Method.java:606)
+at junit.framework.TestCase.runTest(TestCase.java:176)
+at junit.framework.TestCase.runBare(TestCase.java:141)
+at junit.framework.TestResult$1.protect(TestResult.java:122)
+at junit.framework.TestResult.runProtected(TestResult.java:142)
+at junit.framework.TestResult.run(TestResult.java:125)
+at junit.framework.TestCase.run(TestCase.java:129)
+at junit.framework.TestSuite.runTest(TestSuite.java:255)
+at junit.framework.TestSuite.run(TestSuite.java:250)
+at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:532)
+at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.launch(JUnitTestRunner.java:1165)
+at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.main(JUnitTestRunner.java:988)
+
+
+ * buildPyModules -> No puede importar el modulo pytz pero este si esta instalado en el sistema ?? ¿¿.
+			SOLUCION: `sudo pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23`
+
+Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
