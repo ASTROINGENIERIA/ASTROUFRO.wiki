@@ -40,7 +40,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: openssl-devel (`sudo yum install openssl-devel `)
  * Nombre del paquete: libdb4.5-devel  (`sudo yum install db4-devel `)
  * Nombre del paquete: openldap-devel (`sudo yum install openldap-devel `)
- * Nombre del paquete: libfreetype-devel (`sudo yum install libfreetype-devel `)
+ * Nombre del paquete: libfreetype-devel (`sudo yum install freetype-devel `)
  * Nombre del paquete: libpng12-devel (`sudo yum install libpng-devel `)
  * Nombre del paquete: libxml2-devel (`sudo yum install libxml2-devel `)
  * Nombre del paquete: libxslt-devel (`sudo yum install libxslt-devel `)
@@ -94,7 +94,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
  * Como fucniona el comando source: http://www.aradaen.com/tips-y-trucos/comando-source-evitando-la-creacion-de-subprocesos-en-bash/
 
- * Como funciona el comando yum: http://soyadmin.com/2015/04/guia-y-uso-del-comando-yum-en-linux-centos-red-hat-y-fedora/
+ * Como funciona el comando yum: http://www.linuxcommand.org/man_pages/yum8.html
 
 
 
