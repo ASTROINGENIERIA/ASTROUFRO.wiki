@@ -69,7 +69,7 @@ Para la instalacion de los siguientes paquetes utilizaremos el comando `sudo -s`
  * Nombre del paquete: sunrpc (Se ha optado por ignorar este paquete)
  * Nombre del paquete: mintty  (Se ha optado por ignorar este paquete)
  * Con la intencion de ahorrar trabajo en la instalacion de las dependencias copie y pegue el siguiente comando para la instalacion de estas:
-    `sudo -s; sudo yum install -y ksh blas-devel expat-devel gcc-c++ byacc patch cvs subversion openssh git libX11-devel ncurses-devel gdbm-devel bzip2-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex epel-release doxygen autoconf213; sudo yum list; sudo yum install -y xemacs python-pip python-virtualenv; sudo wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
+    `sudo -s; yum install -y ksh blas-devel expat-devel gcc-c++ byacc patch cvs subversion openssh git libX11-devel ncurses-devel gdbm-devel bzip2-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex epel-release doxygen autoconf213;  yum list -y;  yum install -y xemacs python-pip python-virtualenv;  wget https://bootstrap.pypa.io/ez_setup.py -O - | python; git clone https://bitbucket.org/AlbertoHP/jdk; rpm -ivh /home/jdk/jdk-7u79-linux-i586.rpm`
 
 ### Copia del codigo fuente
  Para esta etapa de la instalacion, es necesario importar el codigo fuente desde el repositorio de ALMA mediante el siguiente comando `sudo git clone https://github.com/ACS-Community/ACS`, este proceso puede tomar mucho tiempo dependiendo de la conexion de red (Con una descarga de 2 Mb/s el proceso tarda al rededor de 30 minutos).
