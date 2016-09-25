@@ -18,6 +18,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
 ## **INSTALACION DE ACS**
 ### Instalacion de las dependencias
+
+ * Nombre del paquete: epel-release (`sudo yum install epel-release`)
  * Nombre del paquete: ksh  (`sudo yum install ksh`)
  * Nombre del paquete: blas-devel (`sudo yum install blas-devel`)
  * Nombre del paquete: expat-devel (`sudo yum install expat-devel`)
@@ -47,7 +49,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: python-virtualenv (`sudo yum install python-virtualenv`)
  * Nombre del paquete: gsl-devel (`sudo yum install gsl-devel `)
  * Nombre del paquete: flex (`sudo yum install flex `)
- * Nombre del paquete: xemacs (`sudo yum install epel-release` y luego `sudo yum install xemacs `)
+ * Nombre del paquete: xemacs (`sudo yum install xemacs `)
  * Nombre del paquete: doxygen (`sudo yum install doxygen `)
  * Nombre del paquete: autoconf2.1 (`sudo yum install autoconf213 `)
  * Nombre del paquete: bc (Este paquete ya se encuentra instalado)
