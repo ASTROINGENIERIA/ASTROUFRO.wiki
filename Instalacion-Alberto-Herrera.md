@@ -18,7 +18,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 
 ## **INSTALACION DE ACS**
 ### Instalacion de las dependencias
-
+Para la instalacion de los siguientes paquetes utilizaremos el comando `sudo -s` para posicionarnos como usuario root.
+ 
  * Nombre del paquete: epel-release (`sudo yum install epel-release`)
  * Nombre del paquete: ksh  (`sudo yum install ksh`)
  * Nombre del paquete: blas-devel (`sudo yum install blas-devel`)
@@ -67,6 +68,8 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
  * Nombre del paquete: xemacs-sumo (Este paquete ya se encuentra instalado)
  * Nombre del paquete: sunrpc (Se ha optado por ignorar este paquete)
  * Nombre del paquete: mintty  (Se ha optado por ignorar este paquete)
+ * Con la intencion de ahorrar trabajo en la instalacion de las dependencias copie y pegue el siguiente comando para la instalacion de estas:
+    `sudo -s; sudo yum install -y ksh blas-devel expat-devel gcc-c++ byacc patch cvs subversion openssh git libX11-devel ncurses-devel gdbm-devel bzip2-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex epel-release doxygen autoconf213; sudo yum list; sudo yum install -y xemacs python-pip python-virtualenv; sudo wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
 
 ### Copia del codigo fuente
  Para esta etapa de la instalacion, es necesario importar el codigo fuente desde el repositorio de ALMA mediante el siguiente comando `sudo git clone https://github.com/ACS-Community/ACS`, este proceso puede tomar mucho tiempo dependiendo de la conexion de red (Con una descarga de 2 Mb/s el proceso tarda al rededor de 30 minutos).
