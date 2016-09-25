@@ -115,7 +115,9 @@ Para la instalacion de los siguientes paquetes utilizaremos el comando `sudo -s`
 #***PROBLEMAS***
 
  * A la hora de realizar la compilacion de ACS, no se encuentra el package de java `alma.ACSErr.ErrorTrace`
-buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
+
+
+ * buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
 
  * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no)
 Error	jarsigner returned: 1
