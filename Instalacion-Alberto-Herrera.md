@@ -179,28 +179,28 @@ at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.main(JUnitTestRu
 Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
 
  *make : Estos paquetes no se instalan: 
-LGPL/Tools/extpy SRC
-LGPL/Tools/extidl WS
-LGPL/CommonSoftware/xmlpybind SRC
-LGPL/CommonSoftware/acserridl WS
-LGPL/CommonSoftware/acsidlcommon WS
-LGPL/CommonSoftware/acsutil WS
-GPL/CommonSoftware/acsstartup SRC
-LGPL/CommonSoftware/loggingidl WS
-LGPL/CommonSoftware/logging WS
-LGPL/CommonSoftware/acserr WS
-LGPL/CommonSoftware/acserrTypes WS
-LGPL/CommonSoftware/acsQoS WS
-LGPL/CommonSoftware/acsthread WS
-LGPL/CommonSoftware/acscomponentidl WS
-LGPL/CommonSoftware/cdbidl WS
-LGPL/CommonSoftware/maciidl WS
-LGPL/CommonSoftware/baciidl WS
-LGPL/CommonSoftware/acsncidl WS
-LGPL/CommonSoftware/acsjlog SRC
-LGPL/CommonSoftware/repeatGuard WS
-LGPL/CommonSoftware/loggingtsTypes WS
-LGPL/CommonSoftware/jacsutil2 SRC
+############LGPL/Tools/extpy SRC
+############LGPL/Tools/extidl WS
+############LGPL/CommonSoftware/xmlpybind SRC
+############LGPL/CommonSoftware/acserridl WS
+############LGPL/CommonSoftware/acsidlcommon WS
+############LGPL/CommonSoftware/acsutil WS
+############GPL/CommonSoftware/acsstartup SRC
+############LGPL/CommonSoftware/loggingidl WS
+############LGPL/CommonSoftware/logging WS
+############LGPL/CommonSoftware/acserr WS
+############LGPL/CommonSoftware/acserrTypes WS
+############LGPL/CommonSoftware/acsQoS WS
+############LGPL/CommonSoftware/acsthread WS
+############LGPL/CommonSoftware/acscomponentidl WS
+############LGPL/CommonSoftware/cdbidl WS
+############LGPL/CommonSoftware/maciidl WS
+############LGPL/CommonSoftware/baciidl WS
+############LGPL/CommonSoftware/acsncidl WS
+############LGPL/CommonSoftware/acsjlog SRC
+############LGPL/CommonSoftware/repeatGuard WS
+############LGPL/CommonSoftware/loggingtsTypes WS
+############LGPL/CommonSoftware/jacsutil2 SRC
 ############ LGPL/CommonSoftware/cdb WS
 ############ LGPL/CommonSoftware/cdbChecker SRC
 ############ LGPL/CommonSoftware/codegen SRC
@@ -249,6 +249,9 @@ LGPL/CommonSoftware/jacsutil2 SRC
 ############ LGPL/CommonSoftware/containerTests MAIN
 ############ LGPL/CommonSoftware/acscourse WS
 ############ Benchmark/util SRC
+
+
+
 
 
 
