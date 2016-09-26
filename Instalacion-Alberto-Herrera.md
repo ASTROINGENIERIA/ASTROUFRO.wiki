@@ -178,7 +178,7 @@ at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.main(JUnitTestRu
 
 Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
 
- * make : Estos paquetes no se instalan: 
+############ Estos paquetes no se instalan al hacer el make: 
 ############LGPL/Tools/extpy SRC
 ############LGPL/Tools/extidl WS
 ############LGPL/CommonSoftware/xmlpybind SRC
