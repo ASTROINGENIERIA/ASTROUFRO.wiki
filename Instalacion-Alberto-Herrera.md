@@ -177,3 +177,78 @@ at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.main(JUnitTestRu
 			SOLUCION: `sudo pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23`
 
 Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
+
+ *make : Estos paquetes no se instalan: 
+LGPL/Tools/extpy SRC
+LGPL/Tools/extidl WS
+LGPL/CommonSoftware/xmlpybind SRC
+LGPL/CommonSoftware/acserridl WS
+LGPL/CommonSoftware/acsidlcommon WS
+LGPL/CommonSoftware/acsutil WS
+GPL/CommonSoftware/acsstartup SRC
+LGPL/CommonSoftware/loggingidl WS
+LGPL/CommonSoftware/logging WS
+LGPL/CommonSoftware/acserr WS
+LGPL/CommonSoftware/acserrTypes WS
+LGPL/CommonSoftware/acsQoS WS
+LGPL/CommonSoftware/acsthread WS
+LGPL/CommonSoftware/acscomponentidl WS
+LGPL/CommonSoftware/cdbidl WS
+LGPL/CommonSoftware/maciidl WS
+LGPL/CommonSoftware/baciidl WS
+LGPL/CommonSoftware/acsncidl WS
+LGPL/CommonSoftware/acsjlog SRC
+LGPL/CommonSoftware/repeatGuard WS
+LGPL/CommonSoftware/loggingtsTypes WS
+LGPL/CommonSoftware/jacsutil2 SRC
+############ LGPL/CommonSoftware/cdb WS
+############ LGPL/CommonSoftware/cdbChecker SRC
+############ LGPL/CommonSoftware/codegen SRC
+############ LGPL/CommonSoftware/cdb_rdb SRC
+############ LGPL/CommonSoftware/acsalarmidl WS
+############ LGPL/CommonSoftware/acsalarm SRC
+############ LGPL/CommonSoftware/acsContainerServices WS
+############ LGPL/CommonSoftware/acscomponent WS
+############ LGPL/CommonSoftware/recovery WS
+############ LGPL/CommonSoftware/basenc WS
+############ LGPL/CommonSoftware/archiveevents WS
+############ LGPL/CommonSoftware/parameter SRC
+############ LGPL/CommonSoftware/baci WS
+############ LGPL/CommonSoftware/enumprop WS
+############ LGPL/CommonSoftware/acscallbacks SRC
+############ LGPL/CommonSoftware/acsdaemonidl WS
+############ LGPL/CommonSoftware/jacsalarm SRC
+############ LGPL/CommonSoftware/jmanager SRC
+############ LGPL/CommonSoftware/maci WS
+############ LGPL/CommonSoftware/task SRC
+############ LGPL/CommonSoftware/acstime WS
+############ LGPL/CommonSoftware/acsnc WS
+############ LGPL/CommonSoftware/acsncdds SRC
+############ LGPL/CommonSoftware/acsdaemon WS
+############ LGPL/CommonSoftware/acslog WS
+############ LGPL/CommonSoftware/acstestcompcpp SRC
+############ LGPL/CommonSoftware/acsexmpl WS
+############ LGPL/CommonSoftware/jlogEngine SRC
+############ LGPL/CommonSoftware/acspycommon SRC
+############ LGPL/CommonSoftware/acsalarmpy SRC
+############ LGPL/CommonSoftware/acspy SRC
+############ LGPL/CommonSoftware/define WS
+############ LGPL/CommonSoftware/acstestentities SRC
+############ LGPL/CommonSoftware/jcont SRC
+############ LGPL/CommonSoftware/jcontnc SRC
+############ LGPL/CommonSoftware/nsStatisticsService SRC
+############ LGPL/CommonSoftware/jcontexmpl SRC
+############ LGPL/CommonSoftware/jbaci SRC
+############ LGPL/CommonSoftware/monitoring MAIN
+############ LGPL/CommonSoftware/acssamp WS
+############ LGPL/CommonSoftware/mastercomp SRC
+############ LGPL/CommonSoftware/acscommandcenter SRC
+############ LGPL/CommonSoftware/acssim SRC
+############ LGPL/CommonSoftware/bulkDataNT SRC
+############ LGPL/CommonSoftware/bulkData SRC
+############ LGPL/CommonSoftware/containerTests MAIN
+############ LGPL/CommonSoftware/acscourse WS
+############ Benchmark/util SRC
+
+
+
