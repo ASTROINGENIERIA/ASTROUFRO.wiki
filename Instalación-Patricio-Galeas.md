@@ -4,13 +4,15 @@
 # Detalle del Proceso de Instalación de Paquetes
 
 ## Actualización de `yum`
-* yum update
+`yum update`
 
 ## Incluir Repositorio Epel
-* yum install epel-release
+`yum install epel-release`
 
-## Instalar todos los paquetes con un comando
-* yum -y install ksh  blas-devel expat-devel gcc-c++ byacc patch cvs subversion git libX11-devel ncurses-devel gdbm-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex xemacs doxygen autoconf213.noarch
+## Instalar todos los paquetes con un solo comando
+
+`yum -y install ksh  blas-devel expat-devel gcc-c++ byacc patch cvs subversion git libX11-devel ncurses-devel gdbm-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex xemacs doxygen autoconf213.noarch python-virtualenv`
+
 
 
 ## ksh
