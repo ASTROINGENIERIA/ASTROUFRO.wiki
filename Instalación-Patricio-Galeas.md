@@ -3,6 +3,16 @@
 
 # Detalle del Proceso de Instalación de Paquetes
 
+## Actualización de `yum`
+* yum update
+
+## Incluir Repositorio Epel
+* yum install epel-release
+
+## Instalar todos los paquetes con un comando
+* yum -y install ksh  blas-devel expat-devel gcc-c++ byacc patch cvs subversion git libX11-devel ncurses-devel gdbm-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex xemacs doxygen autoconf213.noarch
+
+
 ## ksh
 * No instalado.
 * Se instaló: ksh.i686 0:20120801-33.el6
