@@ -228,6 +228,11 @@
 ## time
 * Presente : time.i686  1.7-38.el6 
 
+## python-virtualenv
+* No instalado
+* Se instaló : python-virtualenv
+* OBS : Se instaló este paquete en forma extra, dado que el `./buildPython` lo requería.
+
 # Obtención Código ACS desde Git
     ~ $  git clone git@github.com:ACS-Community/ACS.git
                           o usando
