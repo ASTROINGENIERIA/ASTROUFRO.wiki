@@ -140,7 +140,7 @@ Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2
 
  * buildOpenSpliceDDS -> Compilo bien, pero al leer el registro falta /ACS/ExtProd/INSTALL/../PRODUCTS/OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz  y luego se detonan muchos ficheros no encontrado.
 
- 
+ * buildJacORB -> Compila bien, pero al leer el registro no puede conectarse a un repositorio git scm:git:git@github.com:JacORB/JacORB.git/jacorb-services y una serie de repos mas.
 
 ## ***Problemas compilacion ACS***
 
