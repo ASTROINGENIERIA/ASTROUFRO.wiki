@@ -92,23 +92,6 @@ Para la instalacion de los siguientes paquetes utilizaremos es necesario tipiar 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-## **PROBLEMAS COMUNES**
- * _**La compilacion de los sub productos de ACS no estan compilando bien y me marcan "FAILED**_ :En algunas ocaciones a pesar de que se cargan las variables con source, los bash que ejecutan la compilacion (buildTAO, buildPyModules, builJacORB, etc) no son capaces de leer estas variables de entorno, incluso cuando es el proceso padre (que ya lee las variables de entorno) quien lo ejecuta. Para verificar que nuestros archivos buildXXXX estan leyendo de manera correcta las variables de entorno, se utilizara el siguiente comando `sudo gedit /ACS/ExtProd/INSTALL`, con esto se abrira una ventana de editor de texto plano de gedit. Posteriormente buscaremos la parte donde dice `os_discovery` y debajo de esta escribiremos lo siguiente `echo  "***************"`, debajo de esto `echo "ESCRIBIENDO EL VALOR DE ALMASW_ROOTDIR -> $ALMASW_ROOTDIR"`, debajo de esto ` echo "ESCRIBIENDO EL VALOR DE ALMASW_ROOTDIR -> $ALMASW_ROOTDIR"` y debajo de esto`echo "ESCRIBIENDO EL VALOR DE ALMASW_RELEASE -> $ALMASW_RELEASE"` . Posterior a esto ejecutamos el bash con el comando `cd /ACS/ExtProd/INSTALL` y posteriormente `sudo ./buildTAO`, esperamos al rededor de 2 minutos y ya podriamos ver el fichero log de este y ver si es que efectivamente nos grabo en el la direccion de las variables de entorno `ALMASW_ROOTDIR` y `ALMASW_RELEASE`, para ver el log es necesario tipiar el siguiente comando `cd /ACS/ExtProd/INSTALL` y luego `sudo gedit buildTAO.log`, esto abrira una editor de texto plano gedit. El log de buildTAO deberia decir casi al comienzo lo siguiente `ESCRIBIENDO EL VALOR DE ALMASW_ROOTDIR -> /alma` seguido de `ESCRIBIENDO EL VALOR DE ALMASW_RELEASE -> ACS-2015.4`. En caso de que no sea asi, quiere decir que sus ficheros bash encargados de la compilacion (los ficheros buildXXXX, donde XXXX son los distintos paquetes TAO, PyModules, Python, JacORB, etc.) no estan viendo las variables de entorno. Si sus variables de entorno, no estan puediendo ser  visualizadas por los bash de compilacion entonces es necesario agregar al comienzo de cada uno de los archivos, y uno por uno, debajo de `#! /bin/bash` el comando que permite visualizar las variables de entorno `source /ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs`, para agregar esta linea recordar que es necesario utilizar el comando `sudo gedit /ACS/ExtProd/INSTALL/buildXXXX ` donde XXXX es el nombre del paquete TAO, PyModules, Python, etc. hasta completarlos todos. Esto dejara que cada bash por su propia cuenta verifique las variables de entorno y por ende tenga acceso a ella. Como paso adicional mediante el comando `ctrl+f`, tipiar `mkdir` y verificar que en todos estos archivos los mkdir esten siendo ejecutados con el flag `-p`. de manera que todos esten `mkdir -p directorio/creado/en/cuestion` donde directorio/creado/en/cuestion es el directorio que se desee crear dentro del bash. 
-
-
-
 ## **REFERENCIAS**
  * Instalacion de paquetes rpm en CentOS: http://www.linux-es.org/node/672
 
