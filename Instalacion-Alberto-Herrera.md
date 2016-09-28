@@ -131,6 +131,8 @@ Para la instalacion de los siguientes paquetes utilizaremos es necesario tipiar 
 
 #***PROBLEMAS***
 
+En esta seccion se detallan los problemas que van surgiendo durante la instalacion del software, y a medida que se van solucionando tambien se comentan sus soluciones, en primera instancia estan los problemas presentados con los productos externos de ACS y luego los problemas presentados durante la compilacion del propio ACS.
+
 ## ***Problemas compilacion productos externos***
 
 
