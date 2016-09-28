@@ -131,7 +131,7 @@ Para la instalacion de los siguientes paquetes utilizaremos es necesario tipiar 
 
 #***PROBLEMAS***
 
- ## ***Problemas compilacion productos externos***
+## ***Problemas compilacion productos externos***
 
 
  * buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
