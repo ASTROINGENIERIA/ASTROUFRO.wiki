@@ -136,42 +136,7 @@ Para la instalacion de los siguientes paquetes utilizaremos es necesario tipiar 
 
  * buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
 
- * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no)
-Error	jarsigner returned: 1
-
-/alma/ACS-2015.4/apache-ant-1.9.3/src/etc/testcases/taskdefs/signjar.xml:97: jarsigner returned: 1
-at org.apache.tools.ant.taskdefs.ExecTask.runExecute(ExecTask.java:643)
-at org.apache.tools.ant.taskdefs.ExecTask.runExec(ExecTask.java:669)
-at org.apache.tools.ant.taskdefs.ExecTask.execute(ExecTask.java:495)
-at org.apache.tools.ant.taskdefs.SignJar.signOneJar(SignJar.java:488)
-at org.apache.tools.ant.taskdefs.SignJar.execute(SignJar.java:403)
-at org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:292)
-at sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)
-at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.lang.reflect.Method.invoke(Method.java:606)
-at org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)
-at org.apache.tools.ant.Task.perform(Task.java:348)
-at org.apache.tools.ant.Target.execute(Target.java:435)
-at org.apache.tools.ant.Target.performTasks(Target.java:456)
-at org.apache.tools.ant.Project.executeSortedTargets(Project.java:1393)
-at org.apache.tools.ant.Project.executeTarget(Project.java:1364)
-at org.apache.tools.ant.BuildFileTest.executeTarget(BuildFileTest.java:324)
-at org.apache.tools.ant.taskdefs.SignJarTest.testURLKeystoreHTTP(SignJarTest.java:97)
-at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:57)
-at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.lang.reflect.Method.invoke(Method.java:606)
-at junit.framework.TestCase.runTest(TestCase.java:176)
-at junit.framework.TestCase.runBare(TestCase.java:141)
-at junit.framework.TestResult$1.protect(TestResult.java:122)
-at junit.framework.TestResult.runProtected(TestResult.java:142)
-at junit.framework.TestResult.run(TestResult.java:125)
-at junit.framework.TestCase.run(TestCase.java:129)
-at junit.framework.TestSuite.runTest(TestSuite.java:255)
-at junit.framework.TestSuite.run(TestSuite.java:250)
-at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:532)
-at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.launch(JUnitTestRunner.java:1165)
-at org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.main(JUnitTestRunner.java:988)
+ * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no), ** ERROR SE DEBE A MALA CONEXION A INTERNET **
 
 
  * buildPyModules -> No puede importar el modulo pytz pero este si esta instalado en el sistema ?? ¿¿.
@@ -260,6 +225,12 @@ Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2
 
              ->> AltKeyInDialog AmpMenuArgs AmpWidget ButtonAutoInvoke ButtonDown ButtonEnter ButtonInvoke ButtonLeave ButtonUp CancelRepeat CheckEnter CheckInvoke CheckLeave CheckRadioInvoke EntryAutoScan EntryBackspace EntryButton1 EntryClosestGap EntryGetSelection EntryInsert EntryKeySelect EntryMouseSelect EntryNextWord EntryPaste EntryPreviousWord EntryScanDrag EntryScanMark EntrySeeInsert EntrySetCursor EntryTranspose EventMotifBindings FindAltKeyTarget FirstMenu GenerateMenuSelect GetSelection ListboxAutoScan ListboxBeginExtend ListboxBeginSelect ListboxBeginToggle ListboxCancel ListboxDataExtend ListboxExtendUpDown ListboxMotion ListboxSelectAll ListboxUpDown MbButtonUp MbEnter MbLeave MbMotion MbPost MenuButtonDown MenuDownArrow MenuEscape MenuFind MenuFindName MenuFirstEntry MenuInvoke MenuLeave MenuLeftArrow MenuMotion MenuNextEntry MenuNextMenu MenuRightArrow MenuUnpost MenuUpArrow PlaceWindow PostOverPoint RestoreFocusGrab RestoreOldGrab SaveGrabInfo ScaleActivate ScaleButton2Down ScaleButtonDown ScaleControlPress ScaleDrag ScaleEndDrag ScaleIncrement ScreenChanged ScrollButton2Down ScrollButtonDown ScrollButtonUp ScrollByPages ScrollByUnits ScrollDrag ScrollEndDrag ScrollSelect ScrollStartDrag ScrollToPos ScrollTopBottom SetAmpText SetFocusGrab SourceLibFile TabToWindow TextAnchor TextAutoScan TextButton1 TextClosestGap TextCursorInSelection TextInsert TextKeyExtend TextKeySelect TextNextPara TextNextPos TextNextWord TextPasteSelection TextPrevPara TextPrevPos TextResetAnchor TextScanDrag TextScanMark TextScrollPages TextSelectTo TextSetCursor TextTranspose TextUpDownLine TraverseToMenu TraverseWithinMenu UnderlineAmpersand button canvas checkbutton entry frame label labelframe listbox mc mcmax mcmaxamp menubutton message panedwindow pkgconfig radiobutton scale scrollbar spinbox text toplevel
  FAILED
+
+ * buildOpenSpliceDDS -> Compilo bien, pero al leer el registro falta /ACS/ExtProd/INSTALL/../PRODUCTS/OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz  y luego se detonan muchos ficheros no encontrado.
+
+ * 
+ 
+
 
 
 
