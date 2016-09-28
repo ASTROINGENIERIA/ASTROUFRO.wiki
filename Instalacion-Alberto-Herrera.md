@@ -251,6 +251,8 @@ Despues es necesario tipiar los siguientes comandos `sudo -s; rm -rf /alma/ACS-2
 ############ LGPL/CommonSoftware/acscourse WS
 ############ Benchmark/util SRC
 
+ * buildTAO -> Compilacion exitosa, pero dentro del registro se encontro que falta el siguiente archivo DLSYM_VX.patch
+
 
 
 
