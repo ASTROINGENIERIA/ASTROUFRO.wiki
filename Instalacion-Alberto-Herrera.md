@@ -120,9 +120,6 @@ En esta seccion se detallan los problemas que van surgiendo durante la instalaci
 
 ## ***Problemas compilacion productos externos***
 
-
- * buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
-
  * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no)** ERROR SE DEBE A MALA CONEXION A INTERNET **
   * SOLUCION: Este error se produce cuando la conexion es interrumpida, es un error en un test por lo que no significa mayor problema. Como solucion, se recomienda encarecidamente asegurar la conexion a internet (Buena conexion a internet) antes de realizar la instalacion de ACS.
 
