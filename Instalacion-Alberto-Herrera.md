@@ -145,7 +145,8 @@ En esta seccion se detallan los problemas que van surgiendo durante la instalaci
  * A la hora de realizar la compilacion de ACS, no se encuentra el package de java `alma.ACSErr.ErrorTrace`
 
 
-############ Estos paquetes no se instalan al hacer el make: 
+ * Estos paquetes no se instalan al hacer el make: 
+  * 
 ############LGPL/Tools/extpy SRC
 ############LGPL/Tools/extidl WS
 ############LGPL/CommonSoftware/xmlpybind SRC
