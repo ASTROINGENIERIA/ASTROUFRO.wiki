@@ -123,11 +123,11 @@ En esta seccion se detallan los problemas que van surgiendo durante la instalaci
 
  * buildOpenSpliceDDS -> OpenSpliceDDSV5.3-x86.linux2.6-gcc412-gnuc25-HDE.tar.gz (FALTA ESTE ARCHIVO)
 
- * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no), ** ERROR SE DEBE A MALA CONEXION A INTERNET **
+ * buildAnt -> error de Java en testURLKeystoreHTTP (Unico error de 1666 test realizados, compilacion exitosa pero los test no)** ERROR SE DEBE A MALA CONEXION A INTERNET **
+  * SOLUCION: Este error se produce cuando la conexion es interrumpida, es un error en un test por lo que no significa mayor problema. Como solucion, se recomienda encarecidamente asegurar la conexion a internet (Buena conexion a internet) antes de realizar la instalacion de ACS.
 
-
- * buildPyModules -> No puede importar el modulo pytz, pero si esta en el sistema. Al parecer hay un problema con las variables de entorno o el source que se utiliza en el bash.
-			SOLUCION: Primero `sudo -s` y luego `pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
+ * buildPyModules -> No puede importar el modulo pytz, pero si esta en el sistema. Al parecer hay un problema con las variables de entorno o el source que se utiliza en el bash. 
+  * SOLUCION: Primero `sudo -s` y luego `pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23; rm -rf /alma/ACS-2015.4/Python/include/python2.6; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cp -rf /usr/include/python2.6 /alma/ACS-2015.4/Python/include/; cp -rf /usr/lib/python2.6 /alma/ACS-2015.4/Python/lib/`
 
  * buildTAO -> Compilacion exitosa, pero dentro del registro se encontro que falta el siguiente archivo DLSYM_VX.patch
 
