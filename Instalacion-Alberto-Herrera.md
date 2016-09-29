@@ -94,6 +94,25 @@ Para la instalacion de ACS copie y pegue el siguiente comando, en una consola de
 
 
 
+## **EJECUTANDO ACS POR PRIMERA VEZ**
+
+Si todos los pasos anteriores fueron realizados tal y como se mencionan en el presente documento, entonces es necesario realizar los ultimos ajustes para poder ejecutar correctamente los servicios de ACS, los cuales seran detallados en pasos a continuacion.
+
+ 1. Es necesario instalar un paquete adicional, el cual se instala mediante el siguiente comando `yum install -y procmail` y posteriormente realizando un `yum update -y` seguido por `yum upgrade -y` y por ultimo `yum list -y`.
+
+ 1. Es necesario verificar que el archivo de host de linux este bien configurado, si no es asi probablemente ACS no pueda iniciar sus servicios. Es por eso que el fichero `/etc/hosts` sera usado como la interface de red de ACS para la red de comunicaciones de ACS. Esta interface puede ser el loopback local o bien no.
+Lo importante es que esta este mapeada de manera correcta a una direccion de red (IP).
+
+Por ejemplo si la maquina que ejecutara ACS se llama `acsvm`, su dominio fuera localdomain, y la direccion de red de su adaptador de red fuera `10.0.0.100`. Si se deseara utilizar el adaptador de red local entonces el fichero `/etc/hosts` deberia lucir asi:
+  * 10.0.0.100  acsvm acsvm.localdomain
+    127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4 
+
+En caso de que se se desee utilizar el loopback local (No habra comunicacion con el entorno de la red solo a nivel local de la maquina) entonces el fichero `/etc/hosts` deberia lucir asi:
+  * 127.0.0.1   acsvm acsvm.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4
+
+
+
+
 ## **REFERENCIAS**
  * Instalacion de paquetes rpm en CentOS: http://www.linux-es.org/node/672
 
