@@ -19,7 +19,7 @@ En el presente documento se describen los pasos necesarios para poder llevar a c
 ## **INSTALACION DE ACS**
 
 Para la instalacion de ACS copie y pegue el siguiente comando, en una consola desde el usuario root, si no esta logeado como el usuario root use `sudo -s` y luego el comando de instalacion. Para el detalle de la instalacion porfavor continuar leyendo el documento: 
-  * `cd /; yum clean all; yum update -y; yum upgrade -y; yum install -y ksh blas-devel expat-devel gcc-c++ byacc patch cvs subversion openssh git libX11-devel ncurses-devel gdbm-devel bzip2-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex epel-release doxygen autoconf213; yum list -y;  yum install -y xemacs python-pip python-virtualenv; yum list -y; wget https://bootstrap.pypa.io/ez_setup.py -O - | python; git clone https://bitbucket.org/AlbertoHP/jdk; rpm -ivh /jdk/jdk-7u79-linux-i586.rpm; rm -rf /jdk; pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23; git clone https://bitbucket.org/AlbertoHP/acs; unzip /acs/ACS-master.zip; cp -rf /ACS-master/ /ACS; rm -rf /ACS-master; rm -rf /acs; mkdir /alma; source /ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs; wget http://download1960.mediafire.com/c9x8u59yukwg/tdy39pqhr9j644i/extprod.zip; unzip /extprod.zip; rm -rf /extprod.zip; rm -rf /ACS/ExtProd/PRODUCTS; cp -rf /AlbertoHP-acs_extprod-c7392bf99703 /ACS/ExtProd/PRODUCTS/; rm -rf /AlbertoHP-acs_extprod-c7392bf99703; cd /ACS/ExtProd/INSTALL/; source ./buildTools; rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/lib/python2.6/ /alma/ACS-2015.4/Python/lib/; rm -rf /alma/ACS-2015.4/Python/include/python2.6; cp -rf /usr/include/python2.6/ /alma/ACS-2015.4/Python/include/; rm -rf /alma/ACS-2015.4/Python/bin/python; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; cp -rf /usr/bin/python /alma/ACS-2015.4/Python/bin/; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cd /ACS/ExtProd/INSTALL/; source ./buildPyModules`
+  * `cd /; yum clean all; yum update -y; yum upgrade -y; yum install -y ksh blas-devel expat-devel gcc-c++ byacc patch cvs subversion openssh git libX11-devel ncurses-devel gdbm-devel bzip2-devel zlib-devel sqlite-devel openssl-devel db4-devel openldap-devel freetype-devel libpng-devel libxml2-devel libxslt-devel gsl-devel flex epel-release doxygen autoconf213; yum list -y;  yum install -y xemacs python-pip python-virtualenv; yum list -y; wget https://bootstrap.pypa.io/ez_setup.py -O - | python; git clone https://bitbucket.org/AlbertoHP/jdk; rpm -ivh /jdk/jdk-7u79-linux-i586.rpm; rm -rf /jdk; pip install Pygments==2.0.2 Sphinx==1.3.1 alabaster==0.7.3 argparse==1.3.0 astroid==1.3.6 coverage==3.7.1 distribute==0.7.3 docutils==0.12 ipython==1.2.1 linecache2==1.0.0 logilab-common==0.63.2 mock==1.0.1 nose==1.3.6 numpy==1.9.2 pylint==1.4.3 pythoscope==0.4.3 pytz==2015.2 six==1.9.0 snakefood==1.4 snowballstemmer==1.2.0 sphinx-rtd-theme==0.1.7 traceback2==1.4.0 unittest2==1.0.1 Babel==1.3 Jinja2==2.7.3 MarkupSafe==0.23; git clone https://bitbucket.org/AlbertoHP/acs; unzip /acs/ACS-master.zip; cp -rf /ACS-master/ /ACS; rm -rf /ACS-master; rm -rf /acs; mkdir /alma; source /ACS/LGPL/acsBUILD/config/.acs/.bash_profile.acs; wget http://download1960.mediafire.com/c9x8u59yukwg/tdy39pqhr9j644i/extprod.zip; unzip /extprod.zip; rm -rf /extprod.zip; rm -rf /ACS/ExtProd/PRODUCTS; cp -rf /AlbertoHP-acs_extprod-c7392bf99703 /ACS/ExtProd/PRODUCTS/; rm -rf /AlbertoHP-acs_extprod-c7392bf99703; cd /ACS/ExtProd/INSTALL/; source ./buildTools`
 
 
 ### Instalacion de las dependencias
@@ -86,7 +86,7 @@ Para la instalacion de ACS copie y pegue el siguiente comando, en una consola de
 
  1. Una vez descargados los ficheros necesarios para la compilacion de los productos externos que ACS utiliza, es necesario compilarlos mediante comando `cd /ACS/ExtProd/INSTALL` y luego `source ./buildTools` . Cabe destacar que dicho proceso puede tardar varios minutos incluso horas dependiendo del procesador del equipo, ademas que es necesaria la conexion a internet para una correcta compilacion.
 
- 1. (**ESTE PASO NO ESTA PROBADO OFICIALMENTE, OMITIR HASTA COMPROBARLO**) A veces, la compilacion del modulo buildPyModules a pesar de que aparece como compilada (OK) esta en realidad no lo esta, debido a que no es capaz de obtener librerias tales como pytz, six, numpy, etc. Para asegurarnos de que el Python con el que trabajara ACS tiene las librerias necesarias tipiaremos el siguiente comando `sudo -s` seguido de `rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/lib/python2.6/ /alma/ACS-2015.4/Python/lib/; rm -rf /alma/ACS-2015.4/Python/include/python2.6; cp -rf /usr/include/python2.6/ /alma/ACS-2015.4/Python/include/; rm -rf /alma/ACS-2015.4/Python/bin/python; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; cp -rf /usr/bin/python /alma/ACS-2015.4/Python/bin/; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cd /ACS/ExtProd/INSTALL/; source ./buildPyModules`
+ 1. A veces, la compilacion del modulo buildPyModules a pesar de que aparece como compilada (OK) esta en realidad no lo esta, debido a que no es capaz de obtener librerias tales como pytz, six, numpy, etc. Para asegurarnos de que el Python con el que trabajara ACS tiene las librerias necesarias tipiaremos el siguiente comando `sudo -s` seguido de `rm -rf /alma/ACS-2015.4/Python/lib/python2.6; cp -rf /usr/lib/python2.6/ /alma/ACS-2015.4/Python/lib/; rm -rf /alma/ACS-2015.4/Python/include/python2.6; cp -rf /usr/include/python2.6/ /alma/ACS-2015.4/Python/include/; rm -rf /alma/ACS-2015.4/Python/bin/python; rm -rf /alma/ACS-2015.4/Python/bin/python2.6; cp -rf /usr/bin/python /alma/ACS-2015.4/Python/bin/; cp -rf /usr/bin/python2.6 /alma/ACS-2015.4/Python/bin/; cd /ACS/ExtProd/INSTALL/; source ./buildPyModules`
 
  1. Una vez compiladas todos los productos externos de ACS, entonces es necesario como paso previo a la compilacion de ACS definir dos nuevas variables de entorno mediante los comandos `export MAKE_NOSTATIC=yes` y `export MAKE_NOIFR_CHECK=on`
 
@@ -143,83 +143,10 @@ En esta seccion se detallan los problemas que van surgiendo durante la instalaci
 ## ***Problemas compilacion ACS***
 
  * A la hora de realizar la compilacion de ACS, no se encuentra el package de java `alma.ACSErr.ErrorTrace`
-
+  * SOLUCION: Este paquete se instalo correctamente, luego del fix del modulo de buildPyModules.
 
  * Estos paquetes no se instalan al hacer el make: 
-############LGPL/Tools/extpy SRC
-############LGPL/Tools/extidl WS
-############LGPL/CommonSoftware/xmlpybind SRC
-############LGPL/CommonSoftware/acserridl WS
-############LGPL/CommonSoftware/acsidlcommon WS
-############LGPL/CommonSoftware/acsutil WS
-############GPL/CommonSoftware/acsstartup SRC
-############LGPL/CommonSoftware/loggingidl WS
-############LGPL/CommonSoftware/logging WS
-############LGPL/CommonSoftware/acserr WS
-############LGPL/CommonSoftware/acserrTypes WS
-############LGPL/CommonSoftware/acsQoS WS
-############LGPL/CommonSoftware/acsthread WS
-############LGPL/CommonSoftware/acscomponentidl WS
-############LGPL/CommonSoftware/cdbidl WS
-############LGPL/CommonSoftware/maciidl WS
-############LGPL/CommonSoftware/baciidl WS
-############LGPL/CommonSoftware/acsncidl WS
-############LGPL/CommonSoftware/acsjlog SRC
-############LGPL/CommonSoftware/repeatGuard WS
-############LGPL/CommonSoftware/loggingtsTypes WS
-############LGPL/CommonSoftware/jacsutil2 SRC
-############ LGPL/CommonSoftware/cdb WS
-############ LGPL/CommonSoftware/cdbChecker SRC
-############ LGPL/CommonSoftware/codegen SRC
-############ LGPL/CommonSoftware/cdb_rdb SRC
-############ LGPL/CommonSoftware/acsalarmidl WS
-############ LGPL/CommonSoftware/acsalarm SRC
-############ LGPL/CommonSoftware/acsContainerServices WS
-############ LGPL/CommonSoftware/acscomponent WS
-############ LGPL/CommonSoftware/recovery WS
-############ LGPL/CommonSoftware/basenc WS
-############ LGPL/CommonSoftware/archiveevents WS
-############ LGPL/CommonSoftware/parameter SRC
-############ LGPL/CommonSoftware/baci WS
-############ LGPL/CommonSoftware/enumprop WS
-############ LGPL/CommonSoftware/acscallbacks SRC
-############ LGPL/CommonSoftware/acsdaemonidl WS
-############ LGPL/CommonSoftware/jacsalarm SRC
-############ LGPL/CommonSoftware/jmanager SRC
-############ LGPL/CommonSoftware/maci WS
-############ LGPL/CommonSoftware/task SRC
-############ LGPL/CommonSoftware/acstime WS
-############ LGPL/CommonSoftware/acsnc WS
-############ LGPL/CommonSoftware/acsncdds SRC
-############ LGPL/CommonSoftware/acsdaemon WS
-############ LGPL/CommonSoftware/acslog WS
-############ LGPL/CommonSoftware/acstestcompcpp SRC
-############ LGPL/CommonSoftware/acsexmpl WS
-############ LGPL/CommonSoftware/jlogEngine SRC
-############ LGPL/CommonSoftware/acspycommon SRC
-############ LGPL/CommonSoftware/acsalarmpy SRC
-############ LGPL/CommonSoftware/acspy SRC
-############ LGPL/CommonSoftware/define WS
-############ LGPL/CommonSoftware/acstestentities SRC
-############ LGPL/CommonSoftware/jcont SRC
-############ LGPL/CommonSoftware/jcontnc SRC
-############ LGPL/CommonSoftware/nsStatisticsService SRC
-############ LGPL/CommonSoftware/jcontexmpl SRC
-############ LGPL/CommonSoftware/jbaci SRC
-############ LGPL/CommonSoftware/monitoring MAIN
-############ LGPL/CommonSoftware/acssamp WS
-############ LGPL/CommonSoftware/mastercomp SRC
-############ LGPL/CommonSoftware/acscommandcenter SRC
-############ LGPL/CommonSoftware/acssim SRC
-############ LGPL/CommonSoftware/bulkDataNT SRC
-############ LGPL/CommonSoftware/bulkData SRC
-############ LGPL/CommonSoftware/containerTests MAIN
-############ LGPL/CommonSoftware/acscourse WS
-############ Benchmark/util SRC
-
- 
-
-
+  * SOLUCION: Todos los paquetes fueron instalados exitosamente, luego del fix del modulo de buildPyModules.
 
 
 
