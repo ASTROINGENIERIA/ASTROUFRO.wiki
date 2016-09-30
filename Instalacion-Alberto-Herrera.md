@@ -124,6 +124,7 @@ Lo importante es que esta este mapeada de manera correcta a una direccion de red
 
  * Como utilizar git: http://rogerdudler.github.io/git-guide/index.es.html
 
+ * Obtencion de clave publica y privada para la comunicacion SSH: https://www.jsitech.com/linux/autenticacion-mediante-llaves-publicas-y-privadas-opensshcentos/
 
 
 
