@@ -16,9 +16,9 @@
 # Instalación de pip y virtualenv 
 * Para este proceso se realizaron los siguientes 3 comandos
 
-`yum install python-pip
-curl https://bootstrap.pypa.io/get-pip.py | python -
-pip install virtualenv==13`
+`yum install python-pip`
+`curl https://bootstrap.pypa.io/get-pip.py | python -`
+`pip install virtualenv==13`
 
 * La versión de virtualenv que se instale es un punto importante si no es una versión adecuada causara conflicto y errores en la instalación de los diferentes módulos en el entorno virtual de python lo que provocara problemas en el make mas adelante
 
