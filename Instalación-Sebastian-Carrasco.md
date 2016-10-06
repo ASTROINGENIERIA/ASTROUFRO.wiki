@@ -48,3 +48,4 @@ Se utilizo para descargar:
 1. Exportar las variables de entorno: `export MAKE_NOSTATIC=yes; export MAKE_NOIFR_CHECK=on`
 
 1. Build ACS `cd ACS; make`
+ 1. algunos módulos requieren conexión a internet (scxml_apache)
