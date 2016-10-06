@@ -13,7 +13,7 @@
 
 `http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html`
 
-# Instalación de pip y viertualenv 
+# Instalación de pip y virtualenv 
 * Para este proceso se realizaron los siguientes 3 comandos
 
 `yum install python-pip
