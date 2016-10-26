@@ -1,6 +1,6 @@
 # Contexto de Instalación
 * Ubuntu 16.04 LTS
-* Paquetes necesarios: git 
+* Paquetes necesarios: git, texinfo, gawk, chrpath 
 * Se necesitan 50 Gbytes de disco disponibles
 
 # Procedimiento
