@@ -11,33 +11,32 @@
 
 2. Clonando Repositorios
 Ahora clonaremos Yocto desde su repositorio Git.
-Para mayor información ver [https://www.yoctoproject.org/downloads the Yocto downloads]
+Para mayor información ver en [Yocto Downloads](https://www.yoctoproject.org/downloads)
 <pre>
 $ cd ~/software/yocto
 </pre>
-Primero, bajamos el código base de Yocto:
+ * Primero, bajamos el código base de Yocto:
 <pre>
 $ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
 </pre>
-Luego, bajamos los **layers** necesarios para generar elementos asociados a nuestra imagen en la tarjeta SD:
+ * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
 $ git clone git://github.com/balister/meta-sdr.git
 $ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 </pre>
-''Para el  Raspberry Pi 2, se deben incluir además:''
+ * Para el  Raspberry Pi 2, se deben incluir además:
 <pre>
 $ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
 
 3. Configuración Inicial
-When entering your build directory, you must always do it via the '''oe-init-build-env''' script to ensure
-your environment is set up. The argument here is the target build directory, which we created earlier:
-
+Una vez que se tenga claro cual será el directorio donde se generará el build se debe setear este directorio 
+mediante el script `oe-init-build-env`. El argumento del script es el directorio donde se generará el build:
 <pre>
 $ source ~/software/yocto/poky-jethro-2.0/oe-init-build-env ~/software/yocto/builds/sdr
 </pre>
 
-==== conf/local.conf ====
+4. Configuración del: conf/local.conf
 
 First, we'll open and edit the <code>conf/local.conf</code> file. Search for ''MACHINE ?= ...'' and change it to one of the following, per your target platform:
 
