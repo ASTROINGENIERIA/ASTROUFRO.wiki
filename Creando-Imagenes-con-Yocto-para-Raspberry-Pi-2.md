@@ -79,3 +79,5 @@ Assuming you're still in the <code>builds/sdr</code> directory (from executing <
 <code>bitbake core-image-minimal</code>
 
 The very first build will take a long time, as all of the required software is being downloaded and built (including toolchains). Successive builds will be much quicker, as only the components affected by changes will be re-built.
+
+## 6. Copiar el Build en la tarjeta SD
