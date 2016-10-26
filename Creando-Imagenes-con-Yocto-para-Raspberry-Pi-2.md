@@ -53,7 +53,7 @@ Next, we need to inform the build system of where it can find recipes. This is d
 
 Edit this file to add the ''meta-openembedded'' and ''meta-sdr'' layers.
 
-Also, add any of the layers you fetched for your specific hardware platform.  For example, for the Wandboard Quad, your BBLAYERS definition would look similar to this:
+Also, add any of the layers you fetched for your specific hardware platform.  For example, for the Raspberry Pi, your BBLAYERS definition would look similar to this:
 
 <pre>
 BBLAYERS ?= " \
@@ -65,8 +65,7 @@ BBLAYERS ?= " \
   /home/jon/software/yocto/meta-openembedded/meta-networking \
   /home/jon/software/yocto/meta-openembedded/meta-python \
   /home/jon/software/yocto/meta-sdr \
-  /home/jon/software/yocto/meta-fsl-arm \
-  /home/jon/software/yocto/meta-fsl-arm-extra \
+  /home/jon/software/yocto/meta-raspberrypi \
   "
 </pre>
 
