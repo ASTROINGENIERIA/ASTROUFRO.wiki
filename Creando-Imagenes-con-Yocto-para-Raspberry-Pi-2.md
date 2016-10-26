@@ -4,12 +4,12 @@
 * Se necesitan 50 Gbytes de disco disponibles
 
 # Procedimiento
-1. Creación de Directorios
- * Todos el procedimiento se realizará en el subdirectorio `~/software/yocto`
+## 1. Creación de Directorios
+Todos el procedimiento se realizará en el subdirectorio `~/software/yocto`
  * En `~/software/yocto` se crea un subdirectorio `builds` en donde se guardarán las diferentes imágenes generadas. En el caso de la imagen para el Raspberry Pi 2, crearemos dentro de `imagenes` el subdirectorio `srd` para la imagen correspondiente a una tarjeta sd: `$ mkdir -p ~/software/yocto/builds/sdr`
  * Finalmente creamos el subdirectorio en donde se guardarán todos los paquetes bajados desde Internet, necesarios  para generar el build:  `$ mkdir ~/software/yocto/downloads`
 
-2. Clonando Repositorios
+## 2. Clonando Repositorios
 Ahora clonaremos Yocto desde su repositorio Git.
 Para mayor información ver en [Yocto Downloads](https://www.yoctoproject.org/downloads)
 <pre>
@@ -29,15 +29,14 @@ $ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 $ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
 
-3. Configuración Inicial
-Una vez que se tenga claro cual será el directorio donde se generará el build se debe setear este directorio 
+## 3. Configuración Inicial
+Una vez que se tenga claro cual será el directorio donde se generará el build, se debe setear este directorio 
 mediante el script `oe-init-build-env`. El argumento del script es el directorio donde se generará el build:
 <pre>
 $ source ~/software/yocto/poky-jethro-2.0/oe-init-build-env ~/software/yocto/builds/sdr
 </pre>
 
-4. Configuración del: conf/local.conf
-
+## 4. Configuración del: conf/local.conf
 First, we'll open and edit the <code>conf/local.conf</code> file. Search for ''MACHINE ?= ...'' and change it to one of the following, per your target platform:
 
 * <code>MACHINE = "wandboard"</code>
