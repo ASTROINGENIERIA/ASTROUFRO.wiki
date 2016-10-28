@@ -9,4 +9,4 @@
 * Desconectar la tarjeta: `ifdown wlan0`
 * Reconectar con la nueva configuración: `ifup wlan0`
 * Verificar conexión : `iwconfig`
-
+* Para dejar permanente en `/etc/network/interfaces` agregar en `auto` la `wlan0`
