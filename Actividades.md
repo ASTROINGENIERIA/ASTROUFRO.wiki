@@ -37,5 +37,9 @@ Creación de un laboratorio compuesto por una red de 5 PCs
 - 1 iPhone
 - 1 iPad
 
+# Conseguir Fondos
+- Resultados de Postulación Gemini a fines de Noviembre 2016
+- Sondear Fondos con Muni Temuco
+
 #Gantt de Actividades
 [[https://github.com/pgaleas/ASTROUFRO/blob/master/images/Gantt_AstroUfro.png]]
