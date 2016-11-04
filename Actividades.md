@@ -18,7 +18,24 @@ Creación de un laboratorio compuesto por una red de 5 PCs
  * Ejemplos para ACS (Copia del Modelo de juguete definido más arriba)
  * Ejemplos para Ice
 
+# Planificar Evento de Difusión
+- Alternativas
+    - Un evento especial UFRO
+        - Charla explicativa de lo que hacemos
+        - Charla de ALMA
+        - Charla de otra agrupación de Astroingeniería (U. de Concepción, U. de Chile, PUC)
+        - Muestra de trabajos prácticos del grupo UFRO
+    - Un stand en la Feria de Investigación de la UFRO
+        - Poster
+        - Muestra de trabajo práctico
 
+# Adquisición de Equipos
+- 1 x Lego EV3
+- 2 x Raspberry Pi 3 (RBPi3)
+- 2 x módulos de expansión para el RBPi3
+- 2 Kit de sensores para el RBPi3
+- 1 iPhone
+- 1 iPad
 
 #Gantt de Actividades
 [[https://github.com/pgaleas/ASTROUFRO/blob/master/images/Gantt_AstroUfro.png]]
