@@ -15,3 +15,5 @@
 #### [Workshops ACS](Workshops)
 
 #### [Imagen Yocto para Raspberry](Creando-Imagenes-con-Yocto-para-Raspberry-Pi-2)
+
+#### [Teclado Español en Yocto](Instalación-Teclado-en-Raspberry-Pi-(Yocto))
