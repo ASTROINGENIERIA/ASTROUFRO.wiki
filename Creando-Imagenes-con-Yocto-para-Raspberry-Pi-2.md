@@ -82,7 +82,7 @@ The very first build will take a long time, as all of the required software is b
 
 ## 6. Copiar el Build en la tarjeta SD:
 <pre>
-$ dd if=tmp/deploy/images/raspberrypi2/core-image-minimal-raspberrypi2.rpi-sdimg of=/dev/dispositivo_sdd
+$ dd if=tmp/deploy/images/raspberrypi2/core-image-base-raspberrypi2.rpi-sdimg of=/dev/dispositivo_sdd
 $ sync # Espera un par de segundo después de completada la tarea
 </pre>
 Donde **dispositivo_sdd** corresponde al dispositivo de la tarjeta sd, el cual se puede encontrar ejecutando el comando `df -h`:
