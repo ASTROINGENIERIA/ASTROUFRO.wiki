@@ -80,14 +80,12 @@ BBLAYERS ?= " \
 
 ## 6. Builds
 
-### core-image-minimal
-As indicated by its name, ''core-image-minimal'' image is a minimalistic build that does little more than allow the platform to boot Linux and a barebones rootfs.  This is very useful in ensuring you have the build environment set up correctly, and verifying that the hardware is operating correctly.  See [https://wiki.yoctoproject.org/wiki/Minimal_Image#Introduction this Yocto wiki page] for more information.
+### core-image-base
+Como lo dice su nombre el ''core-image-base'' es una imagen ...
 
-Assuming you're still in the <code>builds/sdr</code> directory (from executing <code>oe-init-build-env</code>), invoke bitbake to build this image:
+Asimiendo que esta en el directorio <code>builds/sdr</code>, se invoca el programa bitbake paa generar esta imagen:
 
 <code>bitbake core-image-minimal</code>
-
-The very first build will take a long time, as all of the required software is being downloaded and built (including toolchains). Successive builds will be much quicker, as only the components affected by changes will be re-built.
 
 ## 6. Copiar el Build en la tarjeta SD:
 <pre>
