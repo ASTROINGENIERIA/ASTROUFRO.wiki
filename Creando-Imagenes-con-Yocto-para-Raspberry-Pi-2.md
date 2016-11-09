@@ -43,10 +43,18 @@ $ source ~/software/yocto/poky-jethro-2.0/oe-init-build-env ~/software/yocto/bui
 DL_DIR = "/home/jon/software/yocto/downloads"
 </pre>
 
-* You can get a list of all packages and their versions installed into your final image by adding the line: <code>BUILDHISTORY_COMMIT ?= "0"</code>
-** See [http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-BUILDHISTORY_COMMIT BUILDHISTORY_COMMIT] for more information. (Note that this will slow your build down!)
+* Agrega las librerías para Ice
 
-* If you wish to use a package manager, consider selecting the desired package type via [http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-PACKAGE_CLASSES PACKAGE_CLASSES].
+<pre>
+# Install Ice for C++ dynamic libraries and Ice for Python to image
+IMAGE_INSTALL_append = " zeroc-ice zeroc-ice-python"
+ 
+# Add the development package to the SDK
+TOOLCHAIN_TARGET_TASK_append = " zeroc-ice-dev zeroc-ice-staticdev"
+ 
+# Add the development package to the Native SDK
+TOOLCHAIN_HOST_TASK_append  = " nativesdk-zeroc-ice-dev"
+</pre>
 
 ## 5. Configuración del: conf/bblayers.conf
 Next, we need to inform the build system of where it can find recipes. This is done via the ''conf/bblayers.conf'' file.
