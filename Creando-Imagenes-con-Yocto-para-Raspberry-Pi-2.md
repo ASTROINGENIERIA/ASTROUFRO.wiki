@@ -80,14 +80,15 @@ Assuming you're still in the <code>builds/sdr</code> directory (from executing <
 
 The very first build will take a long time, as all of the required software is being downloaded and built (including toolchains). Successive builds will be much quicker, as only the components affected by changes will be re-built.
 
-## 6. Copiar el Build en la tarjeta SD
-`$ dd if=tmp/deploy/images/raspberrypi2/core-image-minimal-raspberrypi2.rpi-sdimg of=/dev/sdd`
-`$ sync # Espera un par de segundo después de completada la tarea`
-
-Para saber conocer el nombre del dispositivo de la tarjeta sd, se puede ejecutar el comando `df -h`:
+## 6. Copiar el Build en la tarjeta SD:
+<pre>
+$ dd if=tmp/deploy/images/raspberrypi2/core-image-minimal-raspberrypi2.rpi-sdimg of=/dev/dispositivo_sdd
+$ sync # Espera un par de segundo después de completada la tarea
+</pre>
+Donde **dispositivo_sdd** corresponde al dispositivo de la tarjeta sd, el cual se puede encontrar ejecutando el comando `df -h`:
 
 <pre>
-pgaleas@astroufro-pgaleas:~/software/yocto/builds/sdr$ df -h
+$ df -h
 S.ficheros     Tamaño Usados  Disp Uso% Montado en
 udev             3,9G      0  3,9G   0% /dev
 tmpfs            789M   9,5M  779M   2% /run
@@ -100,7 +101,6 @@ cgmfs            100K      0  100K   0% /run/cgmanager/fs
 tmpfs            789M    68K  789M   1% /run/user/1000
 /dev/mmcblk0p1   7,4G   4,0K  7,4G   1% /media/pgaleas/y2
 </pre>
-
 
 En este caso el dispositivo sería : `/dev/mmcblk0`
 No confundir con: `/dev/mmcblk0p1` que corresponde a la partición `p1` del mismo dispositivo.
