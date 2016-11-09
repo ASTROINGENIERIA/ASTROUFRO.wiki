@@ -66,6 +66,7 @@ BBLAYERS ?= " \
   /home/jon/software/yocto/meta-openembedded/meta-python \
   /home/jon/software/yocto/meta-sdr \
   /home/jon/software/yocto/meta-raspberrypi \
+  /home/zeroc/dev/poky/meta-zeroc \
   "
 </pre>
 
