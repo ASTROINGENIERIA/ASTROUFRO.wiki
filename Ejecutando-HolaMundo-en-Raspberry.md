@@ -9,3 +9,4 @@
 * https://pip.pypa.io/en/latest/installing/
 * http://stackoverflow.com/questions/16400424/ice-in-python-unresolved-import-icepy-in-generated-interfaces
 * http://stackoverflow.com/questions/1099981/why-cant-python-find-shared-objects-that-are-in-directories-in-sys-path
+* [meta-zeroc](https://github.com/zeroc-ice/meta-zeroc)
