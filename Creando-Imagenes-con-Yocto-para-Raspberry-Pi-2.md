@@ -29,6 +29,11 @@ $ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 $ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
 
+* Para agregar los layers de Ice:
+<pre>
+$ git clone https://github.com/zeroc-ice/meta-zeroc
+</pre>
+
 ## 3. Configuración Inicial
 Una vez que se tenga claro cual será el directorio donde se generará el build, se debe setear este directorio 
 mediante el script `oe-init-build-env`. El argumento del script es el directorio donde se generará el build:
@@ -65,16 +70,16 @@ Also, add any of the layers you fetched for your specific hardware platform.  Fo
 
 <pre>
 BBLAYERS ?= " \
-  /home/jon/software/yocto/poky-jethro-2.0/meta \
-  /home/jon/software/yocto/poky-jethro-2.0/meta-yocto \
-  /home/jon/software/yocto/poky-jethro-2.0/meta-yocto-bsp \
-  /home/jon/software/yocto/meta-openembedded/meta-oe \
-  /home/jon/software/yocto/meta-openembedded/meta-filesystems \
-  /home/jon/software/yocto/meta-openembedded/meta-networking \
-  /home/jon/software/yocto/meta-openembedded/meta-python \
-  /home/jon/software/yocto/meta-sdr \
-  /home/jon/software/yocto/meta-raspberrypi \
-  /home/zeroc/dev/poky/meta-zeroc \
+  /home/pgaleas/software/yocto/poky-jethro-2.0/meta \
+  /home/pgaleas/software/yocto/poky-jethro-2.0/meta-yocto \
+  /home/pgaleas/software/yocto/poky-jethro-2.0/meta-yocto-bsp \
+  /home/pgaleas/software/yocto/meta-openembedded/meta-oe \
+  /home/pgaleas/software/yocto/meta-openembedded/meta-filesystems \
+  /home/pgaleas/software/yocto/meta-openembedded/meta-networking \
+  /home/pgaleas/software/yocto/meta-openembedded/meta-python \
+  /home/pgaleas/software/yocto/meta-sdr \
+  /home/pgaleas/software/yocto/meta-raspberrypi \
+  /home/pgaleas/software/yocto/meta-zeroc \
   "
 </pre>
 
