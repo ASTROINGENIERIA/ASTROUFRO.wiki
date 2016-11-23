@@ -1,6 +1,8 @@
 # Instalación de ev3dev
 
-## MAC : Cuando no se ve el servicio *cdc-gadget*  en la configuración de la red del Mac
+## Para MacOS
+
+### Cuando no se ve el servicio *cdc-gadget*  en la configuración de la red del Mac
 
 First, ssh to the EV3 using the Bluetooth connection instructions. Then, complete the rest of the steps from the command prompt on the EV3.
 Create the cdc-gadget service:
