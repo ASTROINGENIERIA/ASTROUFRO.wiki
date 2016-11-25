@@ -19,3 +19,5 @@
 #### [Teclado Español en Yocto](Instalación-Teclado-en-Raspberry-Pi-(Yocto))
 
 #### [WiFi en Yocto](Instalación-WiFi-en-Raspberry-Pi-(Yocto))
+
+#### [Patrón de Observaciones Astronómicas](Patron-Observaciones-Astronomicas)
