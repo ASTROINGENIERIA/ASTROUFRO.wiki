@@ -10,11 +10,11 @@ En particular la investigación consistirá en utilizar los registros de eventos
 Implementar una aplicación para almacenar, consultar y visualizar las regiones del espacio observadas por el Observatorio ALMA.
 
 ## Objetivos Específicos
-* Procesar los logs de ACS para compilar la información de las regiones espaciales procesadas por el observatorio.
-* Adaptar un motor de búsqueda para realizar consultas espaciales.
-* Poblar el motor de búsqueda con  la información espacial de las observaciones
-* Diseñar e implementar una interfaz de consulta 
-* Probar el sistema en un entorno controlado.
+1. Procesar los logs de ACS para compilar la información de las regiones espaciales procesadas por el observatorio.
+1. Adaptar un motor de búsqueda para realizar consultas espaciales.
+1. Poblar el motor de búsqueda con  la información espacial de las observaciones
+1. Diseñar e implementar una interfaz de consulta 
+1. Probar el sistema en un entorno controlado.
 
 # Metodología 
 Se realizará un desarrollo de **prototipos de software incrementales**. El modelo de prototipos permite que el sistema, o partes de él, se construyan rápidamente para asegurar que los involucrados en el proyecto visualicen  con facilidad las características del sistema que se espera construir. Este modelo principalmente se aplica cuando un cliente define un conjunto de objetivos generales para el software a desarrollarse sin delimitar detalladamente los requisitos de entrada procesamiento y salida, es decir cuando no están completamente definidos los detalles funcionales a implementar, la adaptabilidad del sistema o la forma en que interactúa el hombre y la máquina. Este modelo se encarga principalmente de ayudar al ingeniero de sistemas y al cliente a entender de mejor manera cuál será el resultado del sistema a implementar. 
@@ -34,4 +34,3 @@ Para obtener la información de las posiciones espaciales y las observaciones co
 * https://en.wikipedia.org/wiki/Equatorial_coordinate_system
 * http://docs.astropy.org/en/stable/coordinates/
 * https://www.google.com/sky/
-
