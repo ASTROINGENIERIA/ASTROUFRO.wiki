@@ -20,4 +20,4 @@
 
 #### [WiFi en Yocto](Instalación-WiFi-en-Raspberry-Pi-(Yocto))
 
-#### [Patrón de Observaciones Astronómicas](Patron-Observaciones-Astronomicas)
+#### [Patrón de Observaciones Astronómicas](Patrón-de-Observaciones-Astronómicas)
