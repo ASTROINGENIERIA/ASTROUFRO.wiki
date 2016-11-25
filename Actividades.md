@@ -28,7 +28,7 @@ Creación de un laboratorio compuesto por una red de 5 PCs
     - Un stand en la Feria de Investigación de la UFRO
         - Poster
         - Muestra de trabajo práctico
-    - Participación en ADASS 2017
+    - Participación en ADASS 2017 []
         - Poster: Patron de Observaciones Astronómicas
         - Poster: Ice & LEGO EV3
         - Poster: Experiencia ASTROUFRO
