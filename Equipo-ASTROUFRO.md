@@ -1,4 +1,4 @@
-# Integrantes UFRO
+# Integrantes
 * **Iván Aburto Díaz** - Ing.Civil Industrial M.Inf. - i.aburto01@ufromail.cl
 * **Oscar Ancan** - Docente - oscar.ancan@ufrontera.cl
 * **Andrés Ávila Barrera** - Docente - andres.avila@ufrontera.cl
@@ -9,6 +9,13 @@
 * **Camila Martinez Riquelme** - Ingenieria Civil Telematica - c.martinez09@ufromail.cl
 * **Rosario Sepulveda Bravo** - Ingenieria Civil Telematica - r.sepulveda04@ufromail.cl
 * **Pablo Valenzuela Toledo** - Ingenieria Civil Informatica - p.valenzuela01@ufromail.cl
+* **Jorge Arriagada** - Ingeniería Civil electrónica - j.arriagada06@ufromail.cl
+* **Jose Sanchez** - Ingeniería Civil electrónica -  j.sanchez08@ufromail.cl
+* **Chistopher Pérez** - Ingeniería Civil electrónica -  c.perez25@ufromail.cl
+* **Jose Martinez** - Ingeniería Civil electrónica -  j.martinez09@ufromail.cl
+* **Diego Pinilla** - Ingeniería Civil electrónica -  d.pinilla03@ufromail.cl
+* **Raúl Opozo** - Ingeniería Civil electrónica -  r.opazo04@ufromail.cl
+* **Felix Heinz** - Ingeniería Civil electrónica -  f.heinz01@ufromail.cl
 
 
 
