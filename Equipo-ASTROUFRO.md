@@ -5,8 +5,8 @@
 * **Sebastian Carrasco Seguel** - Ing.Civil Industrial M.Inf. - s.carrasco03@ufromail.cl
 * **Alberto Herrera Poza** - Ingeniería Civil Informática - a.herrera07@ufromail.cl
 * **Pablo Valenzuela Toledo** - Ingeniería Civil Informática - p.valenzuela01@ufromail.cl
-* **Oscar Ancan** - Docente - oscar.ancan@ufrontera.cl
-* **Patricio Galeas Echeverría** - Docente - patricio.galeas@ufrontera.cl
+* **Oscar Ancan** - Académico - oscar.ancan@ufrontera.cl
+* **Patricio Galeas Echeverría** - Académico - patricio.galeas@ufrontera.cl
 
 ## Electrónica
 * **Jorge Arriagada** - Ingeniería Civil electrónica - j.arriagada06@ufromail.cl
@@ -23,6 +23,6 @@
 * **Rosario Sepulveda Bravo** - Ingeniería Civil Telemática - r.sepulveda04@ufromail.cl
 
 ## Modelación Matemática
-* **Andrés Ávila Barrera** - Docente - andres.avila@ufrontera.cl
+* **Andrés Ávila Barrera** - Académico - andres.avila@ufrontera.cl
 * **Juan Pablo Gil Ramirez** - Magister de Modelación Matemática / Ing.ALMA - jgil@alma.cl
 
