@@ -9,6 +9,7 @@
 * **Camila Martinez Riquelme** - Ingenieria Civil Telematica - c.martinez09@ufromail.cl
 * **Rosario Sepulveda Bravo** - Ingenieria Civil Telematica - r.sepulveda04@ufromail.cl
 * **Pablo Valenzuela Toledo** - Ingenieria Civil Informatica - p.valenzuela01@ufromail.cl
+* **Erik Soto** - Académico - e.soto03@ufromail.cl
 * **Jorge Arriagada** - Ingeniería Civil electrónica - j.arriagada06@ufromail.cl
 * **Jose Sanchez** - Ingeniería Civil electrónica -  j.sanchez08@ufromail.cl
 * **Chistopher Pérez** - Ingeniería Civil electrónica -  c.perez25@ufromail.cl
