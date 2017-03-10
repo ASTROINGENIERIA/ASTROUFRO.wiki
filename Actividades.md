@@ -35,12 +35,23 @@ Creación de un laboratorio compuesto por una red de 5 PCs
         - Poster: Etc.
 
 # Adquisición de Equipos
-- 1 x Lego EV3
+
+## Lego
+- 2 x Lego EV3
+
+## Raspberry
 - 2 x Raspberry Pi 3 (RBPi3)
 - 2 x módulos de expansión para el RBPi3
 - 2 Kit de sensores para el RBPi3
+
+## Beaglebone
+- 1 Beaglebone
+- Tarjeta de expansión Beaglebone
+- Kit de sensores para Beaglebone
+
+## Apple
 - 1 iPhone
-- 1 iPad
+- 1 PoweBook
 
 # Conseguir Fondos
 - Resultados de Postulación Gemini a fines de Noviembre 2016
