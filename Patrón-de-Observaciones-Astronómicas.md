@@ -1,6 +1,9 @@
-* Responsable: Juan Pablo Gil - jgil@alma.cl
-* Integrantes:
+# Integrantes:
+* Juan Pablo Gil - jgil@alma.cl
+* Patricio Galeas
+* Sebastian Carrasco
 
+# Resumen
 Este proyecto propone implementar un motor de búsqueda y visualización para posiciones y trayectorias de las antenas de ALMA, construido en base a la información proveniente desde los archivos de registros operacionales de ALMA Common Software. La herramienta propuesta  incluirá también información contextual, como frecuencias, resolución y tipo de las observaciones realizadas, lo que permitirá al usuario técnico ejecutar consultas personalizadas sobre regiones observadas, tiempos y distribución del uso de los diferentes arreglos de antenas, etc. 
 
 En particular la investigación consistirá en utilizar los registros de eventos (Logs) provenientes de los sistemas de hardware y software que sustentan el funcionamiento del observatorio. Este flujo de información, que suma más de 30 Gbytes diarios (Big Data), será procesada en base a algoritmos de minería de texto, para extraer las coordenadas celestes comandadas a cada antena durante las observaciones. Finalmente la información espacial y temporal obtenida será utilizada para alimentar un motor de búsqueda de código abierto, que permitirá ejecutar consultas relevantes tanto para los ingenieros y técnicos que operan el telescopio, así como también para usuarios interesados en aspectos operativos del observatorio.
@@ -34,3 +37,5 @@ Para obtener la información de las posiciones espaciales y las observaciones co
 * https://en.wikipedia.org/wiki/Equatorial_coordinate_system
 * http://docs.astropy.org/en/stable/coordinates/
 * https://www.google.com/sky/
+
+Ver Notas del Proyecto
