@@ -4,7 +4,7 @@
 
 #### [Equipo ASTROUFRO](https://github.com/pgaleas/ASTROUFRO/wiki/Equipo-ASTROUFRO)
 
-#### [ACS for Dummies](https://github.com/pgaleas/ASTROUFRO/wiki/ACS-for-Dummies)
+#### [ACS for UFRO](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/ACS-for-UFRO)
 
 #### [Laboratorio](https://github.com/pgaleas/ASTROUFRO/wiki/Laboratorio)
 
