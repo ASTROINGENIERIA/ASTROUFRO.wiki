@@ -1,4 +1,4 @@
-## El Observatorio ALMA
+## El Observatorio
 El Atacama Large Millimeter/submillimeter Array (ALMA) es un instrumento revolucionario en su concepto científico, su diseño de ingeniería y su organización como un esfuerzo científico global.
 
 El observatorio se encuentra en el desierto de Atacama de Chile septentrional a una altitud de 5.000 metros sobre el nivel del mar. ALMA cuenta con 66 antenas de alta precisión funcionando juntas en longitudes de onda milimétricas y submilimétricas, las cuales podrían ser extendidas en el futuro. 
