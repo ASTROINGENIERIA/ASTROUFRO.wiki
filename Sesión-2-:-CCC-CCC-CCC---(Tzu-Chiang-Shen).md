@@ -2,7 +2,7 @@
 
 **Fecha** : 08.06.2017
 
-**Recursos**:
+**Recursos Digitales**:
 * Presentación (PPT) : ...link
 
 ***
