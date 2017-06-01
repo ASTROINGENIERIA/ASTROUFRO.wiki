@@ -21,7 +21,7 @@
 **Recursos Digitales**:
 * Presentación (PPT) : ...link
 * VirtualBox image de ACS : ...link
-* [Modelo de Antena ALMA](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/ModeloAntenaALMA.pdf)
+* [Modelo de Antena ALMA](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/ModeloAntenaALMA.pdf) ([...más modelos](http://www.nro.nao.ac.jp/en/gallery/))
 
 ***
 
