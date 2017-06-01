@@ -5,7 +5,7 @@
 
 **Fecha** : 01.06.2017
 
-## [Sesión 2](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-2-:-Configuraci%C3%B3n-B%C3%A1sica) : Tema 2
+## [Sesión 2](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-2-:-Tema2) : Tema 2
 **Relator** : Tzu-Chiang Shen
 
 **Fecha** : 08.06.2017
