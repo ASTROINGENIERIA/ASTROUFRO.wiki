@@ -1,10 +1,10 @@
 
 ***
-# [Capítulo 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-1-:-%C2%BFQue-es-ACS%3F) : ¿Que es ACS?
+# [Sesión 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-1-:-%C2%BFQue-es-ACS%3F) : ¿Que es ACS? - Sebastian Cornejo
 
-# [Capítulo 2](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-2-:-Configuraci%C3%B3n-B%C3%A1sica) : Configuración Básica
+# [Sesión 2](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-2-:-Configuraci%C3%B3n-B%C3%A1sica) : Titulo 2 - Tzu-Chiang Shen
 
-# [Capítulo 3](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-3-:-Instalaci%C3%B3n-de-ACS) : Instalación de ACS
+# [Sesión 3](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-3-:-Instalaci%C3%B3n-de-ACS) : Titulo 3 - Ruben Soto
 
 
-# [Capítulo 4](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-4-:-Implementaci%C3%B3n-de-un-Modelo-de-Juguete) : Implementación de un Modelo de Juguete
+# [Sesión 4](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-4-:-Implementaci%C3%B3n-de-un-Modelo-de-Juguete) : Título 4 - Jorge Avarias
