@@ -2,6 +2,8 @@
 
 **Fecha** : 22.06.2017
 
+**Participantes**
+
 **Recursos Digitales**:
 * Presentación (PPT) : ...link
 
