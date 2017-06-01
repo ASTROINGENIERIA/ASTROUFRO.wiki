@@ -2,6 +2,9 @@
 
 **Fecha** : 01.06.2017
 
+**Participantes**
+
+
 **Recursos Digitales**:
 * Presentación (PPT) : ...link
 * Imagen de ACS : ...link
