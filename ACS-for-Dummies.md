@@ -1,6 +1,6 @@
 
 ***
-## [Sesión 1](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-1-:-%C2%BFQue-es-ACS%3F) : Introducción a ACS
+## [Sesión 1](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-1-:-Introducci%C3%B3n-ACS) : Introducción a ACS
 **Relator** : Sebastian Cornejo
 
 **Fecha** : 01.06.2017
