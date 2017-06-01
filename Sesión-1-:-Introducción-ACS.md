@@ -6,7 +6,7 @@
 
 **Recursos Digitales**:
 * Presentación (PPT) : ...link
-* Imagen de ACS : ...link
+* VirtualBox image de ACS : ...link
 * [Modelo de Antena ALMA](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/ModeloAntenaALMA.pdf)
 
 ***
