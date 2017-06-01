@@ -10,7 +10,7 @@
 
 **Fecha** : 08.06.2017
 
-## [Sesión 3](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-3-:-Instalaci%C3%B3n-de-ACS) : Tema 3
+## [Sesión 3](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-3-:-Tema3) : Tema 3
 **Relator** : Ruben Soto
 
 **Fecha** : 15.06.2017
