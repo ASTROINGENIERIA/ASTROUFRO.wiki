@@ -1,6 +1,6 @@
 **Relator** : SEBASTIÁN CORNEJO
 
-**Fecha** : 01.06.2017
+**Fecha** : 01.06.2017 de 08:30 a 13:00 hrs.
 
 **Participantes**
 
