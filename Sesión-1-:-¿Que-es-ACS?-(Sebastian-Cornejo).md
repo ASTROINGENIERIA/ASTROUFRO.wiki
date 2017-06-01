@@ -1,7 +1,13 @@
 Relator : Sebastian Cornejo
+
 Fecha : 01.06.2017
+
 Presentación (PPT) : <link>
+
 Imagen de ACS : <link>
+
+***
+
 
 ## Resumen de Temas Tratados
 aaaa
