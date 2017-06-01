@@ -1,3 +1,6 @@
+## Relator : Sebastian Cornejo
+## Fecha : 01.06.2017
+
 ## El Observatorio ALMA
 El Atacama Large Millimeter/submillimeter Array (ALMA) es un instrumento revolucionario en su concepto científico, su diseño de ingeniería y su organización como un esfuerzo científico global.
 
