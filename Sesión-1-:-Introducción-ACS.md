@@ -4,7 +4,6 @@
 
 **Participantes**
 
-
 **Recursos Digitales**:
 * Presentación (PPT) : ...link
 * Imagen de ACS : ...link
