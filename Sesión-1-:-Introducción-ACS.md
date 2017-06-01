@@ -2,6 +2,8 @@
 
 **Fecha** : 01.06.2017 de 08:30 a 13:00 hrs.
 
+**Lugar** : Laboratorio 100 (CoWork) - Departamento de Computación e Informática - Universidad de La Frontera
+
 **Participantes**
 
 * NELSON PATRICIO LEPIQUEO LEPIQUEO
