@@ -9,5 +9,5 @@ Tzu-Chiang Shen
 ## [Sesión 3](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-3-:-Instalaci%C3%B3n-de-ACS) : Tema 3
 Ruben Soto
 
-## [Sesión 4](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-4-:-Implementaci%C3%B3n-de-un-Modelo-de-Juguete) : Título 4
+## [Sesión 4](https://github.com/pgaleas/ASTROUFRO/wiki/Cap%C3%ADtulo-4-:-Implementaci%C3%B3n-de-un-Modelo-de-Juguete) : Tema 4
 Jorge Avarias
