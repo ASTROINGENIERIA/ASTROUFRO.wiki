@@ -29,9 +29,15 @@
 ## Resumen de Temas Tratados
 
 * ACS maneja un modelo de desarrollo del tipo Container/Component.
-* ACS tiene una serie de herramientas mana menejarlo
-  * ACS Command Center : `acscommandcenter` Esta es la interfaz general de ACS que permite entre otras cosas: levantar ACS, levantar contenedores, etc.
-  * Object Explorer : `objexp` Este permite visualizar los Componentes y su funcionalidad definidos en la base de datos (CDB) de ACS. 
+* ACS se compone de diferentes sistemas
+  ** CDB : Base de datos de configuración de ACS
+  ** Manager : Controla toda la gestión y comunicación de los componentes definidos en ACS.
+* ACS proporciona por defecto ciertos servicios disponibles en cada contenedor, entre los que destacan: sistema de alarmas, logs, etc.
+* ACS tiene una serie de herramientas para menejarlo
+  * ACS Command Center : `acscommandcenter` Es la interfaz general de ACS que permite entre otras cosas: levantar ACS, levantar contenedores, etc.
+  * Object Explorer : `objexp` Permite visualizar los Componentes y su funcionalidad definidos en la base de datos (CDB) de ACS. 
+  * JLog : `jlog` Permite visualizar el historial de los Logs generados por ACS.
+  * CDB Manager : `CDBmanager` Permite visualizar las configuración de la base de datos (CDB) de ACS.
 
 ## Conclusiones
 bbbb
