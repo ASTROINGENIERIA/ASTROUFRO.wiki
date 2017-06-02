@@ -8,10 +8,11 @@ Creación de un laboratorio compuesto por una red de 5 PCs
 * Implementar un proyecto simple "Hola Mundo"
 * Implementar un ejemplo de control del LEGO EV3
 
-# Electivo de Programación de Sistemas Distribuidos con apoyo de ALMA
+# Electivo de Programación Distribuida con apoyo de ALMA
  * El curso partió el 1º semestre del 2017
- * Ingenieros del Observatorio ALMA dictarán 4 sesiones teórico/prácticas del curso.
+ * Ingenieros del Observatorio ALMA dictarán [4 sesiones](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/ACS-for-UFRO) teórico/prácticas del curso.
  * Se revisarán ejemplos prácticos con al menos 2 middlewares (Zeroc Ice y ACS)
+ * Dentro de los prototipos desarrollados durante el curso, se seleccionarán los mejores para presentar en [ADASS 2017](http://www.adass.org).
 
 # Planificar Evento de Difusión
 - Alternativas
