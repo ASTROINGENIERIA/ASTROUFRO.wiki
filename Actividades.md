@@ -48,11 +48,3 @@ Creación de un laboratorio compuesto por una red de 5 PCs
 ## Apple
 - 1 iPhone
 - 1 PoweBook
-
-# Conseguir Fondos
-- Resultados de Postulación Gemini a fines de Noviembre 2016
-- Sondear Fondos con Muni Temuco
-- Voucher CORFO para desarrollo de Sistemas Distribuidos (LaZos, Vilkün)
-
-#Gantt de Actividades
-[[https://github.com/pgaleas/ASTROUFRO/blob/master/images/Gantt_AstroUfro.png]]
