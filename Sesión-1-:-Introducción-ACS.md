@@ -27,8 +27,11 @@
 
 
 ## Resumen de Temas Tratados
-aaaa
-aaaa
+
+* ACS maneja un modelo de desarrollo del tipo Container/Component.
+* ACS tiene una serie de herramientas mana menejarlo
+  * ACS Command Center : `acscommandcenter` Esta es la interfaz general de ACS que permite entre otras cosas: levantar ACS, levantar contenedores, etc.
+  * Object Explorer : `objexp` Este permite visualizar los Componentes y su funcionalidad definidos en la base de datos (CDB) de ACS. 
 
 ## Conclusiones
 bbbb
