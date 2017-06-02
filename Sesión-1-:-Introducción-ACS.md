@@ -37,9 +37,6 @@
   * ACS Command Center : `acscommandcenter` Es la interfaz general de ACS que permite entre otras cosas: levantar ACS, levantar contenedores, etc.
   * Object Explorer : `objexp` Permite visualizar los Componentes y su funcionalidad definidos en la base de datos (CDB) de ACS. 
   * JLog : `jlog` Permite visualizar el historial de los Logs generados por ACS.
-  * CDB Manager : `CDBmanager` Permite visualizar las configuración de la base de datos (CDB) de ACS.
+  * CDB Browser : `cdbBrowser` Permite visualizar las configuración de la base de datos (CDB) de ACS.
 
 ## Conclusiones
-bbbb
-bbbb
-bbbb
