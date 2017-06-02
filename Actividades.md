@@ -8,15 +8,10 @@ Creación de un laboratorio compuesto por una red de 5 PCs
 * Implementar un proyecto simple "Hola Mundo"
 * Implementar un ejemplo de control del LEGO EV3
 
-# ACS for Dummies
-* Crear una Wiki de instalación de ACS para estudiantes de informática
-* Generar Script de Instalación de ACS basado en Shell y en Kickstart (CentOS)
-
-# Construir el Electivo de Programación de Sistemas Distribuidos
-* Parte Teórica (70% lista)
-* Parte Práctica
- * Ejemplos para ACS (Copia del Modelo de juguete definido más arriba)
- * Ejemplos para Ice
+# Electivo de Programación de Sistemas Distribuidos con apoyo de ALMA
+ * El curso partió el 1º semestre del 2017
+ * Ingenieros del Observatorio ALMA dictarán 4 sesiones teórico/prácticas del curso.
+ * Se revisarán ejemplos prácticos con al menos 2 middlewares (Zeroc Ice y ACS)
 
 # Planificar Evento de Difusión
 - Alternativas
@@ -28,7 +23,7 @@ Creación de un laboratorio compuesto por una red de 5 PCs
     - Un stand en la Feria de Investigación de la UFRO
         - Poster
         - Muestra de trabajo práctico
-    - Participación en ADASS 2017 []
+    - Participación en [ADASS 2017](http://www.adass.org/) (Santiago de Chile)
         - Poster: Patron de Observaciones Astronómicas
         - Poster: Ice & LEGO EV3
         - Poster: Experiencia ASTROUFRO
