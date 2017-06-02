@@ -38,5 +38,6 @@
   * Object Explorer : `objexp` Permite visualizar los Componentes y su funcionalidad definidos en la base de datos (CDB) de ACS. 
   * JLog : `jlog` Permite visualizar el historial de los Logs generados por ACS.
   * CDB Browser : `cdbBrowser` Permite visualizar las configuración de la base de datos (CDB) de ACS.
+  * `getTemplateForCoding` Permite generar el archivo _makefile_ para compilar un nuevo componente
 
 ## Conclusiones
