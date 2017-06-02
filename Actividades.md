@@ -11,7 +11,7 @@ Creación de un laboratorio compuesto por una red de 5 PCs
 # Electivo de Programación Distribuida con apoyo de ALMA
  * El curso partió el 1º semestre del 2017
  * Ingenieros del Observatorio ALMA dictarán [4 sesiones](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/ACS-for-UFRO) teórico/prácticas del curso.
- * Se revisarán ejemplos prácticos con al menos 2 middlewares (Zeroc Ice y ACS)
+ * Se revisarán ejemplos prácticos con al menos 2 middlewares ([Zeroc Ice](https://zeroc.com/) y [ACS](http://www.eso.org/~almamgr/AlmaAcs))
  * Dentro de los prototipos desarrollados durante el curso, se seleccionarán los mejores para presentar en [ADASS 2017](http://www.adass.org).
 
 # Planificar Evento de Difusión
