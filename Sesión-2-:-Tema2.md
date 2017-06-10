@@ -11,8 +11,13 @@
 
 
 ## Resumen de Temas Tratados
-aaaa
-aaaa
+# Base de Datos de ACS (CDB)
+* Variables de Entorno : 
+  * $ACS_CDB
+  * $ACSROOT/idl/HelloDemo
+* Commando `cdbRead` : Muestra contenido de la CDB
+* JDAL : Que hace????
+* Commando `acsSatatus` : Muestra los contenedores activos (entre otras cosas)
 
 ## Conclusiones
 bbbb
