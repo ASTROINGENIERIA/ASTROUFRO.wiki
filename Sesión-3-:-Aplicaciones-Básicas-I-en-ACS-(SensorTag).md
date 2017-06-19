@@ -5,7 +5,7 @@
 **Participantes**
 
 **Recursos Digitales**:
-* Presentación (PPT) : ...link
+* Presentaciones ([PPTs originales](https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop)) 
 
 ***
 
