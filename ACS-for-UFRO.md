@@ -10,7 +10,7 @@
 
 **Fecha** : 08.06.2017
 
-## [Sesión 3](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-3-:-Tema3) : Aplicaciones Básicas I en ACS
+## [Sesión 3](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-3-:-Tema3) : Aplicaciones Básicas I en ACS (SensorTag)
 **Relator** : Ruben Soto
 
 **Fecha** : 15.06.2017
