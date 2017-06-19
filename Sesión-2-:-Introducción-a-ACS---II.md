@@ -19,15 +19,10 @@
 * PATRICIO GALEAS ECHEVERRÍA
 
 **Recursos Digitales**:
-* Presentación (PPT)
-
-  * [02 - ACS Compoent-Container](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-tzu/02-%20ACS%20-%20Component-Container.pdf)
-
-
-  * [07 - ACS Database Configuration](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-tzu/07-_ACS_-_Configuration_Database.pdf)
-
-
-  * [09 - ACS Logging and Error Systems](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-tzu/09-_ACS_-_Logging_and_Error_Systems.pdf)
+* Presentaciones ([PPTs originales](https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop)) 
+  * 02 - ACS Compoent-Container
+  * 07 - ACS Database Configuration
+  * 09 - ACS Logging and Error Systems
 
 
 ## Resumen de Temas Tratados
