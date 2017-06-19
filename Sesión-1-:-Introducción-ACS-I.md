@@ -19,28 +19,15 @@
 * PATRICIO GALEAS ECHEVERRÍA
 
 **Recursos Digitales**:
-* Presentación (PPT)
-  * [01 - Introduction](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/01-_ACS_-_Introduction-RSO.pdf)
-
-  * [02 - Component-Container](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/02-%20ACS%20-%20Component-Container.pdf)
-
-
-  * [03 - ACS Funtionality](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/03-_ACS_-_A_walk_through_ACS_functionality.pdf)
-
-
-  * [05 - ACS Life Cycle](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/05-_ACS_-_Project_Lifecycle.pdf)
-
-
-  * [06 - ACS Software Engineering Basics](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/06-_ACS_-_Software_Engineering_Basics.pdf)	
-
-
-  * [07 - ACS Database Configuration](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/07-_ACS_-_Configuration_Database.pdf)	
-
-
-  * [08 - ACS Test Driven Development](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/08-_ACS_-_Test_Driven_Development.pdf)	
-
-
-  * [09 - ACS Logging and Error Systems](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/sesion-sebastian/09-_ACS_-_Logging_and_Error_Systems.pdf)
+* Presentaciones ([PPTs originales](https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop)) 
+  * 01 - Introduction
+  * 02 - Component-Container
+  * 03 - ACS Funtionality
+  * 05 - ACS Life Cycle]
+  * 06 - ACS Software Engineering Basics
+  * 07 - ACS Database Configuration
+  * 08 - ACS Test Driven Development
+  * 09 - ACS Logging and Error Systems
 
 * VirtualBox image de ACS : ...link
 * [Modelo de Antena ALMA](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/ModeloAntenaALMA.pdf) ([...más modelos](http://www.nro.nao.ac.jp/en/gallery/))
