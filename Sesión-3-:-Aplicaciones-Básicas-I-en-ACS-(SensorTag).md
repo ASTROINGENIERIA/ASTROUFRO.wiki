@@ -29,6 +29,8 @@ Git: SensorTagExample (Cuenta de Ruben)
         * jcontexmpl (java examples)
         * acsexmpl (c++ examples)
         * acspyexmpl (py examples)
+* Mas documentación de referencia
+  * [ACS Reference Documentation](https://github.com/ACS-Community/ACS-Workshop/wiki/Reference-Documentation)
 
 
 
