@@ -1,11 +1,11 @@
 
 ***
-## [Sesión 1](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-1-:-Introducci%C3%B3n-ACS) : Introducción a ACS
+## [Sesión 1](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-1-:-Introducci%C3%B3n-ACS) : Introducción a ACS - I
 **Relator** : Sebastian Cornejo
 
 **Fecha** : 01.06.2017
 
-## [Sesión 2](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-2-:-Tema2) : Configuración de ACS
+## [Sesión 2](https://github.com/ASTROINGENIERIA/ASTROUFRO/wiki/Sesi%C3%B3n-2-:-Tema2) : Introducción a ACS - II
 **Relator** : Tzu-Chiang Shen
 
 **Fecha** : 08.06.2017
