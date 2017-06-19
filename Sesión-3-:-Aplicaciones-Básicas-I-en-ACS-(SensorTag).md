@@ -19,8 +19,6 @@
 
 ## Conclusiones
 
-Git: SensorTagExample (Cuenta de Ruben)
-
 * Repositorio con código ejemplo: https://github.com/RubenSotoT/SensorTagExample
 * Para leer directo del SensorTag hay que tener el paquete de desarrollo Blues 4.101
 * La compilación del driver del SensorTag se hace con `cmake`
