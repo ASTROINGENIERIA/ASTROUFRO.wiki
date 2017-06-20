@@ -29,7 +29,7 @@
   * 08 - ACS Test Driven Development
   * 09 - ACS Logging and Error Systems
 
-* VirtualBox image de ACS : ...link
+* [Imagen de ACS para VirtualBox](http://ayun.cmcc.ufro.cl/~pgaleas/acs-image.tar.gz)
 * [Modelo de Antena ALMA](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/documentation/wiki-acs-ufro/ModeloAntenaALMA.pdf) ([...más modelos](http://www.nro.nao.ac.jp/en/gallery/))
 
 ***
