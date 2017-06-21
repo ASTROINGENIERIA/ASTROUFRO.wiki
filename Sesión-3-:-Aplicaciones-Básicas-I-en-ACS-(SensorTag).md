@@ -36,5 +36,5 @@
      * Variable INTROOT
      * Variable ACS_CDB
      * Variable LD_LIBRARY_PATH : export LD_LIBRARY_PATH="ruta INTROOT"/lib:$LD_LIBRARY_PATH
-     *Variable MANAGER_REFERENCE : export MANAGER_REFERENCE=corbaloc::"ip":3000/Manager
+     * Variable MANAGER_REFERENCE : export MANAGER_REFERENCE=corbaloc::"ip":3000/Manager
 
