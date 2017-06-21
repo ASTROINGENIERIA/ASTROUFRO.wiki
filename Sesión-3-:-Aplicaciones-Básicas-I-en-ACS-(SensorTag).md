@@ -32,9 +32,10 @@
 
 
 ## Variables de Entorno
-* Para Poder correr una componente creada es necesario cambiar, y asignar valores a algunas variables de entorno
-     * Variable INTROOT
-     * Variable ACS_CDB
-     * Variable LD_LIBRARY_PATH : export LD_LIBRARY_PATH="ruta INTROOT"/lib:$LD_LIBRARY_PATH
-     * Variable MANAGER_REFERENCE : export MANAGER_REFERENCE=corbaloc::"ip":3000/Manager
+* Para Poder correr una componente creada es necesario cambiar, y asignar valores a algunas variables de entorno con las direcciones respectivas
+     * INTROOT
+     * ACS_CDB
+     * export LD_LIBRARY_PATH="ruta INTROOT"/lib:$LD_LIBRARY_PATH
+     * export MANAGER_REFERENCE=corbaloc::"ip":3000/Manager
+* Todo esto se agrega al archivo .bashrc que se encuentra en $HOME
 
