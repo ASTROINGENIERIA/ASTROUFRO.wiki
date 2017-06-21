@@ -31,5 +31,10 @@
   * [ACS Reference Documentation](https://github.com/ACS-Community/ACS-Workshop/wiki/Reference-Documentation)
 
 
-
+## Variables de Entorno
+* Para Poder correr una componente creada es necesario cambiar, y asignar valores a algunas variables de entorno
+     * Variable INTROOT
+     * Variable ACS_CDB
+     * Variable LD_LIBRARY_PATH : export LD_LIBRARY_PATH="ruta INTROOT"/lib:$LD_LIBRARY_PATH
+     *Variable MANAGER_REFERENCE : export MANAGER_REFERENCE=corbaloc::"ip":3000/Manager
 
