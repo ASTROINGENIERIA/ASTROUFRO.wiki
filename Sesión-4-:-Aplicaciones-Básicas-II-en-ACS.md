@@ -13,7 +13,7 @@
 
 1. Crear MODROOT_WS con el commando `getTemplateForDirectory MODROOT_WS <directorio_de_la nueva_componente>`
 2. Crear IDL Characteristic Component
-   * Con al menos una BACI property
+   * Con al menos una BACI property (`var1`, `var2`, ...)
    * Hay que editar el `src/Makefile` para incluir el IDL
 
      `# IDL Files and flags`
