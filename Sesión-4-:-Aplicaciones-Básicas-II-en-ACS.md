@@ -13,25 +13,28 @@
 
 1. Crear MODROOT_WS
 2. Crear IDL Characteristic Component
-	- con al menos una BACI property
-	- Hay que editar el Makefile para incluir el IDL
-		
-		# IDL Files and flags
-		IDL_FILES = test_app // nombre de la idl sin extension
-	- Despues de definir esto se podria probar el makefile para ver si se
+   * Con al menos una BACI property
+   * Hay que editar el Makefile para incluir el IDL
+
+     `# IDL Files and flags`
+
+     `IDL_FILES = test_app // nombre de la idl sin extension`
+  
+   * Despues de definir esto se podria probar el makefile para ver si se
 	  generan los stubs a partir de la definicion de la IDL
-	- Luego se puede continuar con la definicion del make file agregando las
+   * Luego se puede continuar con la definicion del make file agregando las
 	  implementaciones de nuestro componente para que sean compiladas. Es
 decir aqui podemos ejecutar el paso (3) y luego volver.
-		# Libraries (public and local)
-		LIBRARIES       = test_app
-		test_app_OBJECTS   = test_app_impl 
-		test_app_LIBS = test_appStubs baciStubs ACE TAO TAO_PortableServer
-TAO_CosProperty maciErrType baselogging ACSErrTypeCommon acscommonStubs
-acserrStubs acserr logging logging maci maciStubs loki ACSErrTypeCORBA
-acscomponent baci loki
+
+      `# Libraries (public and local)`
+
+      `LIBRARIES       = test_app`
+
+      `test_app_OBJECTS   = test_app_impl `
+
+      `test_app_LIBS = test_appStubs baciStubs ACE TAO TAO_PortableServer TAO_CosProperty maciErrType baselogging ACSErrTypeCommon acscommonStubs acserrStubs acserr logging logging maci maciStubs loki ACSErrTypeCORBA acscomponent baci loki`
 		
-	- Luego se puede probar el makefile nuevamente y correguir los
+   * Luego se puede probar el makefile nuevamente y correguir los
 	  eventuales problemas de la nueva implementacion.
 	
 3. Implementacion del characteristic component (c++)
