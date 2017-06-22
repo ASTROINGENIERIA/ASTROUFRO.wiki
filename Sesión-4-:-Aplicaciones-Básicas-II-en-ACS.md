@@ -11,10 +11,10 @@
 ## Resumen de Temas Tratados
 ### Creacion de una Nueva Aplicacion
 
-1. Crear MODROOT_WS
+1. Crear MODROOT_WS con el commando `getTemplateForDirectory MODROOT_WS <directorio_de_la nueva_componente>`
 2. Crear IDL Characteristic Component
    * Con al menos una BACI property
-   * Hay que editar el Makefile para incluir el IDL
+   * Hay que editar el `src/Makefile` para incluir el IDL
 
      `# IDL Files and flags`
 
@@ -37,9 +37,9 @@ decir aqui podemos ejecutar el paso (3) y luego volver.
    * Luego se puede probar el makefile nuevamente y correguir los
 	  eventuales problemas de la nueva implementacion.
 	
-3. Implementacion del characteristic component (c++)
-	- implementar el DevIO (simulado)
-	- La implementacion debe ser hecha en el directorio include (ej. /include/test_app_impl.h) y el cpp esta en el directorio src (/src/test_app_impl.cpp).
+3. Implementacion del Characteristic Component (C++)
+	- Se implementára en principio un simuladore del sensor a traves del DevIO.
+	- La implementación debe ser hecha en el directorio include (ej. `include/test_app_impl.h`) y el cpp esta en el directorio src (`src/test_app_impl.cpp`).
 	- En test_app_impl.h: Es donde se definen la clases que implementa el componente
 		En la clase test_app_imp se definen:
 		public:
