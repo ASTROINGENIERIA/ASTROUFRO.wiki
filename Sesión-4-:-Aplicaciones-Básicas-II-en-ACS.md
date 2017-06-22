@@ -40,32 +40,34 @@ decir aqui podemos ejecutar el paso (3) y luego volver.
 3. Implementacion del Characteristic Component (C++)
 	- Se implementára en principio un simuladore del sensor a traves del DevIO.
 	- La implementación debe ser hecha en el directorio include (ej. `include/test_app_impl.h`) y el cpp esta en el directorio src (`src/test_app_impl.cpp`).
-	- En test_app_impl.h: Es donde se definen la clases que implementa el componente
+	- En `test_app_impl.h`: Es donde se definen la clases que implementa el componente
 		En la clase test_app_imp se definen:
 		public:
 		- El constructor, destructor y todos los metodos que sean
 		  necesarios
-		- Dado que es un Characteritic Component, podemos definir un par de BACI proporties (var1, var2, etc.)
-		- Los metodos initialize(), execute(), cleanUp() y
-		  aboutToAbort() deben ser definidos tambien.
+		- Dado que es un Characteritic Component, podemos definir un par de BACI proporties (`var1`, `var2`, etc.)
+		- Los metodos `initialize()`, `execute()`, `cleanUp()` y
+		  `aboutToAbort()` deben ser definidos tambien.
+
 		private:
 		- tambien se definen las BACI properties, POR QUE? si ya estan
 		  definidas como publicas?
 		- Finalmente se especifica la clase DevIO con sus metdos por
 		  defecto.
-	- En test_app.cpp: Es donde se implementan los m{etdos del componente.
-		- En el ejemplo, se implementa el metodo initialize(), para que ejecute el
-		  metodo on() y para setea los dos variables privadas (var1_m y
-var2_m) asociadas a las BACI properties. 
+	- En `test_app.cpp`: Es donde se implementan los métdos del componente.
+		- En el ejemplo, se implementa el metodo `initialize()`, para que ejecute el
+		  metodo `on()` y para setea los dos variables privadas (`var1_m` y
+`var2_m`) asociadas a las BACI properties. 
 		- Tambien hay que implementar (con texto standard) los metodos
 		  de las variables definidas como BACI properties: 
-			ACS::ROdouble_ptr test_app_impl::var1()
-			ACS::ROdouble_ptr test_app_impl::var2()
-		-  En test_app_devio: Es la clase que maneja la interaccion con
+			`ACS::ROdouble_ptr test_app_impl::var1()`
+
+			`ACS::ROdouble_ptr test_app_impl::var2()`
+		-  `test_app_devio`: Es la clase que maneja la interaccion con
 		   el sensor. En este caso se implementa el metodo read() que
 hace la consulta al sensor en cuestion.
 	- Finalmente es importante definir la linea
-	  MACI_DLL_SUPPORT_FUNCTIONS(test_app_impl) 
+	  `MACI_DLL_SUPPORT_FUNCTIONS(test_app_impl)` 
 				QUE HACE?????
 
 
