@@ -75,7 +75,11 @@ hace la consulta al sensor en cuestion.
 		
 
 4. Definir Schema (.xsd)
-
+  * Se crea el archivo `config/CDB/schemas/nombre_archivo.xsd`, el cual puede ser copiado de otro desarrollo similar.
+  * Aqui se definen las BACI properties
+  * Este archivo (.xsd) sólo es necesario si se esta trabajando en un componentes con BACI properties es decir en un Characteristic Component.
+  * Se crea el archivo ...
+ 
 5. Definir CDB
 	- cdbChecker
 6. Arancar ACS y probar
