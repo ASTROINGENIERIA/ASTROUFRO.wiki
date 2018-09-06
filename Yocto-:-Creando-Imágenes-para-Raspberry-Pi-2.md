@@ -6,7 +6,7 @@
 # Procedimiento
 ## 1. Creación de Directorios
 Todos el procedimiento se realizará en el subdirectorio `~/software/yocto`
-* En `~/software/yocto` se crea un subdirectorio `builds` en donde se guardarán las diferentes imágenes generadas. En el caso de la imagen para el Raspberry Pi 2, crearemos dentro de `imagenes` el subdirectorio `srd` para la imagen correspondiente a una tarjeta sd: `$ mkdir -p ~/software/yocto/builds/sdr`
+* En `~/software/yocto` se crea un subdirectorio `builds` en donde se guardarán las diferentes imágenes generadas. En el caso de la imagen para el Raspberry Pi 2, crearemos dentro de `builds` el subdirectorio `srd` para la imagen correspondiente a una tarjeta sd: `$ mkdir -p ~/software/yocto/builds/sdr`
 * Finalmente creamos el subdirectorio en donde se guardarán todos los paquetes bajados desde Internet, necesarios  para generar el build:  `$ mkdir ~/software/yocto/downloads`
 
 ## 2. Clonando Repositorios
@@ -17,11 +17,12 @@ $ cd ~/software/yocto
 </pre>
 * Primero, bajamos el código base de Yocto:
 <pre>
-$ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
+//$ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
+$ git clone -b rocko git://git.yoctoproject.org/poky.git
 </pre>
 * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
-$ git clone git://github.com/balister/meta-sdr.git
+// $ git clone git://github.com/balister/meta-sdr.git (creo que este no es necesario)
 $ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 </pre>
 * Para el  Raspberry Pi 2, se deben incluir además:
