@@ -23,23 +23,24 @@ $ git clone -b rocko git://git.yoctoproject.org/poky.git
 * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
 // $ git clone git://github.com/balister/meta-sdr.git (creo que este no es necesario)
-$ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
+$ git clone -b rocko git://github.com/openembedded/meta-openembedded.git
 </pre>
 * Para el  Raspberry Pi 2, se deben incluir además:
 <pre>
-$ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
+$ git clone -b rocko http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
 
 * Para agregar los layers de Ice:
 <pre>
-$ git clone https://github.com/zeroc-ice/meta-zeroc
+// $ git clone https://github.com/zeroc-ice/meta-zeroc
+$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
 </pre>
 
 ## 3. Configuración Inicial
 Una vez que se tenga claro cual será el directorio donde se generará el build, se debe setear este directorio 
 mediante el script `oe-init-build-env`. El argumento del script es el directorio donde se generará el build:
 <pre>
-$ source ~/software/yocto/poky-jethro-2.0/oe-init-build-env ~/software/yocto/builds/sdr
+$ source ~/software/yocto/poky/oe-init-build-env ~/software/yocto/builds/sdr
 </pre>
 
 ## 4. Configuración del: conf/local.conf
