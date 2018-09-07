@@ -90,7 +90,7 @@ BBLAYERS ?= " \
 ### core-image-base
 Como lo dice su nombre el ''core-image-base'' es una imagen ...
 
-Asimiendo que esta en el directorio <code>builds/sdr</code>, se invoca el programa bitbake paa generar esta imagen:
+Asimiendo que esta en el directorio <code>builds/sdr</code>, se invoca el programa *bitbake* para generar esta imagen:
 
 <code>bitbake core-image-minimal</code>
 
