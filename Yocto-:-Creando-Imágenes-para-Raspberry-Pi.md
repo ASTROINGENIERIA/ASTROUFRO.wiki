@@ -17,12 +17,12 @@ $ cd ~/software/yocto
 </pre>
 * Primero, bajamos el código base de Yocto:
 <pre>
-//$ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
-$ git clone -b rocko git://git.yoctoproject.org/poky.git
+$ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
+//$ git clone -b rocko git://git.yoctoproject.org/poky.git
 </pre>
 * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
-// $ git clone git://github.com/balister/meta-sdr.git (creo que este no es necesario)
+$ git clone git://github.com/balister/meta-sdr.git (creo que este no es necesario)
 $ git clone -b rocko git://github.com/openembedded/meta-openembedded.git
 </pre>
 * Para el  Raspberry Pi 2, se deben incluir además:
@@ -32,8 +32,8 @@ $ git clone -b rocko http://git.yoctoproject.org/git/meta-raspberrypi
 
 * Para agregar los layers de Ice:
 <pre>
-// $ git clone https://github.com/zeroc-ice/meta-zeroc
-$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
+$ git clone https://github.com/zeroc-ice/meta-zeroc
+//$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
 </pre>
 
 ## 3. Configuración Inicial
