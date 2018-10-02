@@ -12,7 +12,7 @@ Encargado: Guillermo Curiqueo + Julio Herrera
 
 -Instalación y configuración de Lopy: https://docs.pycom.io/
 
--Convertir objetos de Python a formato JSON.: https://docs.pycom.io/firmwareapi/micropython/ujson
+-Convertir objetos de Python a formato JSON: https://docs.pycom.io/firmwareapi/micropython/ujson
 
 -Documentación de Pycom en GitHub: https://github.com/pycom/pycom-libraries
 
