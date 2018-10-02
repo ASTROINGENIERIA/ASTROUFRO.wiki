@@ -14,7 +14,7 @@ Encargado: Guillermo Curiqueo + Julio Herrera
 
 -Convertir objetos de Python a formato JSON: https://docs.pycom.io/firmwareapi/micropython/ujson
 
--Documentación de Pycom en GitHub: https://github.com/pycom/pycom-libraries
+-Documentación y ejemplos de Pycom en GitHub: https://github.com/pycom/pycom-libraries
 
 # Sensor de Corriente + NodeMCU
 Encargado: Jose Martinez + Guillermo Curiqueo
