@@ -23,4 +23,9 @@ Por ejemplo, Buildroot sorresponde a un conjunt de makefiles para la generación
 
 Buildroot es un approach mucho más simple que los que usa Yocto, debido a que Buildroot esta orientado a la generación de firmware, mientras que Yocto/OpenEmbedded se orienta a generar distribuciones.
 
-
+Los Componentes Básicos (core) de Yocto
+Los componentes básicos del proyecto Yocto son:
+* BitBake
+* OpenEmbedded-Core
+* Poky
+* El layer BSP (meta-raspberry, meta-fsl-arm, meta-ti, meta-intel, meta-sunxi, etc.)
