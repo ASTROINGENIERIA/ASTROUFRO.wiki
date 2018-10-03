@@ -7,3 +7,5 @@ Yocto posee 2 componentes principales:
 Se estableció que el Proyecto Yocto y el proyecto OpenEmbedded se coordinarían para realizar un conjunto basico (core) de paquetes de metadata llamado **OE-Core**, que combina lo mejor de Poky y OpenEmbedded con un incremento en el uso de layers para componentes adicionales.
 
 # El Sistema de Compilación (build system)
+El sistema de compilación de Yocto permite:
+* Compilar aplicaciones en forma standard o utilizando compilación cruzada.
