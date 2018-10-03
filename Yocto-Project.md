@@ -8,4 +8,19 @@ Se estableció que el Proyecto Yocto y el proyecto OpenEmbedded se coordinarían
 
 # El Sistema de Compilación (build system)
 El sistema de compilación de Yocto permite:
-* Compilar aplicaciones en forma standard o utilizando compilación cruzada.
+* Compilar aplicaciones en forma standard o por compilación cruzada.
+* Empaquetar aplicaciones (package)
+* Probar los binarios y la compatibilidad del ecosistema
+* Desplegar (deploy) las imágenes generadas.
+
+Para ejecutar estas tareas existen varias herramientas:
+* Buildroot (http://buildroot.uclibc.org)
+* LTIB (http://ltib.org)
+* OpenWRT (https://openwrt.org)
+* Yocto/OpenEmbedded (https://www.yctoproject.org)
+
+Por ejemplo, Buildroot sorresponde a un conjunt de makefiles para la generación automática de sistemas embebidos. Este soporta la compilación: del bootloader (U-Boot, por ejemplo), kernel (zImage o bzImage), y controles básicos  por medio de BusyBox y otras aplicaciones externas. Buildroot trabaja con en varias arquitecturas, como ARM, x86, y MIPS. Para más información consultar en https://buildroot.org/docs.html
+
+Buildroot es un approach mucho más simple que los que usa Yocto, debido a que Buildroot esta orientado a la generación de firmware, mientras que Yocto/OpenEmbedded se orienta a generar distribuciones.
+
+
