@@ -32,3 +32,13 @@ Los componentes básicos del proyecto Yocto son:
 
 La imagen siguiente muestra todos los layers utilizados en Yocto.
 ![yocto-layers](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/images/yocto-layers.png)
+
+# ¿Que es Poky?
+Poky es la distribución de referencia del Proyecto Yocto, la cual contiene alguna de las componentes básicas de OpenEmbedded y un conjunto de metadata para crear distribuciones de sistemas embebidos para un número de targets. Poky es independiente de la plataforma y ejecuta compilación cruzada utilizando la herramienta BitBake (que es un planificador de tareas o task scheduler), OpenEmbedded-Core, y un conjunto inicial (default) de metadata.
+La Figura anterior muestra la relación de Poky en el ecosystema.
+Poky provee los mecanismos para construir (build) y combinar miles de proyectos de código abierto (opensource).
+
+# El jefe es BitBake
+La máquina que realiza todo la construcción (build) es BuildBake, este es un planificador de tareas (task scheduler, similar a GNU Make) el cual utiliza como entrada distintos scripts (shell y python).
+
+ 
