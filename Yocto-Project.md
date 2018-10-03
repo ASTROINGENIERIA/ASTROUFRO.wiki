@@ -29,3 +29,6 @@ Los componentes básicos del proyecto Yocto son:
 * OpenEmbedded-Core
 * Poky
 * El layer BSP (meta-raspberry, meta-fsl-arm, meta-ti, meta-intel, meta-sunxi, etc.)
+
+La imagen siguiente muestra todos los layers utilizados en Yocto.
+![yocto-layers](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/images/yocto-layers.png)
