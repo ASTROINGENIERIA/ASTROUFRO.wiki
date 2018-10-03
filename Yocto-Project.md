@@ -3,3 +3,7 @@ Yocto es un proyecto auspiciado por la Linux Foundation, y provee herramientas, 
 Yocto posee 2 componentes principales:
 * Poky: el sistema de compilación (the reference distribution).
 * BitBake: el scheduler (basado en la distribución Gentoo)
+
+Se estableció que el Proyecto Yocto y el proyecto OpenEmbedded se coordinarían para realizar un conjunto basico (core) de paquetes de metadata llamado **OE-Core**, que combina lo mejor de Poky y OpenEmbedded con un incremento en el uso de layers para componentes adicionales.
+
+# El Sistema de Compilación (build system)
