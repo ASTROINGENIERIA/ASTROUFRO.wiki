@@ -18,22 +18,19 @@ $ cd ~/software/yocto
 * Primero, bajamos el código base de Yocto:
 <pre>
 $ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
-//$ git clone -b rocko git://git.yoctoproject.org/poky.git
 </pre>
 * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
-$ git clone git://github.com/balister/meta-sdr.git (creo que este no es necesario)
-$ git clone -b rocko git://github.com/openembedded/meta-openembedded.git
+$ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 </pre>
 * Para el  Raspberry Pi 2, se deben incluir además:
 <pre>
-$ git clone -b rocko http://git.yoctoproject.org/git/meta-raspberrypi
+$ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
 
 * Para agregar los layers de Ice:
 <pre>
-$ git clone https://github.com/zeroc-ice/meta-zeroc
-//$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
+$ git clone -b jethro git://github.com/zeroc-ice/meta-zeroc.git
 </pre>
 
 ## 3. Configuración Inicial
@@ -47,7 +44,7 @@ $ source ~/software/yocto/poky/oe-init-build-env ~/software/yocto/builds/sdr
 * Editar <code>conf/local.conf</code> y setear la variable ''MACHINE ?= ...'' con <code>MACHINE = "raspberrypi2"</code>
 * Luego,se define el directorio donde se guardaran los paquetes bajados desde internet:
 <pre>
-DL_DIR = "/home/jon/software/yocto/downloads"
+DL_DIR = "/...<path to yocto>.../yocto/downloads"
 </pre>
 
 * Agrega las librerías para Ice
@@ -72,16 +69,15 @@ Also, add any of the layers you fetched for your specific hardware platform.  Fo
 
 <pre>
 BBLAYERS ?= " \
-  /home/pgaleas/software/yocto/poky-jethro-2.0/meta \
-  /home/pgaleas/software/yocto/poky-jethro-2.0/meta-yocto \
-  /home/pgaleas/software/yocto/poky-jethro-2.0/meta-yocto-bsp \
-  /home/pgaleas/software/yocto/meta-openembedded/meta-oe \
-  /home/pgaleas/software/yocto/meta-openembedded/meta-filesystems \
-  /home/pgaleas/software/yocto/meta-openembedded/meta-networking \
-  /home/pgaleas/software/yocto/meta-openembedded/meta-python \
-  /home/pgaleas/software/yocto/meta-sdr \
-  /home/pgaleas/software/yocto/meta-raspberrypi \
-  /home/pgaleas/software/yocto/meta-zeroc \
+  /...<path to yocto>.../yocto/poky-jethro-2.0/meta \
+  /...<path to yocto>.../yocto/poky-jethro-2.0/meta-yocto \
+  /...<path to yocto>.../yocto/poky-jethro-2.0/meta-yocto-bsp \
+  /...<path to yocto>.../yocto/meta-openembedded/meta-oe \
+  /...<path to yocto>.../yocto/meta-openembedded/meta-filesystems \
+  /...<path to yocto>.../yocto/meta-openembedded/meta-networking \
+  /...<path to yocto>.../yocto/meta-openembedded/meta-python \
+  /...<path to yocto>.../yocto/meta-raspberrypi \
+  /...<path to yocto>.../yocto/meta-zeroc \
   "
 </pre>
 
