@@ -17,7 +17,7 @@ $ cd ~/software/yocto
 </pre>
 * Primero, bajamos el código base de Yocto:
 <pre>
-$ git clone -b jethro git://git.yoctoproject.org/poky.git poky-jethro-2.0
+$ git clone -b jethro git://git.yoctoproject.org/poky.git
 </pre>
 * Luego, bajamos los **layers** necesarios para crear los componentes asociados a nuestra imagen:
 <pre>
