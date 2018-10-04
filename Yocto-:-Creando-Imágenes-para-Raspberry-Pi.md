@@ -23,7 +23,7 @@ $ git clone -b jethro git://git.yoctoproject.org/poky.git
 <pre>
 $ git clone -b jethro git://github.com/openembedded/meta-openembedded.git
 </pre>
-* Para el  Raspberry Pi 2, se deben incluir además:
+* Para el  Raspberry Pi, se deben incluir además:
 <pre>
 $ git clone -b jethro http://git.yoctoproject.org/git/meta-raspberrypi
 </pre>
