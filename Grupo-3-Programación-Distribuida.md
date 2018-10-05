@@ -4,3 +4,6 @@
 * Patricio Gutierrez
 
 # Imagen Yocto para el Raspberry Pi
+
+Hola mundo.
+
