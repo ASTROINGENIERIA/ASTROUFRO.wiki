@@ -7,7 +7,10 @@ Este marco de requerimientos dinámico presente en sistemas embebidos requiere g
 
 # ¿Por qué usar Linux en Sistemas Embebidos?
 Linux debutó como Sistema Operativo de Uso General (GPOS) para la arquitectura de PC x86.
-Impulsado por el nacimiento de Internet, Linux permaneció fiel a sus orígenes como GPOS, en base a tres aspectos principales, los cuales fueron también la causa de el porqué Linux no fue considerado inicialmente como un SO para sistemas embebidos.
+Impulsado por el nacimiento de Internet, Linux permaneció fiel a sus orígenes como GPOS, en base a tres aspectos principales, los cuales fueron también la causa de el porqué Linux no fue considerado inicialmente como un SO para sistemas embebidos:
+- **Sistema de Archivos**: Linux es un SO basado en archivos, el cual requiere un sistema de archivos sobre un dispositivo de almacenamiento en bloques con derechos de lectura y escritura. Los dispositivos de almacenamiento en bloques son normalmente discos duros magnéticos giratorios, los cuales presentan una serie de componentes mecánicos, los cuales no son muy prácticos para sistemas embebidos.
+- **Unidad de Manejo de Memoria (MMU)**: Linux es un SO multitarea, el switch entre tareas requiere que los procesos individuales tengan un espacio privado de direcciones de memoria, el cual puede ser fácilmente mapeado en la memoria física, cuando el proceso esta corriendo en la CPU. Los microcontroladores que han sido usados normalmente en aplicaciones embebidas, no poseen este tipo de unidad de memoria.
+- ** Tiempo Real**: Algunos sistemas embebidos que ejecutan aplicaciones críticas podrían requerir respuestas donde el tiempo es un factor importante y linux lamentablemente no incluye la funcionalidad tiempo-real como parte de su kernel principal.
 
 # Linux en Sistemas Embebidos
 # Distribuciones de Linux a la medida
