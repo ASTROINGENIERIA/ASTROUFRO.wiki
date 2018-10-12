@@ -64,7 +64,7 @@ Históricamente, OpenEmbedded se creó uniendo el trabajo del proyecto _OpenZaur
 OPenEmbedded ha sido usado para desarrollar una gran variedad de proyectos de sistemas embebidos, el más notable es el proyecto [OpenMoko](http://wiki.openmoko.org) dedicado a proporcionar stack completa de software libre para teléfonos móviles.
 OpenEmbedded, el Proyecto Yocto, y la Distribución Angström tienen todos las misma raíces y se complementan mutuamente de diferentes formas.
 
-* **[El Proyecto Yocto](https://www.yoctoproject.org)** : Yocto no es un proyecto de software abierto aislado, sino que representa una familia entera de proyectos que son mantenidos bajo el este "paraguas", en particular Poky, la distribución de referencia del Proyecto Yocto,  el cual incluye el sistema de compilación de OpenEmbeddedy una amplia gama de metadata
+* **[El Proyecto Yocto](https://www.yoctoproject.org)** : Yocto no es un proyecto de software abierto aislado, sino que representa una familia entera de proyectos que son mantenidos bajo el este "paraguas", en particular Poky, la distribución de referencia del Proyecto Yocto,  el cual incluye el sistema de compilación de OpenEmbeddedy una amplia gama de metadata.
  
 # Distribuciones de Linux a la medida - ¿ Por qué es dificil?
 
