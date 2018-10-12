@@ -49,9 +49,11 @@ Algunas versiones embebidas de distribuciones completas de Linux son:
 ## Herramientas de Desarrollo 
 En vez de utilizar una distribución Linux para Sistemas Embebido hecha, uno puede construir su propio Linux OS stack con herramientas de desarrollo para sistemas embebidos. Esto le da al desarrollador un mejor control y flexibilidad, pero también requiere un esfuerzo mayor.
 * [Baserock](http://wiki.baserock.org/) : Es un proyecto de código abierto que proporciona: (a) un sistema de compilación (build system) para distribuciones de Linux , (b) un entorno de desarrollo, y (c) un workflow de desarrollo en un sólo paquete. Las principales características de Baserock son:
-** Git como base para manejar prácticamente todo, desde las instrucciones hasta los artefactos para la compilación.
-** Compilación nativa para evitar la complejidad de los entornos de compilación cruzada.
-** Compilaciones (builds) distribuidas para múltiples sistemas y maquinas virtuales.
+    * Git como base para manejar prácticamente todo, desde las instrucciones hasta los artefactos para la compilación.
+
+    * Compilación nativa para evitar la complejidad de los entornos de compilación cruzada.
+
+    * Compilaciones (builds) distribuidas para múltiples sistemas y maquinas virtuales.
 Actualmente Buildroot soporta compilaciones para las arquitecturas x86, x86_64, y ARMv7
 
 
