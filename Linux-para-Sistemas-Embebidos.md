@@ -56,7 +56,17 @@ En vez de utilizar una distribución Linux para Sistemas Embebido hecha, uno pue
     * Compilaciones (builds) distribuidas para múltiples sistemas y maquinas virtuales.
 Actualmente Buildroot soporta compilaciones para las arquitecturas x86, x86_64, y ARMv7
 
+* **[Buildroot](https://buildroot.org/)** : Es un sistema de compilación (build system) para generar Sistemas Linux Embebidos utilizando [GNU Make](https://www.gnu.org/software/make/) y un conjunto de makefiles para crear un _toolchain_ para la compilación cruzada, un _root file system_, un _kernel image_ y un _bootloader image_. Buildroot esta orientado a sistemas embebido con pocos recursos y soporta varias arquitecturas de CPU. Sus opciones de configuración se limitan a:
+    * uClibc: es una biblioteca para la compilación cruzada. En comparación a GNU C Library (glibc), uClib es mucho mas compacta y optimizada para sistemas embebidos de pocos recursos. UClibc soporta casi todas las arquitecturas de CP, asi como tambien bibliotecas compartidas (shared libraries)y threading.
+    * BusyBox:  es un conjunto básico de aplicaciones (utilities) para el uso desde la consola. 
 
+* **[OpenEmbedded](http://www.openembedded.org)** : Es un framework de compilación compuesto por herramientas (_tools_), datos de configuración (_configuration data_), y recetas (_recipes_) para crear una distribución de Linux para Sistemas Embebidos. En el corazón de OpenEmbedded está el ejecutor de tareas _BitBake_ que administra el proceso de compilación.
+Históricamente, OpenEmbedded se creó uniendo el trabajo del proyecto _OpenZaurus_ con las contribuciones desde otros proyectos como _Familiar Linux_ y _OpenSIMpad_.
+OPenEmbedded ha sido usado para desarrollar una gran variedad de proyectos de sistemas embebidos, el más notable es el proyecto [OpenMoko](http://wiki.openmoko.org) dedicado a proporcionar stack completa de software libre para teléfonos móviles.
+OpenEmbedded, el Proyecto Yocto, y la Distribución Angström tienen todos las misma raíces y se complementan mutuamente de diferentes formas.
+
+* **[El Proyecto Yocto](https://www.yoctoproject.org)**
+ 
 # Distribuciones de Linux a la medida - ¿ Por qué es dificil?
 
 # Aspectos Básicos de Licenciamiento Open Source
