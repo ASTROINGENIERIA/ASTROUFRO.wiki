@@ -29,7 +29,33 @@ Hoy en día, se observa un crecimiento explosivo por el uso de Linux en sistemas
 # Linux en Sistemas Embebidos (Landscape)
 Existen en general diversos tipos de sistemas embebidos. La gran variedad de dispositivos de hardware, involucra la tarea de adaptación del software, en especial el software del sistema operativo, el cual debe contemplar los mecanismos de abstracción a través de sus bibliotecas e interfaces de aplicaciones (API).
 No existe un sólo sistema que se ajuste a los requerimientos 
-# Distribuciones de Linux a la medida
+
+## Distribuciones 
+Algunas de las distribuciones de Linux para Sistemas Embebidos son:
+
+* Android
+
+* **[Angström Distribution](http://www.angstrom-distribution.org/)** : La distribución Angström en el último tiempo se ha vuelto un recurso muy importante para proyectos debido a la creciente lista de tarjetas de desarrollo que soporta. Angström es una comunidad que comenzó como un grupo de desarrolladores que trabajaban en los proyectos OpenEmbedded, OpenZaurus, y OpenSimpad. Angström ha estado usando las herramientas de OpenEmbedded desde el principio, pero ahora se esta adaptando la estructura y arquitectura del proyecto Yocto.
+
+* **[OpenWrt](https://openwrt.org/)** : Es un sistema operativo orientado a dispositivos embebidos para el ruteo del tráfico de redes y un sistema de archivos root creado con Buildroot. OpenWrt soporta una amplia gama de dispositivos de hardware y tarjetas de desarrollo. OpenWrt esta pensado para sistemas the funcionan sin una intervención humana regular, y donde su configuración se puede realizar a través de sofisticadas interfaces web. 
+
+Algunas versiones embebidas de distribuciones completas de Linux son: 
+* Debian - http://www.emdebian.org
+* Fedora - https://fedoraproject.org/wiki/Embedded
+* Gentoo - https://wiki.gentoo.org/wiki/Project:Embedded
+* SUSE - https://tr.opensuse.org/MicroSUSE
+* Ubuntu - https://wiki.ubuntu.com/EmbeddedUbuntu 
+
+## Herramientas de Desarrollo 
+En vez de utilizar una distribución Linux para Sistemas Embebido hecha, uno puede construir su propio Linux OS stack con herramientas de desarrollo para sistemas embebidos. Esto le da al desarrollador un mejor control y flexibilidad, pero también requiere un esfuerzo mayor.
+* [Baserock](http://wiki.baserock.org/) : Es un proyecto de código abierto que proporciona: (a) un sistema de compilación (build system) para distribuciones de Linux , (b) un entorno de desarrollo, y (c) un workflow de desarrollo en un sólo paquete. Las principales características de Baserock son:
+** Git como base para manejar prácticamente todo, desde las instrucciones hasta los artefactos para la compilación.
+** Compilación nativa para evitar la complejidad de los entornos de compilación cruzada.
+** Compilaciones (builds) distribuidas para múltiples sistemas y maquinas virtuales.
+Actualmente Buildroot soporta compilaciones para las arquitecturas x86, x86_64, y ARMv7
+
+
+# Distribuciones de Linux a la medida - ¿ Por qué es dificil?
 
 # Aspectos Básicos de Licenciamiento Open Source
 
