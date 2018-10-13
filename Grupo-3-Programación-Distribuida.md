@@ -19,7 +19,7 @@
 ```
     ~$ sudo dpkg-reconfigure dash 
 ```
-        Elegir la opción NO to dash
+        Elegir la opción NO
 
 
 ## **Procedimiento**
