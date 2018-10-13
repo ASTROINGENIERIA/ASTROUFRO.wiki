@@ -8,6 +8,7 @@
 ## **Requisitos:**
 * Máquina con Ubuntu MATE 18.04, instalación LITE
 * Al menos 55GB de almacenamiento disponible
+* Tarjeta sd de al menos 8GB, preferentemente clase 10
 * Instalar las siguientes librerías: 
 ```sh
     ~$ sudo apt-get install build-essential chrpath diffstat gawk libncurses5-dev libmcpp-dev texinfo
