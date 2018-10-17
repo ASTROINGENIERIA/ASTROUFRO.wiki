@@ -29,5 +29,9 @@ Se realizo la instalación de un sistema básico para una raspberrypi3 con la ra
 ~/poky-sumo$ git clone -b sumo https://github.com/meta-qt5/meta-qt5
 ~/poky-sumo$ git clone -b sumo git://git.yoctoproject.org/meta-security
 ~/poky-sumo$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi
+~/poky-sumo$ git clone -b sumo 
 ```
-- Creamos un repositorio
+- Creamos un repositorio para almacenar y compilar la imagen
+`~$ mkdir ~/rpi`
+`~$ cd ~/rpi`
+`~/rpi$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
