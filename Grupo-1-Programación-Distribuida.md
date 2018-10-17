@@ -45,4 +45,54 @@ E inicializamos el script **oe-init-build-env** para inicializar los directorios
 ~/rpi$ cd ~
 ~$ source poky-sumo/oe-init-build-env ~/rpi/build
 ```
+- Customizamos los ficheros de configuracion
+Copiamos desde meta-rpi/conf a build/conf
+```
+~$ cd rpi
+~/rpi$ cp meta-rpi/conf/local.conf.sample build/conf/local.conf
+~/rpi$ cp meta-rpi/conf/bblayers.conf.sample build/conf/bblayers.conf
+```
+- Editamos los ficheros de configuracion
+**BBlayers.conf**
+Añadimos los metas correspondientes a los archivos de configuración, bibliotecas de python, perl, conexión de red, entre otros mas.
+```
+# POKY_BBLAYERS_CONF_VERSION is increased each time build/conf/bblayers.conf
+# changes incompatibly
+POKY_BBLAYERS_CONF_VERSION = "2"
 
+BBPATH = "${TOPDIR}"
+BBFILES ?= ""
+
+BBLAYERS ?= " \
+    ${HOME}/poky-sumo/meta \
+    ${HOME}/poky-sumo/meta-poky \
+    ${HOME}/poky-sumo/meta-openembedded/meta-oe \
+    ${HOME}/poky-sumo/meta-openembedded/meta-multimedia \
+    ${HOME}/poky-sumo/meta-openembedded/meta-networking \
+    ${HOME}/poky-sumo/meta-openembedded/meta-perl \
+    ${HOME}/poky-sumo/meta-openembedded/meta-python \
+    ${HOME}/poky-sumo/meta-qt5 \
+    ${HOME}/poky-sumo/meta-raspberrypi \
+    ${HOME}/poky-sumo/meta-security \
+    ${HOME}/rpi/meta-rpi \
+    ${HOME}/meta-yocto/meta-zeroc-rocko \
+"
+```
+**local.conf**
+En la opción del tipo de sistema embebido que ocuparemos, seleccionamos raspberrypi3
+```
+# Choose the board you are building for
+#MACHINE="raspberrypi"
+#MACHINE="raspberrypi0"
+#MACHINE="raspberrypi0-wifi"
+#MACHINE="raspberrypi2"
+MACHINE = "raspberrypi3"
+#MACHINE="raspberrypi-cm"
+#MACHINE="raspberrypi-cm3"
+```
+Añadimos al final del fichero, los layers de zeroc-ice. 
+```
+IMAGE_INSTALL_append = " zeroc-ice zeroc-ice-python"
+Preferred_Version_zeroc-ice="3.7.1"
+
+```
