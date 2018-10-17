@@ -139,7 +139,7 @@ En el cual podremos seleccionar el tipo de imagen que queremos compilar, nosotro
 ```
 El cual es una imagen sin ambiente de escritorio, pero mas completa a la `core-image-minimal`.
 
--Se en el caso de que sucedan errores al momento de compilar la imagen, tanto por errores de bibliotecas o descargs fallidas, ejecutamos los comandos:
+-Si en el caso de que sucedan errores al momento de compilar la imagen, tanto por errores de bibliotecas o descargs fallidas, ejecutamos los comandos:
 ```
 ~/rpi/build$ bitbake -c cleansstate zip
 ~/rpi/build$ bitbake zip
@@ -147,4 +147,97 @@ El cual es una imagen sin ambiente de escritorio, pero mas completa a la `core-i
 y repetimos la compilacion de la imagen:
 ```
 ~/rpi/build$ bitbake console-image
+```
+Si los pasos anteriores se realizaron correctamente y no se modifico la configuración de TMPDIR, la imagen habrá sido almacenada en:
+```
+~/rpi/buil/temp
+```
+### Reconociendo y preparando la tarjeta SD.
+Ejecutamos el siguiente comando desde la terminal, para identificar la SD ademas de las particiones que posee:
+```
+lsblk
+```
+y nos mostrara los discos y particiones de cada uno, hay que tener presente, que si la tarjeta a sido introducida por el lector para tarjetas integrado del computador nos mostrara algo parecido a :
+```
+NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+sda           8:0    0 931.5G  0 disk 
+├─sda1        8:1    0   450M  0 part 
+├─sda2        8:2    0   100M  0 part /boot/efi
+├─sda3        8:3    0    16M  0 part 
+├─sda4        8:4    0 688.5G  0 part 
+├─sda5        8:5    0   931M  0 part 
+├─sda6        8:6    0 233.6G  0 part /
+└─sda7        8:7    0   7.9G  0 part [SWAP]
+mmcblk0     179:0    0  29.1G  0 disk 
+├─mmcblk0p1 179:1    0  43.2M  0 part 
+└─mmcblk0p2 179:2    0  14.4G  0 part 
+```
+siendo mmcblk0 nuestra tarjeta SD, y si se lee con un adaptador MicroSD-USB nos mostrara algo semejante a:
+```
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+sda      8:0    0 931.5G  0 disk 
+├─sda1   8:1    0   450M  0 part 
+├─sda2   8:2    0   100M  0 part /boot/efi
+├─sda3   8:3    0    16M  0 part 
+├─sda4   8:4    0 688.5G  0 part 
+├─sda5   8:5    0   931M  0 part 
+├─sda6   8:6    0 233.6G  0 part /
+└─sda7   8:7    0   7.9G  0 part [SWAP]
+sdb      8:16   1  29.1G  0 disk 
+├─sdb1   8:17   1  43.2M  0 part
+└─sdb2   8:18   1  14.4G  0 part
+```
+Teniendo en cuenta que ahora nuestra tarjeta SD se monta como sdb, se recomienda montar la SD de la ultima forma indicada(MicroSD-USB) ya que sera mas fácil copiar los archivos y montar las particiones.
+
+Nos dirigiremos al directorio `~/rpi/meta-rpi/scripts` para ejecutar los scripts necesarios para quemar la imagen.
+
+Ejecutaremos el script `mk2part.sh {SD}` para formatear la tarjeta SD y crear 2 particiones, que son las necesarias para que sea reconocida por una tarjeta SD.
+```
+~$ cd ~/rpi/meta-rpi/scripts
+~/rpi/meta-rpi/scripts$ sudo ./mk2parts.sh sdb
+```
+###Creando un punto de montaje
+
+Creamos un punto de montaje donde podremos montar la tarjeta
+
+Por default tenemos:
+```
+~$ sudo mkdir /media/card
+```
+
+###copy_boot.sh
+
+Este script copia los firmware de la GPU, krnel de linux config.txt y cmdline.txt a la partición boot de la tarjeta, creada con el script `mk2part`.
+
+Antes de ejecutarlo debemos exportar las variables `OETMP` y `MACHINE` que nos almacenaran la ubicación de la imagen y el sistema embebido para el que lo compilaremos.
+```
+~/rpi/meta-rpi/scripts$ export OETMP=~/rpi/build/tmp
+~/rpi/meta-rpi/scripts$ export MACHINE=raspberrypi3
+```
+
+Luego podremos ejecutar el script `copy_boot` de la siguiente forma:
+```
+~/rpi/meta-rpi/scripts$ ./copy_boot.sh sdb
+```
+
+###copy_rootfs.sh
+
+Este script copia los archivos a la raíz de la segunda partición de la SD card, ademas acepta un argumento para el tipo de imagen dentro de la liena de comando, como **console** o **qt5**, pero por defecto trae la opción de **console**
+
+El comando es:
+```
+~/rpi/meta-rpi/scripts$ ./copy_rootfs.sh sdb console
+```
+La duracion del script `copy_rootfs.sh` puede tomar un largo rato, dependiendo de la calidad de la SD, Con una Clase 10 tomara aproximadamente 30 segundos.
+
+En caso de que no se pueda copiar los datos, por que la partición se encuentre montada, se debe desmontar las particiones y luego volver a ejecutar los scripts:
+
+```
+~$ sudo umount /dev/sdb1
+~$ sudo umount /dev/sdb2
+~$ export OETMP=/oe4/rpi/tmp-sumo
+~$ export MACHINE=raspberrypi2
+~$ cd rpi/meta-rpi/scripts
+~/rpi/meta-rpi/scripts$ ./copy_boot.sh sdb
+~/rpi/meta-rpi/scripts$ ./copy_rootfs.sh sdb console
 ```
