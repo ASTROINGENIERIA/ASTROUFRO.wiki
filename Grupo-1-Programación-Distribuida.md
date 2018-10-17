@@ -32,6 +32,17 @@ Se realizo la instalación de un sistema básico para una raspberrypi3 con la ra
 ~/poky-sumo$ git clone -b sumo 
 ```
 - Creamos un repositorio para almacenar y compilar la imagen
-`~$ mkdir ~/rpi`
-`~$ cd ~/rpi`
-`~/rpi$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
+```
+~$ mkdir ~/rpi
+~$ cd ~/rpi
+```
+Y ejecutamos una clonacion para descargar los metas ya preestablecidos para raspberrypi3.
+```
+~/rpi$ git clone -b sumo git://github.com/jumpnow/meta-rpi
+```
+E inicializamos el script **oe-init-build-env** para inicializar los directorios de compilación.
+```
+~/rpi$ cd ~
+~$ source poky-sumo/oe-init-build-env ~/rpi/build
+```
+
