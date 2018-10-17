@@ -4,15 +4,15 @@
 # Imagen Yocto para el Raspberry Pi
 Se realizo la instalación de un sistema básico para una raspberrypi3 con la rama de poky-sumo(ultima versión disponible) a través del sistema operativo Debían.
 
-### Requerimientos de la maquina host
+## Requerimientos de la maquina host
 - Debian 9.0 Stretch.
 - Equipo que soporte en.US-UTF8.
 - Paquetes necesarios: git 1.7.8(mínimo), gawk, tar1.24 ,python 2.7.3(mínimo, pero no 3.x por que no es soportado), sudo.
 - 50 Gb de espacio disponible en el disco.  
 
-### Procedimiento
+## Procedimiento
 
-1. Creación de Directorios
+### Creación de Directorios
 - Ejecutamos el siguiente  comando, el cual descarga los paquetes de Yocto Project con el que trabajaremos para la creación de la imagen  que quemaremos.
 ```
  $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
@@ -45,7 +45,7 @@ E inicializamos el script **oe-init-build-env** para inicializar los directorios
 ~/rpi$ cd ~
 ~$ source poky-sumo/oe-init-build-env ~/rpi/build
 ```
-- Customizamos los ficheros de configuracion
+### Customizamos los ficheros de configuracion
 Copiamos desde meta-rpi/conf a build/conf
 ```
 ~$ cd rpi
@@ -94,5 +94,20 @@ Añadimos al final del fichero, los layers de zeroc-ice.
 ```
 IMAGE_INSTALL_append = " zeroc-ice zeroc-ice-python"
 Preferred_Version_zeroc-ice="3.7.1"
+```
+NO modificaremos las configuracion TMPDIR, DL_DIR, SSTATE_DIR y los dejaremos con las propiedades por  DEFAULT.
 
+Lo que si podemos modificar es 
+```
+INHERIT += "extrausers"
+EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+```
+donde creamos un usuario preferente, "root" con la contraseña "jumpowtek".
+podemos comentar estas dos lineas y escribir **EXTRA_IMAGE_FEATURES = "debug-tweaks"** para dejar a los usuarios sin contraseñas, quedando de la siguiente forma:
+```
+EXTRA_IMAGE_FEATURES = "debug-tweaks"
+#INHERIT += "extrausers"
+#EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+
+### Ejecucion de la compilacion
 ```
