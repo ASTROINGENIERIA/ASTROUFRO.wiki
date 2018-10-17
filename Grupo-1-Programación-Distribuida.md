@@ -29,7 +29,7 @@ Se realizo la instalación de un sistema básico para una raspberrypi3 con la ra
 ~/poky-sumo$ git clone -b sumo https://github.com/meta-qt5/meta-qt5
 ~/poky-sumo$ git clone -b sumo git://git.yoctoproject.org/meta-security
 ~/poky-sumo$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi
-~/poky-sumo$ git clone -b sumo 
+~/poky-sumo$ git clone –b master git://github.com/zeroc-ice/meta-zeroc.git
 ```
 - Creamos un repositorio para almacenar y compilar la imagen
 ```
@@ -76,7 +76,7 @@ BBLAYERS ?= " \
     ${HOME}/poky-sumo/meta-raspberrypi \
     ${HOME}/poky-sumo/meta-security \
     ${HOME}/rpi/meta-rpi \
-    ${HOME}/meta-yocto/meta-zeroc-rocko \
+    ${HOME}/poky-sumo/meta-zeroc \
 "
 ```
 **local.conf**
@@ -196,7 +196,7 @@ Ejecutaremos el script `mk2part.sh {SD}` para formatear la tarjeta SD y crear 2 
 ~$ cd ~/rpi/meta-rpi/scripts
 ~/rpi/meta-rpi/scripts$ sudo ./mk2parts.sh sdb
 ```
-###Creando un punto de montaje
+### Creando un punto de montaje
 
 Creamos un punto de montaje donde podremos montar la tarjeta
 
@@ -205,7 +205,7 @@ Por default tenemos:
 ~$ sudo mkdir /media/card
 ```
 
-###copy_boot.sh
+### copy_boot.sh
 
 Este script copia los firmware de la GPU, krnel de linux config.txt y cmdline.txt a la partición boot de la tarjeta, creada con el script `mk2part`.
 
@@ -220,7 +220,7 @@ Luego podremos ejecutar el script `copy_boot` de la siguiente forma:
 ~/rpi/meta-rpi/scripts$ ./copy_boot.sh sdb
 ```
 
-###copy_rootfs.sh
+### copy_rootfs.sh
 
 Este script copia los archivos a la raíz de la segunda partición de la SD card, ademas acepta un argumento para el tipo de imagen dentro de la liena de comando, como **console** o **qt5**, pero por defecto trae la opción de **console**
 
