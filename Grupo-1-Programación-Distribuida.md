@@ -45,6 +45,7 @@ E inicializamos el script **oe-init-build-env** para inicializar los directorios
 ~/rpi$ cd ~
 ~$ source poky-sumo/oe-init-build-env ~/rpi/build
 ```
+
 ### Customizamos los ficheros de configuracion
 Copiamos desde meta-rpi/conf a build/conf
 ```
@@ -108,6 +109,42 @@ podemos comentar estas dos lineas y escribir **EXTRA_IMAGE_FEATURES = "debug-twe
 EXTRA_IMAGE_FEATURES = "debug-tweaks"
 #INHERIT += "extrausers"
 #EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+```
 
-### Ejecucion de la compilacion
+### Ejecución de la compilación
+Desde el directorio home ejecutamos el comando
+```
+~$ source poky-sumo/oe-init-build-env ~/rpi/build
+```
+el cual nos desplegara el siguiente menu de opciones:
+```
+### Shell environment set up for builds. ###
+
+You can now run 'bitbake '
+
+Common targets are:
+    core-image-minimal
+    core-image-sato
+    meta-toolchain
+    meta-toolchain-sdk
+    adt-installer
+    meta-ide-support
+
+You can also run generated qemu images with a command like 'runqemu qemux86'
+~/rpi/build$
+```
+En el cual podremos seleccionar el tipo de imagen que queremos compilar, nosotros compilaremos con comando distinto a todos los indicados en `Common Targets are:`, ejecutaremos:
+```
+~/rpi/build$ bitbake console-image
+```
+El cual es una imagen sin ambiente de escritorio, pero mas completa a la `core-image-minimal`.
+
+-Se en el caso de que sucedan errores al momento de compilar la imagen, tanto por errores de bibliotecas o descargs fallidas, ejecutamos los comandos:
+```
+~/rpi/build$ bitbake -c cleansstate zip
+~/rpi/build$ bitbake zip
+```
+y repetimos la compilacion de la imagen:
+```
+~/rpi/build$ bitbake console-image
 ```
