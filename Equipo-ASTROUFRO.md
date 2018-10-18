@@ -6,6 +6,7 @@
 * **Christian Rojas**	- Ing.Civil Industrial M.Inf. - c.rojas10@ufromail.cl
 * **Julio Herrera**	- Ing.Civil Industrial M.Inf. - j.herrera10@ufromail.cl
 * **Iván Aburto Díaz** - Ing.Civil Industrial M.Inf. - i.aburto01@ufromail.cl
+* **Patricio Galeas** - Docente - patricio.galeas@ufrontera.cl
 ## Electrónica
 * **Jose Martinez** - Ingeniería Civil electrónica -  j.martinez09@ufromail.cl
 
