@@ -125,7 +125,7 @@ meta-multimedia      = "master:463fd3dff33457ba8fc519a2716f3270e054d533" \
 
 `$ lsblk`
 
-En este caso la taejeta SD tiene el nombre de _mmcblk0_ , para grabar la imagen usaremos el siguiente comando
+En este caso la tarjeta SD tiene el nombre de _mmcblk0_ , para grabar la imagen usaremos el siguiente comando
 
 `~/poky/build$ sudo dd if=tmp/deploy/images/raspberrypi3/rpi-basic-image-raspberrypi.rpi-sdimg of=/dev/mmcblk0 bs=1M `
 
