@@ -21,7 +21,7 @@ ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
 `$git clone git://git.yoctoproject.org/poky`
 
 ### Instalacion metadata Raspberry pi & Zeroc ice
-`cd poky`
+`$cd poky`
 
 `$git clone git://git.yoctoproject.org/meta-raspberrypi`
 
@@ -30,7 +30,7 @@ ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
 
  Para ver en que maquinas es funcional, se puede utilizar el siguiente comando
 
-`$ls ls meta-*/conf/machine/*.conf`
+`$ls meta-*/conf/machine/*.conf`
 
 Las que nos interesan son las siguientes 
 
