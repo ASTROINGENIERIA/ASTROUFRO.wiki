@@ -1,107 +1,61 @@
 ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
-# Pre requisitos
+
+## Crear una distribución linux para Raspberry Pi 3
 ### Estacion de trabajo: 
  * Ubuntu 14.04 (LTS) x64
  * 90GB espacio libre en disco duro (particion /home)
  * 8GB ram
- * Conexión a internet
- * Se trabajará desde la terminal del sistema operativo
- * Una memoria Micro SD de 8GB o mas con su respectivo adaptador
-### Controlador de versiones GIT
- Comprobar su instalación:
- * $git --version
 
- De lo contrario, ejecutar:
+### Instalar controlador de versiones GIT
  * $sudo apt-get update
  * $sudo apt-get install git
-### Editor de texto NANO
- Comprobar su instalación:
- * $nano --version
+
+### Instalar packetes requeridos para el correcto funcionamiento
+
+`$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath`
+
+### Instalación de Poky
+> Poky es la distribución de referencia del Proyecto Yocto. Contiene algunos de los componentes básicos (llamados sistema de compilación) de OpenEmbedded y un conjunto de metadatos para crear distribuciones integradas para una serie de objetivos. Es independiente de la plataforma y realiza una compilación cruzada utilizando la herramienta BitBake (un programador de tareas), el núcleo integrado y un conjunto predeterminado de metadatos.
+
+`$ git clone git://git.yoctoproject.org/poky`
+
+### Instalacion metadata Raspberry pi & Zeroc ice
+`cd poky`
+
+`git clone git://git.yoctoproject.org/meta-raspberrypi`
+
+`git clone -b rocko git://git.yoctoproject.org/poky.git`
+
+
+ Para ver en que maquinas es funcional, se puede utilizar el siguiente comando
+
+`ls ls meta-*/conf/machine/*.conf`
+
+Las que nos interesan son las siguientes 
+
+* raspberrypi0.conf \
+* raspberrypi0-wifi.conf \
+* raspberrypi2.conf \
+* raspberrypi3-64.conf \
+* raspberrypi3.conf \
+* raspberrypi-cm3.conf \
+* raspberrypi-cm.conf \
+* raspberrypi.conf 
+
+
+### Iniciar entorno
+
+`source oe-init-build-env`
+
+> Este es un script para la configuración / inicialización del entorno de compilación. No está destinado a ser ejecutado, sino que debe ser de origen. Su trabajo, entre otros, es inicializar un cierto número de variables de entorno y ubicarse en el directorio de compilación especificado en el argumento. 
+
+En la carpeta _conf_ se crearon dos archivos:
+* local.conf: contiene parametros para configurar Bitbake.
+
+* bblayers.conf: lista de capas que bitbake implementará.
+
  
- De lo contrario, ejecutar:
- * $sudo apt-get install nano
-### Packages necesarios 
- * $sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath
-# Crear la imagen
-### Clonamos el respositorio Poky (rama master):
- * $git clone git://git.yoctoproject.org/poky
-### Dentro de Poky, clonamos el respositorio "meta-zeroc" y "meta-raspberripy":
- * $cd poky/
- * $git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
- * $git clone git://git.yoctoproject.org/meta-raspberrypi
-### Permanecemos en "poky/" y nos dirigimos al directorio "conf" y editamos el archivo "local.conf":
- * $source oe-init-build-env
- * $nano conf/local.conf
 
- Agregamos lo siguiente:
 
-BB_NUMBER_THREADS ?= "${@oe.utils.cpu_count()}" 
 
-PARALLEL_MAKE ?= "-j ${@oe.utils.cpu_count()}" 
 
- Con esto, le decimos al compilador que utilice los nucleos disponibles en nuestro ordenador, lo cual aumenta el rendimiento durante el proceso.
-
- Ahora buscamos el valor "MACHINE ?= raspberrypi", y lo cambiamos a "MACHINE ?= raspberrypi3".
-
- Guardamos los cambio con "Ctrl+o", damos a "enter" y salimos con "Ctrl+x".
-### Ahora editaremos el archivo "bblayers.conf"
- * $nano conf/bblayers.conf
- Visualizamos los siguiente:
-BBLAYERS ?= " \
-/home/NombreUsuario/poky/meta \
-/home/NombreUsuario/poky/meta-yocto \
-/home/NombreUsuario/poky/meta-yocto-bsp \
-"
- 
- Antes del cierre de comillas, agregamos lo siguiente:
-
-/home/NombreUsuario/poky/meta-zeroc \
-/home/NombreUsuario/poky/meta-raspberrypi \
-
- Entonces, nos debería quedar asi:
-
-BBLAYERS ?= " \
-/home/NombreUsuario/poky/meta \
-/home/NombreUsuario/poky/meta-yocto \
-/home/NombreUsuario/poky/meta-yocto-bsp \
-/home/NombreUsuario/poky/meta-zeroc \
-/home/NombreUsuario/poky/meta-raspberrypi \
-"
-
- Agregamos lo siguiente:
-
-BBLAYERS_NON_REMOVABLE ?= " \
-/home/packt/RASPBERRYPI/poky/meta \
-/home/packt/RASPBERRYPI/poky/meta-yocto \
-"
-
-Luego, deberia verse así:
-
-\# POKY_BBLAYERS_CONF_VERSION is increased each time build/conf/bblayers.conf
-
-\# changes incompatibly
-POKY_BBLAYERS_CONF_VERSION = "2"
-
-BBPATH = "${TOPDIR}"
-BBFILES ?= ""
-
-BBLAYERS ?= " \
-/home/NombreUsuario/poky/meta \
-/home/NombreUsuario/poky/meta-yocto \
-/home/NombreUsuario/poky/meta-yocto-bsp \
-/home/NombreUsuario/poky/meta-zeroc \
-/home/NombreUsuario/poky/meta-raspberrypi \
-"
-
-BBLAYERS_NON_REMOVABLE ?= " \
-/home/NombreUsuario/poky/meta \
-/home/NombreUsuario/poky/meta-yocto \
-"
-
-Guardamos y cerramos con el mismo procedimiento ejecutado ateriormente.
-
-Ahora, prodecemos a iniciar el compilador BITBAKE
- * $bitbake rpi-basic-image
-
-## Finalmente, pasamos la imagen al Micro SD:
- * $sudo dd if=/tmp/deploy/images/raspberrypi3/rpi-basic-image.rpi-sdimg of=/dev/mmcblk0
