@@ -7,8 +7,8 @@ ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
  * 8GB ram
 
 ### Instalar controlador de versiones GIT
- * $sudo apt-get update
- * $sudo apt-get install git
+`$sudo apt-get update`
+`$sudo apt-get install git`
 
 ### Instalar packetes requeridos para el correcto funcionamiento
 
