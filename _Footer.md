@@ -9,6 +9,7 @@ ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
 ### Controlador de versiones GIT
  Comprobar su instalación:
  * $git --version
+
  De lo contrario ejecutar:
  * $sudo apt-get update
  * $sudo apt-get install git
