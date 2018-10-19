@@ -122,6 +122,8 @@ meta-multimedia      = "master:463fd3dff33457ba8fc519a2716f3270e054d533" \
 En este caso la taejeta SD tiene el nombre de _mmcblk0_ , para grabar la imagen usaremos el siguiente comando
 
 `~/poky/build$ sudo dd if=tmp/deploy/images/raspberrypi3/rpi-basic-image-raspberrypi.rpi-sdimg of=/dev/mmcblk0 bs=1M `
+
+Ahora se inserta la tarjeta con la imagen quemada en la raspberry pi
  
 
 
