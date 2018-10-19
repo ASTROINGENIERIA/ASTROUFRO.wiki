@@ -57,7 +57,7 @@ En la carpeta _conf_ se crearon dos archivos:
 
 ### Configuración de local.conf & bblayers.conf
 
-**Configuramos primero local.conf**
+**Configuramos local.conf**
 
 `~/poky/build$ vim conf/local.conf`
 
@@ -86,9 +86,48 @@ PREFERRED_VERSION_zeroc-ice = "3.7.1"
 
 ### Construyendo imagen Poky
 
-Para ver las imagenes que se pueden crear se puede ejecutar los siguientes comandos \
+**Para ver las imagenes que se pueden crear, se puede ejecutar los siguientes comandos** \
 `$ cd` \
 `$ cd poky` \
 `$ ls meta*/recipes*/images/*.bb`
+
+**Para nuetro interes usaremos 'rpi-basic-image'** \
+`~/poky/build$ bitbake rpi-basic-image` \
+\
+**Mostraria las siguientes configuraciones**
+
+Build Configuration: \
+BB_VERSION           = "1.39.1" \
+BUILD_SYS            = "x86_64-linux" \
+NATIVELSBSTRING      = "universal" \
+TARGET_SYS           = "arm-poky-linux-gnueabi" \
+MACHINE              = "raspberrypi3" \
+DISTRO               = "poky" \
+DISTRO_VERSION       = "2.5+snapshot-20181019" \
+TUNE_FEATURES        = "arm armv7ve vfp thumb neon vfpv4 callconvention-hard cortexa7" \
+TARGET_FPU           = "hard" \
+meta                  \
+meta-poky             \
+meta-yocto-bsp       = "master:289f792d2299a252e614d374617f0199be525806" \
+meta-zeroc           = "rocko:2c9d787cb5b4d7b417c1c6cf24bcca3f9af25a2d" \
+meta-raspberrypi     = "master:30200f75d60a6bd041410ac2cc885c1fadfac132" \
+meta-oe               \
+meta-multimedia      = "master:463fd3dff33457ba8fc519a2716f3270e054d533" \
+
+### Quemando imagen en micro SD
+**Para ver el correcto nombre del dispositivo se puede ejecutar el siguiente comando** 
+
+`$ lsblk`
+
+En este caso la taejeta SD tiene el nombre de _mmcblk0_ , para grabar la imagen usaremos el siguiente comando
+
+`~/poky/build$ sudo dd if=tmp/deploy/images/raspberrypi3/rpi-basic-image-raspberrypi.rpi-sdimg of=/dev/mmcblk0 bs=1M `
+ 
+
+
+
+
+
+
 
 
