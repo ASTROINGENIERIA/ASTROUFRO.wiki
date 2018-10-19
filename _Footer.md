@@ -8,6 +8,7 @@ ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
 
 ### Instalar controlador de versiones GIT
 `$sudo apt-get update`
+
 `$sudo apt-get install git`
 
 ### Instalar packetes requeridos para el correcto funcionamiento
