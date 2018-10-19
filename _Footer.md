@@ -103,5 +103,5 @@ Guardamos y cerramos con el mismo procedimiento ejecutado ateriormente.
 Ahora, prodecemos a iniciar el compilador BITBAKE
  * $bitbake rpi-basic-image
 
-Finalmente, pasamos la imagen al Micro SD:
+## Finalmente, pasamos la imagen al Micro SD:
  * $sudo dd if=/tmp/deploy/images/raspberrypi3/rpi-basic-image.rpi-sdimg of=/dev/mmcblk0
