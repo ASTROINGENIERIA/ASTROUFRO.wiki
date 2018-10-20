@@ -81,7 +81,8 @@ El construir y mantener un sistema operativo no es una tarea fácil. Diferentes 
 
 * **Application Software Management** : El software de aplicacionesy la bibliotecas conforman la mayor parte del software instalado en un sistema típico, y es el que proporciona la funcionalidad al usuario final. Normalmente, varios cientos o miles de paquetes de software son necesarios para generar un sistema 100% funcional.
 
-Linux y la gran cantidad de paquetes de software libre disponibles son como los ladrillos de un kit de construcción, y cuyo armado puede llegar a ser una tareas abrumadora 
+Linux y la gran cantidad de paquetes de software disponibles son como ladrillos de un gran kit de construcción, y cuyo armado puede ser una tareas abrumadora.
+hosjlad
 
 
 # Aspectos Básicos de Licenciamiento Open Source
