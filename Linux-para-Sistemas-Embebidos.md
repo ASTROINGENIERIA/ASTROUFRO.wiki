@@ -68,7 +68,7 @@ OpenEmbedded, el Proyecto Yocto, y la Distribución Angström tienen todos las m
 El espectro de soluciones Linux para sistemas embebido es muy amplio. Aquí sólo hemos mencionado a los proyectos de software libre más activos. Existen también una serie de productos comerciales que complementan la oferta. Un número creciente de estas empresas utilizan a Yocto como plataforma base (upstream), y utilizan las herramientas de Yocto para crear sus lineas de productos.
 
 
-# Distribuciones de Linux a la medida - ¿ Por qué es dificil?
+# ¿ Por qué es dificil hacer un Linux a la medida?
 El construir y mantener un sistema operativo no es una tarea fácil. Diferentes apectos de un sistema operativo tienen que ser considerados para obtener un sistema computacional funcional. Entre las componentes principales tenemos:
 
 * **Bootloader** : Es la primera pieza de software responsable de (a) inicializar el hardware, (b) cargar el Kernel del sistema operativo en la RAM, (c) e iniciar el Kernel. E Bootloader normalmente tiene varias fases (multistaged), y su primera fase reside en la memoria no-volátil. La primera fase carga después a la segunda fase desde el módulo de almacenamiento que este acoplado (attached), como por ejemplo una memoria flash, un disco duro, etc.
@@ -80,6 +80,8 @@ El construir y mantener un sistema operativo no es una tarea fácil. Diferentes 
 * **Life Cycle Management** : Desde el encendido hasta el apagado, un sistema computacional presenta diferentes estados, durante los cuales provee de distintos conjuntos de servicios a las distintas aplicaciones de softaware. El Life Cycle Management determina el estado en el que esta  corriendo un servicio y en que orden estos servicios deben ser iniciados para mantener la consistencia del sistema. Una parte importante de esta componente es la administración de la energía (power managemente), la cual se encarga de colocar el sistema en ahorro de energía cuando no se requiere toda la funcionalidad de este.
 
 * **Application Software Management** : El software de aplicacionesy la bibliotecas conforman la mayor parte del software instalado en un sistema típico, y es el que proporciona la funcionalidad al usuario final. Normalmente, varios cientos o miles de paquetes de software son necesarios para generar un sistema 100% funcional.
+
+Linux y la gran cantidad de paquetes de software libre disponibles son como los ladrillos de un kit de construcción, y cuyo armado puede llegar a ser una tareas abrumadora 
 
 
 # Aspectos Básicos de Licenciamiento Open Source
