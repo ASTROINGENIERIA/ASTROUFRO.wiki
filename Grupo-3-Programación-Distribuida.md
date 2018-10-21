@@ -131,3 +131,13 @@ copy-root.sh
 ```sh
 ~/rpi/meta-rpi/scripts ./copy_rootfs.sh sdb console raspi2
 ```
+
+# Node.js como cliente de servidor ice
+
+## **Requisitos:**
+* Es necesario el mismo .ice del servidor (Ejemplo: example.ice)
+* Instalar slice2js (npm install --save-dev slice2js)
+* Dependencia a utilizar ICE (npm install ice)
+
+Lo primero que hay que hacer es compilar el .ice para JavaScript
+```slice2js Printer.ice ```
