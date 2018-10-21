@@ -145,7 +145,7 @@ Si slice2js esta instalado globalmente
 slice2js Example.ice 
 ```
 O en su defecto, crear un .js con lo siguiente (dando por hecho que el .ice esta en la misma carpeta)
-````
+```
 var slice2js = require('slice2js');
 slice2js.compile(["Example.ice"]);
 ```
