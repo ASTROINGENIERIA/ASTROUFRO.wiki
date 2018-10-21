@@ -135,9 +135,56 @@ copy-root.sh
 # Node.js como cliente de servidor ice
 
 ## **Requisitos:**
-* Es necesario el mismo .ice del servidor (Ejemplo: example.ice)
+* Es necesario el mismo .ice del servidor (Ejemplo: Example.ice)
 * Instalar slice2js (npm install --save-dev slice2js)
 * Dependencia a utilizar ICE (npm install ice)
 
 Lo primero que hay que hacer es compilar el .ice para JavaScript
-```slice2js Printer.ice ```
+Si slice2js esta instalado globalmente
+```
+slice2js Example.ice 
+```
+O en su defecto, crear un .js con lo siguiente (dando por hecho que el .ice esta en la misma carpeta)
+````
+var slice2js = require('slice2js');
+slice2js.compile(["Example.ice"]);
+```
+Luego, la base del programa es el siguiente:
+
+```
+const Ice = require("ice").Ice;
+const Demo = require("./generated/Example").Demo; //Donde ./generated es la carpeta donde esta el compilado del .ice y que se llama Example.js y donde Demo es el nombre del modulo
+
+(async function()
+{
+    let communicator;
+    try
+    {
+        communicator = Ice.initialize();
+        const base = communicator.stringToProxy("SimplePrinter:tcp -h IP -p 10000"); //SimplePrinter se llama en el servidor la implementación, IP es la ip del servidor y 10000 es el puerto por defecto
+        const printer = await Demo.PrinterPrx.checkedCast(base); //PrinterPrx es el nombre de una clase generada en (Example.js)
+        if(printer)
+        {
+            await printer.printString("Hello World!"); // printString es el metodo a realizar
+        } 
+        else
+        {
+            console.log("Invalid proxy");
+        }
+    }
+    catch(ex)
+    {
+        console.log(ex.toString());
+        process.exitCode = 1;
+    }
+    finally
+    {
+        if(communicator)
+        {
+            await communicator.destroy();
+        }
+    }
+}());
+```
+
+Con este código funcionando, ya se puede utilizar la lógica para crear un servicio el cual se conecte a un servidor dinámicamente (dependiendo el ip que se utilice) y hacer peticiones http el cual este cliente gestione con el servidor.
