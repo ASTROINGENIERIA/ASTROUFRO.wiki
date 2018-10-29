@@ -48,4 +48,4 @@ Ahora comienza la configuración de la imagen a montar, con la ejecución del sc
 
 `~/rpi-yocto/poky$ source oe-init-build-env`
 
-El que automáticamente genera y abre la carpeta build, dentro de la cual 
+El que automáticamente genera y abre la carpeta build, dentro de la cual... (En progreso)
