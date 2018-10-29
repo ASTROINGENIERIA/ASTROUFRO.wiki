@@ -12,32 +12,32 @@ Existe un conjunto de paquetes y librerías que requieren ser instaladas para la
 `$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath xterm libmcpp-dev`
  
 # Instalación
-## Configuración del entorno
+## Preparación / configuración del entorno
 Creamos una carpeta dedicada para los proyecto yocto y la imagen de Raspberry Pi:
 
-`$ mkdir rpi-yocto`
+`$ mkdir rpi`
 
-`$ cd rpi-yocto`
+`$ cd rpi`
 
 Dentro de la misma carpeta copiamos la última versión de yocto, específicamente la distribución denominada “poky”, desde el repositorio git:
 
-`~/rpi-yocto$  git clone -b sumo git://git.yoctoproject.org/poky`
+`~/rpi$  git clone -b sumo git://git.yoctoproject.org/poky`
 
 Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librerías, correspondientes a las capas ‘meta-layers’ en las que se basa la imagen yocto:
 
-`~/rpi-yocto$ cd poky`
+`~/rpi$ cd poky`
 
-`~/rpi-yocto/poky$ git clone -b sumo git://git.openembedded.org/meta-openembedded`
+`~/rpi/poky$ git clone -b sumo git://git.openembedded.org/meta-openembedded`
 
-`~/rpi-yocto/poky$ git clone -b sumo git://git.yoctoproject.org/meta-security`
+`~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-security`
 
-`~/rpi-yocto/poky$ git clone -b sumo https://github.com/meta-qt5/meta-qt5`
+`~/rpi/poky$ git clone -b sumo https://github.com/meta-qt5/meta-qt5`
 
-`~/rpi-yocto/poky$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi`
+`~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi`
 
-`~/rpi-yocto/poky$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git`
+`~/rpi/poky$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git`
 
-`~/rpi-yocto/poky$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
+`~/rpi/poky$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
 
 Desde acá algunas instancias a destacar son:
 * OpenEmbedded es un framework de compilación cruzada para sistemas linux embebidos, como es este caso con Raspberry Pi
@@ -48,6 +48,6 @@ Desde acá algunas instancias a destacar son:
 
 Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
 
-`~/rpi-yocto/poky$ source oe-init-build-env`
+`~/rpi/poky$ source oe-init-build-env`
 
-El que automáticamente genera y abre la carpeta build, la 
+El que automáticamente genera y abre la carpeta build, la que contiene los archivos de configuración 
