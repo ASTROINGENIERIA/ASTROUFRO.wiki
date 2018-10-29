@@ -1,4 +1,51 @@
 # Integrantes
-* Mauricio Asensio
+* Mauricio Acencio
 
 # Imagen Yocto para el Raspberry Pi
+A continuación presento y explico, a partir de mi experiencia personal, el proceso de configurar, generar y montar una imagen Yocto específica para una Raspberry Pi. En mi caso, una Raspberry Pi 3 B+.
+# Prerrequisitos
+## SO; Distribución:
+El ambiente para configurar yocto es relativamente específico: Debe realizarse en una distribución de linux que soporte oficialmente el proyecto yocto. En esta ocasión, el proceso toma lugar en Ubuntu 16.04 LTS. Se puede encontrar la lista de distribuciones soportadas en https://yoctoproject.org/docs/current/ref-manual/ref-manual.html#detailed-supported-distros.
+## Paquetes requeridos:
+Existe un conjunto de paquetes y librerías que requieren ser instaladas para la configuración y montaje de imágenes yocto, que en el caso de Ubuntu, son instaladas por medio del siguiente comando de terminal:
+
+`$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath xterm libmcpp-dev`
+ 
+# Instalación
+Creamos una carpeta dedicada para los proyecto yocto y la imagen de Raspberry Pi:
+
+`$ mkdir rpi-yocto`
+
+`$ cd rpi-yocto`
+
+Dentro de la misma carpeta copiamos la última versión de yocto, específicamente la distribución denominada “poky”, desde el repositorio git:
+
+`~/rpi-yocto$  git clone -b sumo git://git.yoctoproject.org/poky`
+
+Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librerías, correspondientes a las capas ‘meta-layers’ en las que se basa la imagen yocto:
+
+`~/rpi-yocto$ cd poky`
+
+`~/rpi-yocto/poky$ git clone -b sumo git://git.openembedded.org/meta-openembedded`
+
+`~/rpi-yocto/poky$ git clone -b sumo git://git.yoctoproject.org/meta-security`
+
+`~/rpi-yocto/poky$ git clone -b sumo https://github.com/meta-qt5/meta-qt5`
+
+`~/rpi-yocto/poky$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi`
+
+`~/rpi-yocto/poky$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git`
+
+`~/rpi-yocto/poky$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
+
+Desde acá algunas instancias a destacar son:
+* OpenEmbedded es un framework de compilación cruzada para sistemas linux embebidos, como es este caso con Raspberry Pi
+* Qt5 es un suite que le otorga a la imagen yocto de un ambiente gráfico.
+* La capa meta-raspberrypi, la librería principal para la imagen de Raspberry Pi
+* La capa meta-zeroc, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
+* la capa meta-rpi, que provee imágenes extra y scripts especiales que serán utilizadas más adelante
+Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
+
+`~/rpi-yocto/poky$ source oe-init-build-env`
+
+El que automáticamente genera y abre la carpeta build, dentro de la cual 
