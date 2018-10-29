@@ -12,6 +12,7 @@ Existe un conjunto de paquetes y librerías que requieren ser instaladas para la
 `$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath xterm libmcpp-dev`
  
 # Instalación
+## Configuración del entorno
 Creamos una carpeta dedicada para los proyecto yocto y la imagen de Raspberry Pi:
 
 `$ mkdir rpi-yocto`
@@ -41,11 +42,12 @@ Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librería
 Desde acá algunas instancias a destacar son:
 * OpenEmbedded es un framework de compilación cruzada para sistemas linux embebidos, como es este caso con Raspberry Pi
 * Qt5 es un suite que le otorga a la imagen yocto de un ambiente gráfico.
-* La capa meta-raspberrypi, la librería principal para la imagen de Raspberry Pi
-* La capa meta-zeroc, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
-* la capa meta-rpi, que provee imágenes extra y scripts especiales que serán utilizadas más adelante
+* La capa `meta-raspberrypi`, la librería principal para la imagen de Raspberry Pi
+* La capa `meta-zeroc`, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
+* la capa `meta-rpi`, distinta a `meta-raspberrypi`, que provee imágenes extra y scripts especiales que serán utilizadas más adelante.
+
 Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
 
 `~/rpi-yocto/poky$ source oe-init-build-env`
 
-El que automáticamente genera y abre la carpeta build, dentro de la cual... (En progreso)
+El que automáticamente genera y abre la carpeta build, la 
