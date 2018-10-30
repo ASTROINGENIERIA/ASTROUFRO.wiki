@@ -5,7 +5,7 @@
 A continuación presento y explico, a partir de mi experiencia personal, el proceso de configurar, generar y montar una imagen Yocto específica para una Raspberry Pi. En mi caso, una Raspberry Pi 3 B+.
 # Prerrequisitos
 ## SO; Distribución:
-El ambiente para configurar yocto es relativamente específico: Debe realizarse en una distribución de linux que soporte oficialmente el proyecto yocto. En esta ocasión, el proceso toma lugar en Ubuntu 16.04 LTS. Se puede encontrar la lista de distribuciones soportadas en https://yoctoproject.org/docs/current/ref-manual/ref-manual.html#detailed-supported-distros.
+El ambiente para configurar yocto es relativamente específico: Debe realizarse en una distribución de linux que soporte oficialmente el proyecto yocto. En esta ocasión, el proceso toma lugar en Ubuntu 16.04 LTS. Se puede encontrar la lista de distribuciones soportadas [aquí](https://yoctoproject.org/docs/current/ref-manual/ref-manual.html#detailed-supported-distros).
 ## Paquetes requeridos:
 Existe un conjunto de paquetes y librerías que requieren ser instaladas para la configuración y montaje de imágenes yocto, que en el caso de Ubuntu, son instaladas por medio del siguiente comando de terminal:
 
@@ -23,7 +23,7 @@ Dentro de la misma carpeta copiamos la última versión de yocto, específicamen
 
 `~/rpi$  git clone -b sumo git://git.yoctoproject.org/poky`
 
-Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librerías, correspondientes a las capas ‘meta-layers’ en las que se basa la imagen yocto:
+Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librerías, correspondientes a las capas _meta-layers_ en las que se basa la imagen yocto:
 
 ```
 ~/rpi$ cd poky
@@ -40,7 +40,7 @@ Desde acá algunas instancias a destacar son:
 * Qt5 es un suite que le otorga a la imagen yocto de un ambiente gráfico.
 * La capa `meta-raspberrypi`, la librería principal para la imagen de Raspberry Pi
 * La capa `meta-zeroc`, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
-* la capa `meta-rpi`, distinta a `meta-raspberrypi`, que provee imágenes extra y scripts especiales que serán utilizadas más adelante.
+* La capa `meta-rpi`, distinta a `meta-raspberrypi`, que provee imágenes extra y scripts especiales que serán utilizadas más adelante.
 ## Configuración de librerías
 Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
 
@@ -49,7 +49,27 @@ Ahora comienza la configuración de la imagen a montar, con la ejecución del sc
 El que automáticamente genera y abre la carpeta `build`, la que contiene los archivos de configuración para la lectura de
 las librerías descargadas y la generación de la imagen linux de yocto.
 
-A partir de aquí, se edita la lista de capas de software en el archivo `bblayers.conf` en la carpeta `conf`:
+A partir de aquí, se edita la lista de meta-layers en el archivo `bblayers.conf` en la carpeta `conf`:
 
 `~/rpi/poky$ nano conf/bblayers.conf`
 
+Acá se requiere expandir la lista presente para acomodar las capas provisionadas desde internet, más otras capas ya locales, necesarias para la correcta creación y funcionamiento de la imagen yocto.
+
+Al final, la sección `BBLAYERS` debería lucir así:
+```
+BBLAYERS ?= " \
+  ${HOME}/rpi/poky/meta \
+  ${HOME}/rpi/poky/meta-poky \
+  ${HOME}/rpi/poky/meta-yocto-bsp \
+  ${HOME}/rpi/poky/meta-openembedded/meta-oe \
+  ${HOME}/rpi/poky/meta-openembedded/meta-multimedia \
+  ${HOME}/rpi/poky/meta-openembedded/meta-networking \
+  ${HOME}/rpi/poky/meta-openembedded/meta-perl \
+  ${HOME}/rpi/poky/meta-openembedded/meta-python \
+  ${HOME}/rpi/poky/meta-qt5 \
+  ${HOME}/rpi/poky/meta-security \
+  ${HOME}/rpi/poky/meta-raspberrypi \
+  ${HOME}/rpi/poky/meta-rpi \
+  "
+```
+Se guarda `(Ctrl + o; Enter)` y se cierra `(Ctrl + x)`
