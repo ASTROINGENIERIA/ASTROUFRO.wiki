@@ -46,7 +46,10 @@ Ahora comienza la configuración de la imagen a montar, con la ejecución del sc
 
 `~/rpi/poky$ source oe-init-build-env`
 
-El que automáticamente genera y abre la carpeta build, la que contiene los archivos de configuración para la lectura de
+El que automáticamente genera y abre la carpeta `build`, la que contiene los archivos de configuración para la lectura de
 las librerías descargadas y la generación de la imagen linux de yocto.
 
-A partir de aquí, se edita la lista de capas de software 
+A partir de aquí, se edita la lista de capas de software en el archivo `bblayers.conf` en la carpeta `conf`:
+
+`~/rpi/poky$ nano conf/bblayers.conf`
+
