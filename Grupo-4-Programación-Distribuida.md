@@ -85,4 +85,19 @@ Entonces, que se copia a la carpeta actual sobre escribiendo el mismo, quitando 
 
 Las modificaciones principales son:
 * Revisar que la variable `MACHINE` apunte, en este caso, a `raspberrypi3`.
-* Agregar
+* Agregar los archivos Ice a la instalación de la imagen, agregando:
+```
+IMAGE_INSTALL_append = " zeroc-ice zeroc-ice-python"
+TOOLCHAIN_TARGET_TASK_append = " zeroc-ice-dev zeroc-ice-staticdev"
+TOOLCHAIN_HOST_TASK_append  = " nativesdk-zeroc-ice-dev"
+```
+* Modificar la contraseña del usuario root:
+```
+# for no root passwd uncomment the following and comment the two extra user lines
+#EXTRA_IMAGE_FEATURES = "debug-tweaks"
+
+# for a root passwd, change jumpnowtek below to your password
+INHERIT += "extrausers"
+EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+```
+  Para utilizar una contraseña
