@@ -70,10 +70,19 @@ BBLAYERS ?= " \
   ${HOME}/rpi/poky/meta-security \
   ${HOME}/rpi/poky/meta-raspberrypi \
   ${HOME}/rpi/poky/meta-rpi \
+  ${HOME}/rpi/poky/meta-zeroc \
   "
 ```
 Se guarda `(Ctrl + o; Enter)` y se cierra `(Ctrl + x)` el archivo.
 ### local.conf
-El repositorio `meta-rpi` contiene una versión propia del archivo `local.conf`, que es preferible usar por sobre el original, por lo que se copia a la carpeta actual sobre escribiendo el mismo, quitando `.sample` de la extensión:
+El repositorio `meta-rpi` contiene una versión propia del archivo `local.conf`, que es preferible usar por sobre el original, por su preconfiguración, que requiere modificaciones mínimas.
+
+Entonces, que se copia a la carpeta actual sobre escribiendo el mismo, quitando `.sample` de la extensión:
 
 `~/rpi/poky/build$ cp ../meta-rpi/conf/local.conf.sample conf/local.conf`
+
+`~/rpi/poky/build$ nano conf/local.conf`
+
+Las modificaciones principales son:
+* Revisar que la variable `MACHINE` apunte, en este caso, a `raspberrypi3`.
+* Agregar
