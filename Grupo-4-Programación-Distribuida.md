@@ -12,7 +12,7 @@ Existe un conjunto de paquetes y librerías que requieren ser instaladas para la
 `$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath xterm libmcpp-dev`
  
 # Instalación
-## Preparación / configuración del entorno
+## Preparación del entorno
 Creamos una carpeta dedicada para los proyecto yocto y la imagen de Raspberry Pi:
 
 `$ mkdir rpi`
@@ -41,14 +41,14 @@ Desde acá algunas instancias a destacar son:
 * La capa `meta-raspberrypi`, la librería principal para la imagen de Raspberry Pi
 * La capa `meta-zeroc`, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
 * La capa `meta-rpi`, distinta a `meta-raspberrypi`, que provee imágenes extra y scripts especiales que serán utilizadas más adelante.
-## Configuración de librerías
+## Configuración del entorno
 Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
 
 `~/rpi/poky$ source oe-init-build-env`
 
 El que automáticamente genera y abre la carpeta `build`, la que contiene los archivos de configuración para la lectura de
 las librerías descargadas y la generación de la imagen linux de yocto.
-
+### bblayers.conf
 A partir de aquí, se edita la lista de meta-layers en el archivo `bblayers.conf` en la carpeta `conf`:
 
 `~/rpi/poky$ nano conf/bblayers.conf`
@@ -72,4 +72,6 @@ BBLAYERS ?= " \
   ${HOME}/rpi/poky/meta-rpi \
   "
 ```
-Se guarda `(Ctrl + o; Enter)` y se cierra `(Ctrl + x)`
+Se guarda `(Ctrl + o; Enter)` y se cierra `(Ctrl + x)` el archivo.
+### local.conf
+El repositorio `meta-rpi` contiene una versión propia del archivo `local.conf`, que es preferible usar por sobre el original, por lo que se copia a la carpeta actual sobre escribiendo el mismo, quitando `.sample` del original.
