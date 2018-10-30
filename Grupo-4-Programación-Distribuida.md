@@ -130,4 +130,16 @@ Y se genera la imagen `console-image`, provista por la librería `meta-rpi`:
 
 Este proceso puede llegar a tardar horas, por lo que es necesario ser paciente. Inclusive, se recomienda dejar este proceso corriendo por la noche.
 ## Copiar a tarjeta microSD
-Una ves creada, la imagen puede ser formateada al medio físico requerido para una Raspberry Pi 3, una tarjeta microSD de al menos 8 GB (16 GB en este caso).
+Una vez creada, la imagen puede ser formateada al medio físico requerido para una Raspberry Pi 3, una tarjeta microSD de al menos 8 GB (16 GB en este caso).
+
+Aquí es donde la librería `meta-rpi` asiste una vez más: Con un conjunto de _scripts_ para la copia de la imagen a la tarjeta:
+
+`~/rpi-yocto/poky/build$ cd ..`
+
+`~/rpi-yocto/poky/$ cd meta/rpi/scripts`
+
+Antes que nada, se utiliza el comando `lsblk` para identificar la tarjeta SD correcta en el sistema:
+
+
+
+Ahora se le aplican los siguientes scripts, en el mismo orden:
