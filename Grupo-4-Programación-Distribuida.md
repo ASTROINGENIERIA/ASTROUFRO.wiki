@@ -100,4 +100,34 @@ TOOLCHAIN_HOST_TASK_append  = " nativesdk-zeroc-ice-dev"
 INHERIT += "extrausers"
 EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
 ```
-  Para utilizar una contraseña
+   Para utilizar una contraseña propia, se reemplaza en el lugar de `jumpnowtek`. En para este caso de prueba, se prefiere dejar la cuenta sin contraseña (**No recomendable**), Para lo cual, se comentan las 2 últimas líneas, y se des-comenta la 1ª:
+```
+# for no root passwd uncomment the following and comment the two extra user lines
+EXTRA_IMAGE_FEATURES = "debug-tweaks"
+
+# for a root passwd, change jumpnowtek below to your password
+#INHERIT += "extrausers"
+#EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+```
+* Agregar las siguientes líneas:
+```
+BB_NUMBER_THREADS ?= "${@oe.utils.cpu_count()}"
+PARALLEL_MAKE ?= "-j ${@oe.utils.cpu_count()}"
+```
+   Esto indica, según el número de núcleos procesadores presentes en el ordenador, el número máximo de tareas que el sistema puede realizar en paralelo durante el procesado de imágenes. Esto puede significar un gran ahorro de tiempo.
+# Creación de la imagen
+Ahora el sistema está listo para generar una imagen yocto, usando **bitbake**, el motor de compilación cruzada utilizada en OpenEmbedded para yocto.
+
+Se reinicializa el entorno de construcción:
+
+`~/rpi-yocto/poky/build$ cd ..`
+
+`~/rpi-yocto/poky$ source oe-init-build-env`
+
+Y se genera la imagen `console-image`, provista por la librería `meta-rpi`:
+
+`~/rpi-yocto/poky/build$ bitbake console-image`
+
+Este proceso puede llegar a tardar horas, por lo que es necesario ser paciente. Inclusive, se recomienda dejar este proceso corriendo por la noche.
+## Copiar a tarjeta microSD
+Una ves creada, la imagen puede ser formateada al medio físico requerido para una Raspberry Pi 3, una tarjeta microSD de al menos 8 GB (16 GB en este caso).
