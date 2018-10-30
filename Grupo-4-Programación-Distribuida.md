@@ -100,7 +100,7 @@ TOOLCHAIN_HOST_TASK_append  = " nativesdk-zeroc-ice-dev"
 INHERIT += "extrausers"
 EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
 ```
-   Para utilizar una contraseña propia, se reemplaza en el lugar de `jumpnowtek`. En para este caso de prueba, se prefiere dejar la cuenta sin contraseña (**No recomendable**), Para lo cual, se comentan las 2 últimas líneas, y se des-comenta la 1ª:
+  Para utilizar una contraseña propia, se reemplaza en el lugar de `jumpnowtek`. En para este caso de prueba, se prefiere dejar la cuenta sin contraseña (**No recomendable**), Para lo cual, se comentan las 2 últimas líneas, y se des-comenta la 1ª:
 ```
 # for no root passwd uncomment the following and comment the two extra user lines
 EXTRA_IMAGE_FEATURES = "debug-tweaks"
@@ -120,13 +120,13 @@ Ahora el sistema está listo para generar una imagen yocto, usando **bitbake**, 
 
 Se reinicializa el entorno de construcción:
 
-`~/rpi-yocto/poky/build$ cd ..`
+`~/rpi/poky/build$ cd ..`
 
-`~/rpi-yocto/poky$ source oe-init-build-env`
+`~/rpi/poky$ source oe-init-build-env`
 
 Y se genera la imagen `console-image`, provista por la librería `meta-rpi`:
 
-`~/rpi-yocto/poky/build$ bitbake console-image`
+`~/rpi/poky/build$ bitbake console-image`
 
 Este proceso puede llegar a tardar horas, por lo que es necesario ser paciente. Inclusive, se recomienda dejar este proceso corriendo por la noche.
 ## Copiar a tarjeta microSD
@@ -134,16 +134,27 @@ Una vez creada, la imagen puede ser formateada al medio físico requerido para u
 
 Aquí es donde la librería `meta-rpi` asiste una vez más: Con un conjunto de _scripts_ para la copia de la imagen a la tarjeta:
 
-`~/rpi-yocto/poky/build$ cd ..`
+`~/rpi/poky/build$ cd ..`
 
-`~/rpi-yocto/poky$ cd meta-rpi/scripts`
+`~/rpi/poky$ cd meta-rpi/scripts`
 
 Antes que nada, se utiliza el comando `lsblk` para identificar la tarjeta SD correcta en el sistema:
 
 
 
 Ahora se le aplican los siguientes scripts, en el mismo orden:
-* **mk2parts.sh** formatea la tarjeta con un mínimo de 2 particiones para alojar la imagen
+1. **mk2parts.sh** formatea la tarjeta con un mínimo de 2 particiones para alojar la imagen
 
-`~/rpi-yocto/poky/meta-rpi/scripts$ sudo ./mk2parts.sh sdb`
-* **copy-boot.sh**
+`~/rpi/poky/meta-rpi/scripts$ sudo ./mk2parts.sh sdb`
+
+2. **copy-boot.sh** copia los archivos de la imagen a la tarjeta.
+Pero antes de esto, se requiere un par de pasos preliminares:
+* Si no existe ya, se necesita crear el siguiente punto de montaje desde el directorio raíz (lo que justifica el uso de `sudo`) para la copia de archivos:
+
+`~/rpi/poky/meta-rpi/scripts$ sudo mkdir /media/card`
+
+* Exportar las siguientes variables a la sesión del terminal (esto **cada vez** que se ejecuten los scripts):
+
+`~/rpi/poky/meta-rpi/scripts$ export OETMP=~/rpi/poky/build/tmp`
+
+`~/rpi/poky/meta-rpi/scripts$ export MACHINE=raspberrypi3`
