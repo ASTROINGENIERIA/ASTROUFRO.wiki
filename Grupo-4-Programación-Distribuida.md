@@ -136,10 +136,14 @@ Aquí es donde la librería `meta-rpi` asiste una vez más: Con un conjunto de _
 
 `~/rpi-yocto/poky/build$ cd ..`
 
-`~/rpi-yocto/poky/$ cd meta/rpi/scripts`
+`~/rpi-yocto/poky$ cd meta-rpi/scripts`
 
 Antes que nada, se utiliza el comando `lsblk` para identificar la tarjeta SD correcta en el sistema:
 
 
 
 Ahora se le aplican los siguientes scripts, en el mismo orden:
+* **mk2parts.sh** formatea la tarjeta con un mínimo de 2 particiones para alojar la imagen
+
+`~/rpi-yocto/poky/meta-rpi/scripts$ sudo ./mk2parts.sh sdb`
+* **copy-boot.sh**
