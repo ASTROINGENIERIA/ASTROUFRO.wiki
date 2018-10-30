@@ -25,19 +25,15 @@ Dentro de la misma carpeta copiamos la última versión de yocto, específicamen
 
 Entrando en la carpeta poky, dentro de la cual clonamos las siguientes librerías, correspondientes a las capas ‘meta-layers’ en las que se basa la imagen yocto:
 
-`~/rpi$ cd poky`
-
-`~/rpi/poky$ git clone -b sumo git://git.openembedded.org/meta-openembedded`
-
-`~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-security`
-
-`~/rpi/poky$ git clone -b sumo https://github.com/meta-qt5/meta-qt5`
-
-`~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi`
-
-`~/rpi/poky$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git`
-
-`~/rpi/poky$ git clone -b sumo git://github.com/jumpnow/meta-rpi`
+```
+~/rpi$ cd poky
+~/rpi/poky$ git clone -b sumo git://git.openembedded.org/meta-openembedded
+~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-security
+~/rpi/poky$ git clone -b sumo https://github.com/meta-qt5/meta-qt5
+~/rpi/poky$ git clone -b sumo git://git.yoctoproject.org/meta-raspberrypi
+~/rpi/poky$ git clone -b rocko git://github.com/zeroc-ice/meta-zeroc.git
+~/rpi/poky$ git clone -b sumo git://github.com/jumpnow/meta-rpi
+```
 
 Desde acá algunas instancias a destacar son:
 * OpenEmbedded es un framework de compilación cruzada para sistemas linux embebidos, como es este caso con Raspberry Pi
@@ -45,9 +41,12 @@ Desde acá algunas instancias a destacar son:
 * La capa `meta-raspberrypi`, la librería principal para la imagen de Raspberry Pi
 * La capa `meta-zeroc`, que corresponde al middleware Ice, que permite la aplicación de sistemas distribuidos.
 * la capa `meta-rpi`, distinta a `meta-raspberrypi`, que provee imágenes extra y scripts especiales que serán utilizadas más adelante.
-
+## Configuración de librerías
 Ahora comienza la configuración de la imagen a montar, con la ejecución del script oe-init-build-env:
 
 `~/rpi/poky$ source oe-init-build-env`
 
-El que automáticamente genera y abre la carpeta build, la que contiene los archivos de configuración 
+El que automáticamente genera y abre la carpeta build, la que contiene los archivos de configuración para la lectura de
+las librerías descargadas y la generación de la imagen linux de yocto.
+
+A partir de aquí, se edita la lista de capas de software 
