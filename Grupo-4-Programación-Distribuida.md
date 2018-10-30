@@ -51,7 +51,7 @@ las librerías descargadas y la generación de la imagen linux de yocto.
 ### bblayers.conf
 A partir de aquí, se edita la lista de meta-layers en el archivo `bblayers.conf` en la carpeta `conf`:
 
-`~/rpi/poky$ nano conf/bblayers.conf`
+`~/rpi/poky/build$ nano conf/bblayers.conf`
 
 Acá se requiere expandir la lista presente para acomodar las capas provisionadas desde internet, más otras capas ya locales, necesarias para la correcta creación y funcionamiento de la imagen yocto.
 
@@ -74,4 +74,6 @@ BBLAYERS ?= " \
 ```
 Se guarda `(Ctrl + o; Enter)` y se cierra `(Ctrl + x)` el archivo.
 ### local.conf
-El repositorio `meta-rpi` contiene una versión propia del archivo `local.conf`, que es preferible usar por sobre el original, por lo que se copia a la carpeta actual sobre escribiendo el mismo, quitando `.sample` del original.
+El repositorio `meta-rpi` contiene una versión propia del archivo `local.conf`, que es preferible usar por sobre el original, por lo que se copia a la carpeta actual sobre escribiendo el mismo, quitando `.sample` de la extensión:
+
+`~/rpi/poky/build$ cp ../meta-rpi/conf/local.conf.sample conf/local.conf`
