@@ -158,3 +158,11 @@ Pero antes de esto, se requiere un par de pasos preliminares:
 `~/rpi/poky/meta-rpi/scripts$ export OETMP=~/rpi/poky/build/tmp`
 
 `~/rpi/poky/meta-rpi/scripts$ export MACHINE=raspberrypi3`
+
+`~/rpi/poky/meta-rpi/scripts$ ./copy-boot.sh sdb`
+
+3. **copy-rootfs** efectivamente escribe el sistema de archivos en la tarjeta:
+
+`~/rpi/poky/meta-rpi/scripts$ ./copy_rootfs.sh sdb console`
+
+* Nota: `meta-rpi` tambié dispone de la imagen `qt5-image`, con un entorno gráfico. En tal caso, debería indicarse `qt5` en ves de `console` en el comando anterior.
