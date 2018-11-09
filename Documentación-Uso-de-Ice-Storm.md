@@ -23,17 +23,17 @@ Para comprender mejor el funcionamiento de IceStorm trabajaremos con el ejemplo 
 
 ## Lo primero es iniciar el servicio de IceStorm.
 
-icebox --Ice.Config=config.icebox
+_icebox --Ice.Config=config.icebox_
 
 Esta configuración asume que aquí hay un subdirectorio llamado db en el directorio de trabajo.
 
-En una terminal separada:
+En una terminal separada se ejecuta el subcriber quien recibe los datos del publisher a través del IceStorm:
 
-python subscriber.py
+_python subscriber.py_
 
-Y en otra ventana:
+Y en otra ventana se ejecuta el publisher quien genera los datos y los envía a IceStorm:
 
-python publisher.py
+_python publisher.py_
 
 Mientras el publisher continua ejecutándose , el mensaje "tick" será mostrado en la ventana del subscriptor.
 
