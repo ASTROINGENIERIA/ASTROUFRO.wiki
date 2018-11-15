@@ -1,4 +1,4 @@
-ASTROUFRO - Grupo de AstroIngeniería de la Universidad de La Frontera
+ASTROUFRO - Grupo de Astroingeniería de la Universidad de La Frontera
 
 
 
