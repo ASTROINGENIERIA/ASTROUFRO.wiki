@@ -14,10 +14,12 @@
 `http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html`
 
 # Instalación de pip y virtualenv 
-* Para este proceso se realizaron los siguientes 3 comandos
+* Para este proceso se realizaron los siguientes 3 comandos (¿los dos primeros comando hacen lo mismo?)
 
-1. `yum install python-pip`
-1. `curl https://bootstrap.pypa.io/get-pip.py | python -`
+1. Instala el manejador de paquetes de Python:
+`yum install python-pip`
+1. ¿Que hace esto? (ojo, que depende de la versión de Python instalada)
+`curl https://bootstrap.pypa.io/get-pip.py | python -`
 1. `pip install virtualenv==13`
 
 * La versión de virtualenv que se instale es un punto importante si no es una versión adecuada causara conflicto y errores en la instalación de los diferentes módulos en el entorno virtual de python lo que provocara problemas en el make mas adelante
