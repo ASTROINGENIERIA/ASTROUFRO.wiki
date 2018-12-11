@@ -1,5 +1,5 @@
 # Detalle del Proceso de Instalación
-* Versión instalada Centos 6.8 x64
+* Versión instalada Centos 7 x64
 * Todo el proceso de instalación se realizo como root.
 # Instalación de paquetes
 * Antes de realizar la instalación de los paquetes necesario se realizo  `yum update` -> `yum upgrade` -> `reboot`
@@ -9,9 +9,9 @@
 
 # Instalación de Java jdk
 
-* Se descargo e instalo la versión correspondiente para el sistema operativo desde 
+* Se instala Java (OpenJDK) usando : 
 
-`http://www.oracle.com/technetwork/es/java/javase/downloads/jdk7-downloads-1880260.html`
+`sudo yum install java-1.8.0-openjdk`
 
 # Instalación de pip y virtualenv 
 * Para este proceso se realizaron los siguientes 3 comandos (¿los dos primeros comando hacen lo mismo?)
@@ -29,7 +29,7 @@ Aqui despues de la instalación, el sistema da la posibilidad de hacer un upgrad
 
 Se utilizo para descargar:
 
-`git clone https://github.com/ACS-Community/ACS`
+`git clone https://bitbucket.sco.alma.cl/scm/asw/acs.git'
 
 * Principalmente para evitar el proceso de creación de la key SSH, cabe mencionar que la descarga se realizo en /
 
