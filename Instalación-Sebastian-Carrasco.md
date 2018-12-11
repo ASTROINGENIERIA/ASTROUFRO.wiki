@@ -20,6 +20,7 @@
 `yum install python-pip`
 1. ¿Que hace esto? (ojo, que depende de la versión de Python instalada)
 `curl https://bootstrap.pypa.io/get-pip.py | python -`
+Aqui despues de la instalación, el sistema da la posibilidad de hacer un upgrade de pip.
 1. `pip install virtualenv==13`
 
 * La versión de virtualenv que se instale es un punto importante si no es una versión adecuada causara conflicto y errores en la instalación de los diferentes módulos en el entorno virtual de python lo que provocara problemas en el make mas adelante
