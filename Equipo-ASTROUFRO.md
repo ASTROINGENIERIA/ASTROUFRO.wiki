@@ -18,6 +18,6 @@
 
 ## Modelación Matemática
 * **Andrés Ávila Barrera** - Académico - andres.avila@ufrontera.cl
-* **Juan Pablo Gil Ramirez** - Mg. de Modelación Matemática / Ingeniero ALMA - jgil@alma.cl
+* **Juan Pablo Gil Ramirez** - Mg. de Modelación Matemática / Ingeniero ESO - jgil@eso.org
 
 
